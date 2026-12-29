@@ -5,6 +5,8 @@ description: Comprendre comment la batterie réserve de l’énergie et réduit 
 <span id="indevolt-peak-shaving"></span>
 
 # Guide d’utilisation de la limitation des pics
+
+> Ce guide s’applique à tous les modèles de microstockage, à l’exception de la série BK1600.
 Comprendre comment la batterie réserve de l’énergie et réduit le prélèvement sur le réseau pendant les pics de consommation.
 
 ---

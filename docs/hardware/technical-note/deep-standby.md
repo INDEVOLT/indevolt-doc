@@ -5,6 +5,8 @@ description: Learn about the deep standby function, trigger conditions, and usag
 
 # Deep Standby and Normal Standby
 
+> This guide applies to all micro storage models except the BK1600 series.
+
 ## 1. Overview of Standby Modes
 
 When an energy storage device temporarily has no charging or power supply demand, the system enters standby mode to reduce operating power consumption. In standby mode, the device continues to monitor the battery status and automatically resumes operation when charging or power supply demand is detected.

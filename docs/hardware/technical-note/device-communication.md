@@ -52,7 +52,7 @@ Data is obtained via local LAN HTTP interfaces, offering stable performance.
     </tr></thead>
   <tbody>
     <tr>
-      <td rowspan="3">Shelly</td>
+      <td rowSpan="3">Shelly</td>
       <td>Single-phase meter</td>
       <td>Shelly Pro EM</td>
     </tr>
@@ -94,7 +94,7 @@ The following devices are not yet integrated into the micro-storage system and d
   </tr></thead>
 <tbody>
   <tr>
-    <td rowspan="3">Shelly</td>
+    <td rowSpan="3">Shelly</td>
     <td>Single-phase meter</td>
     <td>Shelly EM<br />Shelly EM Gen3</td>
   </tr>

@@ -1,222 +1,564 @@
 ---
-title: Quick Start
-description: Indevolt energy storage device installation and first-use guide
+title: "Quick Start"
+description: "Installation and first use of INDEVOLT energy storage systems"
 ---
 
 # Quick Start
 
-The content of this document serves as the general user manual. **Differences of the models are highlighted as 💡 notes throughout this document.** Please match the notes according to the model you purchased.
+Follow the installation and startup instructions for the model on the nameplate.
 
-:::warning
+- [BK1600 series](#quick-start-bk1600)
+- [SF1200 series](#quick-start-1200)
+- [SF/PF2000 and SF/PF3000 series](#quick-start-2000-3000)
+- [SF3600 series](#quick-start-3600)
 
-Before operation, please read the **[Safety Instructions](./safety.md)** first to ensure safety.
-
+:::warning[Caution]
+Before you start, read [Safety information](./safety.md).
 :::
+
+## BK1600 series {#quick-start-bk1600}
+
+Both BK1600 and BK1600 Ultra have a built-in battery.
+
+### Package contents {#packing-list-bk1600}
+
+BK1600 and BK1600 Ultra include the main unit, user manual, AC power cable, MC4 to PV cable and MC4 removal tool. The illustration shows BK1600.
+
+<div style={{ position: 'relative', width: '480px', maxWidth: '100%', containerType: 'inline-size' }}>
+  <img src={require("./img/packing-bk1600.png").default} alt="BK1600 and accessories" style={{ display: 'block', width: '100%', margin: 0 }} />
+  <figure style={{ position: 'absolute', inset: '0 4% 0 56%', margin: 0, textAlign: 'center' }}>
+    <img src={require("./img/cigarette-lighter-to-pv-cable.png").default} alt="" style={{ position: 'absolute', top: '83%', left: '50%', transform: 'translate(-50%, -50%)', width: '82%', margin: 0 }} />
+    <figcaption style={{ position: 'absolute', top: '92.5%', width: '100%', color: 'var(--ifm-color-emphasis-700)', fontSize: '2.65cqw', lineHeight: 1.2 }}>
+      Cigarette lighter to PV cable*1 (BK1600 only)
+    </figcaption>
+  </figure>
+</div>
+
+### Installation
+
+#### Dimensions {#dimensions-bk1600}
+
+BK1600 and BK1600 Ultra measure 300 × 215 × 250 mm (width × depth × height).
+
+<img src={require("./overview/img/appearance-bk1600.png").default} alt="BK1600 dimensions, 300 × 215 × 250 mm" width="520" />
+
+#### Installation steps {#installation-bk1600}
+
+1. Choose a sheltered, ventilated indoor or outdoor location. Avoid direct sunlight, rain and snow accumulation.
+2. Place the unit upright on a hard, level surface. Check stability before wiring.
+
+<img src={require("./img/install-bk1600-placement.png").default} alt="BK1600 placement with shelter outdoors" width="580" style={{ maxWidth: '100%', height: 'auto' }} />
+
+### Cable connections
+
+These grid connection steps apply to BK1600 and BK1600 Ultra. The illustrations show BK1600.
+
+#### Step 1. Connect to household power
+
+Locate the **Grid in/out port**. See the [port diagram](#dimensions-bk1600), position **5**. Use the original AC cable to connect it to a household socket. Plug types vary by region. Choose a lightly loaded circuit if possible.
+
+:::warning[Before wiring]
+Before connecting the AC cable, make sure the unit is off and the PV inputs are disconnected.
+:::
+
+<img src={require("./img/bk1600-connect-grid.png").default} alt="Original AC cable from BK1600 grid port to household socket" width="420" />
+
+#### Step 2. Connect the solar panels
+
+1. Mount the solar panels first. Use the supplied PV cables to connect them to the PV inputs.
+2. Before wiring, verify that the open-circuit voltage (Voc) at each PV input is **below 60 V**. Maximum input current per PV input **16 A**. Recommended panel power per input **350–550 W**.
+3. Panels in each group must have matching maximum operating voltages and currents. For parallel connections, the entire group must stay within the voltage and current limits of a single input. **Never connect two or more panels in series**. The voltage could exceed 60 V and damage the unit.
+
+<img src={require("./img/bk1600-connect-pv.png").default} alt="Solar panels connected to the BK1600 PV input using the supplied cables" width="420" />
+
+### AC coupling
+
+On the grid-connected BK1600 Ultra, the AC output of a microinverter can connect to the **off-grid AC socket (AC Socket)**. See the [port diagram](#dimensions-bk1600), position **3**. The AC output of the microinverter must not exceed **800 W**. The unit disconnects if this limit is exceeded.
+
+### Power on {#power-on-bk1600}
+
+Set the rocker switch to **ON**, then select the operating mode with the rotary switch. Select **ON-GRID** for grid operation or **PORTABLE** for off-grid operation.
+
+| Step 1. Enable startup | Step 2. Select grid operation | Alternatively, select off-grid operation |
+| --- | --- | --- |
+| ![Rocker switch set to ON](./img/bk1600-manual-rocker-on.png) | ![Rotary switch set to ON-GRID](./img/bk1600-manual-on-grid.png) | ![Rotary switch set to PORTABLE](./img/bk1600-manual-portable.png) |
+| Set the rocker switch to **ON** | Set the rotary switch to **ON-GRID** | Set the rotary switch to **PORTABLE** |
+
+After startup, add the device in the INDEVOLT app and check its status.
+
+### INDEVOLT App {#indevolt-app-bk1600}
+
+In the INDEVOLT app you can
+
+- Monitor device status and power in real time
+- Check battery charge and charging or discharging status
+- View daily, weekly, monthly and annual generation and consumption statistics
+- Configure energy strategies, schedule tasks and update firmware
+
+📥 Before first use, complete [app download, registration and device setup](../app/installation.md).
 
 ---
 
-## Packing List
+## SF1200 series {#quick-start-1200}
 
-**Power Module :**
+Applies to **SolidFlex 1200**.
+
+### Package contents
+
+SolidFlex 1200 includes the main unit, user manual, 3 m AC power cable, Wi-Fi antenna, MC4 removal tool, wall brackets, adjustable feet and screws.
+
+{[
+  {
+    title: 'Power Module',
+    items: [
+      ['Power module × 1', 260, 160],
+      ['AC power cable × 1 (3 m)', 770, 160],
+      ['User manual × 1', 1170, 160, 140],
+      ['Mounting brackets × 2', 1500, 160],
+      ['MC4 connector removal tool (excluding AC models)', 1945, 160],
+      ['Adjustable feet × 4', 245, 575],
+      ['M5 × 60 self-drilling screws × 2', 765, 575],
+      ['M4 × 20 screws × 2', 1180, 575],
+      ['M4 × 8 screws × 3', 1485, 575, 140],
+      ['Wi-Fi antenna', 1835, 575],
+    ],
+  },
+  {
+    title: 'Expansion Battery (Optional)',
+    items: [
+      ['Expansion battery × 1', 275, 1300],
+      ['Mounting brackets × 2', 825, 1300],
+      ['M5 × 60 self-drilling screws × 2', 1290, 1300],
+      ['M4 × 20 screws × 2', 1645, 1300],
+      ['M4 × 8 screws × 3', 1945, 1300, 140],
+    ],
+  },
+].map(({title, items}) => (
+  <div key={title} lang="en" style={{ maxWidth: '740px', margin: '1.25rem 0' }}>
+    <p style={{ fontWeight: 700, marginBottom: '0.75rem' }}>{title}</p>
+    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '1rem 0.5rem' }}>
+      {items.map(([label, x, y, cropInset = 0]) => (
+        <figure key={label} style={{ margin: 0, textAlign: 'center' }}>
+          <div style={{ position: 'relative', overflow: 'hidden', aspectRatio: '480 / 310', maxWidth: '150px', margin: '0 auto 0.35rem' }}>
+            <div style={{ position: 'absolute', inset: y === 575 ? '23% 0 0' : 0, overflow: 'hidden', clipPath: `inset(0 ${Number(cropInset) / 480 * 100}%)` }}>
+              <img
+                src={require("./img/packing-solidflex-1200.png").default}
+                alt=""
+                style={{ position: 'absolute', width: `${2180 / 480 * 100}%`, maxWidth: 'none', left: `${(240 - Number(x)) / 480 * 100}%`, top: 0, transform: `translateY(-${(Number(y) + (y === 575 ? 71 : 0)) / 1833 * 100}%)`, margin: 0 }}
+              />
+            </div>
+          </div>
+          <figcaption style={{ fontSize: '0.875rem', lineHeight: 1.3 }}>{label}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+))}
+
+### Installation
+
+#### Choosing a location
+
+- Avoid direct sunlight, flames, explosive materials and areas prone to flooding. Recommended altitude below 2000 m.
+- Allow space for the entire stack. Main unit dimensions **425 × 195 × 260 mm**. Minimum clearance between the rear heat sink and the wall **30 mm**.
+- Prepare a Phillips screwdriver, hammer, electric drill with a **8 mm** drill bit and a spirit level.
+
+<img src={require("./img/solidflex-1200-clearance.png").default} alt="Leave at least 30 mm between the heat sink and the wall" width="340" />
+
+#### Stacking and securing the units
+
+1. Fit four feet under the bottom expansion battery. Adjust the feet using a spirit level until the battery is level.
+
+   <img src={require("./img/solidflex-1200-feet.png").default} alt="Install four feet under the bottom battery" width="310" />
+
+   <img src={require("./img/solidflex-1200-level.png").default} alt="Check and adjust the feet with a spirit level" width="420" />
+2. Remove the connector covers underneath the main unit and on both sides (top and bottom) of the intermediate battery. Leave the covers underneath the bottom battery in place.
+
+   <img src={require("./img/solidflex-1200-covers.png").default} alt="Connector covers to remove on the main unit and intermediate battery" width="570" />
+3. Stack two expansion batteries and place the main unit on top. Align and connect the matching connectors on adjacent modules.
+
+   <img src={require("./img/solidflex-1200-stack.png").default} alt="Two expansion batteries below the main unit" width="310" />
+4. Use M4 Phillips screws to secure the L-shaped wall brackets to both sides of the battery directly below the main unit. Secure the main unit and expansion batteries with M4 Phillips screws.
+
+   <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1rem', maxWidth: '700px', margin: '1rem auto' }}>
+     <figure style={{ width: '190px', maxWidth: '100%', margin: 0, textAlign: 'center' }}>
+       <img src={require("./img/solidflex-1200-brackets.png").default} alt="Bracket positions on the battery" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'contain', margin: 0 }} />
+       <figcaption>Secure the L-shaped brackets</figcaption>
+     </figure>
+     <figure style={{ width: '430px', maxWidth: '100%', margin: 0, textAlign: 'center' }}>
+       <img src={require("./img/solidflex-1200-module-fixing.png").default} alt="M4 screw positions on both sides of the main unit and batteries" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'contain', margin: 0 }} />
+       <figcaption>Secure the main unit and expansion batteries</figcaption>
+     </figure>
+   </div>
+5. Mark the holes on both sides of the wall. Use a drill bit with a diameter of **8 mm** to drill holes approximately **60 mm** deep. Tap in the plastic wall plugs. Use a Phillips screwdriver to drive the **M5 × 60** screws through the brackets into the wall.
+
+   <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1rem', maxWidth: '700px', margin: '1rem auto' }}>
+     <figure style={{ width: '330px', maxWidth: '100%', margin: 0, textAlign: 'center' }}>
+       <img src={require("./img/solidflex-1200-wall.png").default} alt="Mark wall holes through both brackets" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'contain', margin: 0 }} />
+       <figcaption>Mark the wall holes</figcaption>
+     </figure>
+     <figure style={{ width: '330px', maxWidth: '100%', margin: 0, textAlign: 'center' }}>
+       <img src={require("./img/solidflex-1200-wall-fastening.png").default} alt="Drive M5 × 60 screws through the brackets into the wall" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'contain', margin: 0 }} />
+       <figcaption>Secure the brackets to the wall</figcaption>
+     </figure>
+   </div>
+
+### Electrical connections
+
+Identify the ports on the main unit in the diagram before wiring.
+
+<img src={require("./overview/img/led-1200-switch-diagram.png").default} alt="Port numbers on both sides of SolidFlex 1200" width="520" />
+
+
+#### Connect the Wi-Fi antenna, grid and solar panels
+
+1. Fit the Wi-Fi antenna to **port 2**. Keep the area around the antenna clear.
+2. Use the supplied AC cable to connect **grid port 7** to **a grounded household socket**. An electrician can also ground the enclosure via **grounding point 10**. Disconnect power before releasing the latch on the device-side AC connector with a flat screwdriver and removing it.
+
+   <img src={require("./img/solidflex-1200-ac-wifi.png").default} alt="Wi-Fi antenna and AC cable connection" width="560" />
+3. Before connecting panels, check each input. Open-circuit voltage **Voc < 60 V**, short-circuit current **Isc < 20 A**. Recommended maximum PV cable length **3 m** to reduce transmission losses.
+4. Connect panels to **PV ports 3–6 (PV1 to PV4)**. Each input has independent MPPT. For four panels, connect one panel per input. Connect both poles to the matching MC4 terminals of the same input.
+
+   <img src={require("./img/solidflex-1200-pv.png").default} alt="Four panels connected individually to PV1 to PV4" width="520" />
+
+The diagrams show single-phase and three-phase installations. Default grid-connected AC output limit **800 W**. To request an increase to **1200 W**, have a qualified electrician check the installation first, then apply in the INDEVOLT app.
+
+<figure style={{ maxWidth: '620px', margin: '1rem auto', textAlign: 'center' }}>
+  <img src={require("./img/solidflex-1200-grid-single-phase-diagram.png").default} alt="Single-phase household connection" width="620" />
+  <figcaption>Single-phase household connection</figcaption>
+</figure>
+
+<figure style={{ maxWidth: '620px', margin: '1rem auto', textAlign: 'center' }}>
+  <img src={require("./img/solidflex-1200-grid-three-phase-diagram.png").default} alt="Three-phase household connection" width="620" />
+  <figcaption>Three-phase household connection</figcaption>
+</figure>
+
+#### Connecting an existing microinverter
+
+In grid-connected mode, connect the AC output of the microinverter to **backup port 8 (Backup)**. Disconnection threshold **2400 W**. Adjust this threshold in the INDEVOLT app. The unit disconnects the microinverter when its output exceeds the threshold.
+
+<img src={require("./img/solidflex-1200-coupling.png").default} alt="AC output of a microinverter connected to the backup port" width="620" />
+
+### Power on
+
+With the unit off, press and hold the **ON/OFF button** for 2 seconds.
+
+<div style={{ position: 'relative', width: '600px', maxWidth: '100%' }}>
+  <img src={require("./img/power-on-1200.png").default} alt="SolidFlex 1200 startup. Hold ON/OFF until startup. The green light stays on." style={{ display: 'block', width: '100%', margin: 0 }} />
+  <svg aria-hidden="true" viewBox="0 0 1774 887" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
+    <path d="M 553 326 L 368 497 L 582 405 L 580 350 L 558 326 Z" fill="white" />
+    <path d="M 553 326 L 368 497 L 582 405" fill="none" stroke="black" strokeWidth="2.5" strokeLinejoin="round" />
+  </svg>
+</div>
+
+After startup, check the status in the INDEVOLT app.
+
+### INDEVOLT App {#indevolt-app-1200}
+
+In the INDEVOLT app you can
+
+- Monitor device status and power in real time
+- Check battery charge and charging or discharging status
+- View daily, weekly, monthly and annual generation and consumption statistics
+- Configure energy strategies, schedule tasks and update firmware
+
+📥 Before first use, complete [app download, registration and device setup](../app/installation.md).
+
+---
+
+## SF/PF2000 and SF/PF3000 series {#quick-start-2000-3000}
+
+Applies to SF/PF2000 models including Eco and to SF/PF3000 Hybrid, AC and corresponding Pro models.
+
+### Package contents
+
+**Power module**
 
 <img src={require("./img/power-packing-list.png").default} width="800"/>
 
-**Battery Module (optional) :**
+**Battery module (optional)**
 
 <img src={require("./img/battery-packing-list.png").default} width="800"/>
 
-> 💡 **Model difference note**:  models **without a PV port** (AC / Eco models) do not include MC4 Connector Removal Tool.
+> 💡 **Model differences**: **Models without PV ports**(AC and Eco) do not include an MC4 tool.
 
 ---
 
-## Installation
+### Installation
 
-### Select installation location
+The example below shows how to stack models that support expansion batteries. Check the parts list, dimensions and fasteners for your model.
 
-- Do not install the modules near direct sunlight, fire or explosive materials.
-- Ensure that the location is protected from potential hazards such as flooding.
-- Recommended for use at altitudes below 2000m.
+#### Choosing a location
 
-### Measure the distance
+- Keep all modules away from direct sunlight, flames and explosive materials.
+- Avoid flood risks and other hazards.
+- Recommended operating altitude below 2000 m.
 
-Reserve sufficient space for heat dissipation and safety insulation.
+#### Check clearances
 
-1. Select the appropriate installation space depending on the device configuration to be installed.
+Allow enough space for cooling and electrical insulation.
+
+1. Choose a location with enough space for your configuration.
 
 <img src={require("./img/system-size.png").default} width="720"/>
 
-> 💡 **Model difference note**: Other series use different expansion batteries and capacity values:
->
-> | Module Power                 | Expansion Battery |
-> | ---------------------------- | ----------------- |
-> | SolidFlex 2000/Eco           | 1,792 Wh          |
-> | PowerFlex 2000/Eco           | 2,009Wh           |
-> | SolidFlex 3000 Hybrid/AC     | 1,792 Wh          |
-> | SolidFlex 3000 Hybrid/AC Pro | 2,009.6Wh         |
-> | PowerFlex 3000 Hybrid/AC     | 2,016Wh           |
->
-> | Module Battery | Expansion Battery |
-> | --- | --- |
-> | SFA 1800 | 1,792 Wh |
-> | SFA 3600 | 3,584 Wh |
-> | PFA 2000 | 2,016 Wh |
-> | PFA 4000 | 4,032 Wh |
+:::info 💡 Capacity calculation by model
 
-2. Device Size Information: 
+The illustration assumes a built-in battery of 2016 Wh and 0–5 additional PFA2000 or PFA4000 batteries. It uses 2016 Wh per PFA2000 and 4032 Wh per PFA4000.
+
+**Other models** · [Main units and built-in battery capacities](./overview/product-models.md#main-unit-models) · [Expansion battery models and capacities](./overview/product-models.md#battery-pack-generations)
+
+Check the capacity for your model and version. For the maximum number of batteries, see the specifications of the main unit.
+
+:::
+
+2. Dimensions
 
 <img src={require("./img/device-size.png").default} width="600"/>
 
 
-
-Note: The following components are not included in this package. Please make sure that they are ready before installation and electrical connection.
+The following items are not included. Prepare them before installation and wiring.
 
 <img src={require("./img/tools.png").default} width="480"/>
 
-### Installation
+#### Installation steps
 
-The following steps describe the installation of a power module and two battery modules as an example.
+This example uses one power module and two battery modules.
 
-1. Install four support feet on the bottom of the expansion battery.
+1. Fit four feet under the expansion battery.
    <img src={require("./img/installation-step1.png").default} width="360"/>
 
-2. A minimum clearance of 30 mm must be maintained at the rear of the device (heatsink area) to ensure adequate ventilation and efficient heat dissipation.
+2. Leave at least 30 mm behind the heat sink for ventilation and cooling.
    <img src={require("./img/installation-step2.png").default} width="360"/>
 
-3. Adjust the height of the four support feet at the bottom of the equipment to ensure it is in a level position, calibrate using a level.
+3. Adjust the four feet and check with a spirit level.
    <img src={require("./img/installation-step3.png").default} width="480"/>
 
-4. Remove the bottom protective cap of the power module, as well as removing the protective caps at the top and bottom of the middle battery module.
+4. Remove the bottom cover of the power module and both the upper and lower covers of the intermediate battery module.
 
    <img src={require("./img/installation-step4.png").default} width="600"/>
 
    :::warning
 
-   When installing the bottom battery pack, keep the rubber plug in place to prevent water damage.
+   Keep the rubber plugs of the bottom battery in place to prevent water damage.
 
-   Please be careful not to remove the protective cap of the bottom most expansion battery to avoid damage to the device!
+   Do not remove the protective cover underneath the bottom battery. This could damage the equipment.
    :::
 
-5. Stack the expansion battery packs one after another with the power module on top, connecting the two corresponding connectors.
+5. Stack the expansion batteries, place the power module on top and mate the two matching connectors.
    <img src={require("./img/installation-step5.png").default} width="300"/>
 
-6. Attach the L-shaped wall bracket to both sides of the first expansion battery under the power module using M4 Phillips screws.
+6. Use M4 Phillips pan head screws to attach the L-shaped wall brackets on both sides of the first battery below the power module.
    <img src={require("./img/installation-step6.png").default} width="300"/>
 
-7. After the power module and battery module are installed, Secure the two modules using M4 Phillips screws.
+7. Secure the power module and battery module together with M4 Phillips pan head screws.
 
    <img src={require("./img/installation-step7.png").default} width="480"/>
 
-8. Mark the position of the drill holes on both sides and use a drill with a φ8 drill bit and a depth of 60 mm.
+8. Mark the holes on both sides. Use an 8 mm drill bit to drill holes 60 mm deep.
 
    <img src={require("./img/installation-step8.png").default} width="480"/>
 
-9. Use a hammer to insert the plastic sleeve of the M5×60 self-tapping screw into the hole, and then use a Phillips screwdriver to fasten the M5×60 self-tapping screw to the L-shaped wall mounting bracket.
+9. Hammer in the plastic plugs for the M5 × 60 self-tapping screws. Tighten the screws through the brackets with a Phillips screwdriver.
    <img src={require("./img/installation-step9.png").default} width="480"/>
 
-   This product contains a dual isolation transformer that complies with safety requirements without 
-
-   requiring measurement of the array grounding insulation resistance or detection of array fault currents.
+   The product has a double isolation transformer that meets safety requirements. No measurement of array insulation resistance to ground or array fault current detection is required.
 
 :::info
 
-The mains connection must be connected to an earthed socket, otherwise there is a risk of electric shock. Alternatively, the housing should be earthed. The earthing point is shown below.
+Use a grounded power outlet to avoid electric shock. Alternatively, ground the enclosure at the point shown below.
 
 <img src={require("./img/installation-step10.png").default} width="240"/>
 
 :::
 
----
+### Electrical connections
 
-## Electrical Connection
+#### Cable connections
 
-### Connecting the cables
+:::info 💡 Model differences
 
-:::info 💡 Model difference note
+These PV instructions apply only to units with PV ports.
 
-The following PV connection instructions apply only to No-Eco and No-AC model. 
+For Eco and AC models see AC coupling below.
 
-Eco and AC models, which do not have a PV port, are not covered in this section.
 
 :::
 
-The following steps describe the installation of a system with four solar panels as an example.
+This example uses four solar panels.
 
 <img src={require("./img/connect-cables.png").default} width="960"/>
 
-:::info 💡 Model difference note: Grid feed-in power
+:::info 💡 Grid export limits by model
 
-The standard AC output power of the inverter is limited to 800 W. Should you wish to increase this value, the installation must be inspected by a qualified electrician to confirm compliance with current safety requirements. Following this inspection, you may apply within the INDEVOLT application to increase the power to 3000 W.
+Standard AC output limit for the models below **800 W**. After a qualified electrician confirms compliance with current safety requirements, request an increase in the INDEVOLT app.
 
-The **SolidFlex 2000/Eco and PowerFlex 2000/Eco** manuals state the same procedure with a limit that can be increased to **2400 W** instead.
+- **SolidFlex 3000 Hybrid, SolidFlex 3000 AC, SolidFlex 3000 Hybrid Pro and SolidFlex 3000 AC Pro** can request an increase to **3000 W**.
+
+- **SolidFlex 2000/Eco and PowerFlex 2000/Eco** support an increase to **2400 W**.
+:::
+
+#### Step 1. Connect to the grid
+
+1. Connect the power module to a household socket using the supplied cable with safety plug.
+
+<img src={require("./img/connect-grid.png").default} alt="AC cable from the power module to a household socket" width="720" style={{clipPath: "polygon(0 0, 55% 0, 55% 34%, 100% 34%, 100% 100%, 0 100%)"}} />
+
+#### Step 2. Connect solar panels
+
+The example shows four PV inputs, each with independent MPPT to regulate solar output. See [Main unit specifications](./tech-specs/power-tech-specs.md) for the number of inputs and limits on your model.
+
+- Open-circuit voltage (Voc) below 60 V per PV input
+- Short-circuit current (Isc) below 20 A per PV input
+
+:::info 💡 Model differences
+
+- **SolidFlex 3000 Hybrid, SolidFlex 3000 Hybrid Pro** requires a short-circuit current (Isc) per PV input below **22 A**.
 
 :::
 
-#### Step 1: Connect the Grid
+- Keep solar cables at or below 3 m to minimize losses.
 
-1. Connect the power module to a power socket at home using the mains cable with safety plug supplied.
-
-<img src={require("./img/connect-grid.png").default} width="720"/>
-
-#### Step 2: Connect the Solar Panels
-
-Features four independent Maximum Power Point Tracking (MPPT) units. Each photovoltaic input operates as a separate MPPT.
-
-- Open-circuit voltage (Voc): < 60 V per PV input
-- Short-circuit current (Isc): < 20 A per PV input
-
-> 💡 **Model difference note**: The SolidFlex 3000 Hybrid / SolidFlex 3000 Hybrid Pro manuals specify "Short-circuit current (Isc): < 22 A per PV input".
-
-- For optimum efficiency, we recommend solar cables with a maximum length of 3 m to reduce transmission losses.
-
-- The positive (+) and negative (–) terminals of a module must be connected to the same PV input.
+- Connect both the positive (+) and negative (−) terminals of a panel to the same PV input.
 
   <img src={require("./img/connect-pv.png").default} width="480"/>
 
 :::warning
 
-NOTE:
-When the battery module malfunctions, the system will lock. This lock cannot be automatically restored and requires professional after-sales service. The system function will be resumed after confirmation by professional after-sales that it meets the requirements.
+Caution
+A battery module fault locks the system. It cannot reset automatically. Qualified service personnel must check the system and confirm that it meets the requirements before restoring operation.
 
 :::
 
-### Electricity system
 
-The device can be used in single-phase or three-phase household systems:
+#### Electrical system
+
+The unit supports single-phase and three-phase household systems.
 
 <img src={require("./img/electricity-system.png").default} width="720"/>
 
-### AC-coupled Connection
+### AC coupling {#ac-coupling-connection}
 
-If you already have a micro-inverter, you can also couple the output of the micro-inverter to the Backup Terminal of the device via AC-coupled. At this time, the PV input will be provided to the load through the micro-inverter. If the power exceeds 3000W (can be adjusted through the APP), the device will disconnect from the micro-inverter. 
+Use AC coupling to connect the AC output of an existing microinverter to a compatible main unit. Check the port, operating mode and power limits for your model. Rated and maximum input power are distinct from the disconnection threshold. Check the disconnection conditions for your model.
 
-Note: AC /Eco model only support connection to solar modules via micro-inverters and do not have a PV port.
+:::info[Note]
+AC and Eco models have no DC solar input. Connect solar panels via a microinverter.
+:::
 
-> 💡 **Model difference note**: For the SolidFlex 2000/Eco and PowerFlex 2000/Eco, the disconnect threshold of this AC-coupled connection is **2400 W** instead of 3000 W (can be adjusted through the APP).
+| Model | Port used | AC coupling input rating or connection limit |
+| --- | --- | --- |
+| SolidFlex 2000 and PowerFlex 2000 (including Eco) | Backup port | Rated input **2400 W** |
+| SolidFlex 3000 Hybrid, SolidFlex 3000 AC, PowerFlex 3000 Hybrid, PowerFlex 3000 AC, SolidFlex 3000 Hybrid Pro, SolidFlex 3000 AC Pro | Backup port | Rated grid-connected input **3000 W**, rated off-grid input **1200 W** |
 
 <img src={require("./img/AC-coupled Connection 1.png").default} width="480"/>
 
 <img src={require("./img/AC-coupled Connection 2.png").default} width="480"/>
+### Power on
+
+With the unit off, hold ON/OFF for 2 seconds. The illustrations show the SF/PF2000 series.
+
+<img src={require("./img/power-on.png").default} alt="SF/PF2000 power button" width="360" />
+<img src={require("./img/power-on-led-state.png").default} alt="SF/PF2000 LED bar during startup" width="240" />
+
+### INDEVOLT App {#indevolt-app-2000-3000}
+
+In the INDEVOLT app you can
+
+- Monitor device status and power in real time
+- Check battery charge and charging or discharging status
+- View daily, weekly, monthly and annual generation and consumption statistics
+- Configure energy strategies, schedule tasks and update firmware
+
+📥 Before first use, complete [app download, registration and device setup](../app/installation.md).
 
 ---
 
-## Power On
+## SF3600 series {#quick-start-3600}
 
-Locate the ON/OFF button on the left side of the main unit and press and hold for 2 seconds.
+These installation and wiring instructions apply to **SolidFlex 3600 AC**.
 
-When the unit starts, the blue LED indicator on the front panel will illuminate with an animation spreading outward from the center.
+### Package contents {#packing-list-3600-ac}
 
-<img src={require("./img/power-on.png").default} width="360"/>
-<img src={require("./img/power-on-led-state.png").default} width="240"/>
+**Main unit and accessories**
 
----
+Main unit, user manual, 3 m AC cable, wall brackets, adjustable feet, M5 × 60 self-tapping screws, M4 × 20 screws, M4 × 8 screws and PV-IN AC terminal.
 
-## INDEVOLT APP
+![SolidFlex 3600 AC package contents](./img/packing-3600-ac.png)
 
-With the INDEVOLT App, you can:
+**Optional expansion batteries and accessories**
 
-- Monitor real-time device status and current power
-- Check battery level and charge/discharge status
-- View daily/weekly/monthly/yearly energy generation and consumption statistics
-- Configure energy strategies, schedules, and perform firmware upgrades
+Expansion battery, wall brackets and screws. Check quantities against the packing list supplied with the battery.
 
-📥 For first-time use, please complete the [App download, account registration, and device setup](https://docs.indevolt.com/docs/app/installation).
+![Optional battery module for SolidFlex 3600 AC](./img/packing-3600-ac-battery.png)
+
+### Installation
+
+Choose a dry, sheltered location away from direct sunlight, flames and standing water.
+
+#### Dimensions {#dimensions-3600-ac}
+
+**SolidFlex 3600 AC main unit** dimensions **425 × 260 × 300 mm**(width × depth × height).
+
+![SolidFlex 3600 AC dimensions](./img/dimensions-3600-ac.png)
+
+#### Installation steps {#installation-3600-ac}
+
+This example uses one SolidFlex 3600 AC and two expansion batteries.
+
+1. Install four feet under the bottom battery.
+
+   ![Install the four feet](./img/install-3600-ac-feet.png)
+
+2. Minimum clearance between the rear heat sink and the wall **30 mm**. If the supplied installation guide specifies a larger clearance, follow that guide.
+
+   ![Rear ventilation clearance](./img/install-3600-ac-clearance.png)
+
+3. Adjust all four feet until the unit is stable and level. Check with a spirit level.
+4. Remove the connector covers under the main unit and at the top and bottom of the intermediate battery. Keep the rubber cover underneath the bottom battery in place.
+5. Align the connectors, stack the batteries and place the main unit on top.
+
+   <img src={require("./img/install-3600-ac-stack.png").default} alt="Main unit above two expansion batteries" width="250" />
+
+6. Use M4 Phillips screws to attach the L-shaped wall brackets on both sides of the battery immediately below the main unit. Secure adjacent modules with M4 Phillips screws.
+7. Mark the wall holes on both sides. Drill bit diameter **8 mm** , drilling depth **60 mm** .
+8. Fit plastic plugs in the holes and secure the brackets to the wall with M5 × 60 self-tapping screws.
+
+   <img src={require("./img/install-3600-ac-bracket-v3.png").default} alt="Secure the L-shaped brackets to the wall" width="560" />
+
+### Electrical connections
+
+A qualified electrician must make the electrical connections. Connect protective earth first, then connect to the grid via **port 5 (GRID IN/OUT)** . For PV modules connected through an inverter, use the appropriate AC coupling port.
+
+<img src={require("./overview/img/appearance-3600-ac.png").default} alt="SolidFlex 3600 AC ports. 2 ON/OFF, 5 grid, 6 PV-IN AC, 7 backup." width="520" />
+
+### AC coupling
+
+For a third-party single-phase grid-connected solar inverter, use **port 6 (PV-IN AC)**.
+
+Maximum AC coupling input power on the grid **4600 W**, off the grid **1800 W**.
+
+The PV inverter converts DC from the solar panels on the right into AC. The power flows through **PV-IN AC** to the SolidFlex 3600 AC on the left.
+
+<img src={require("./img/ac-coupling-3600-ac.png").default} alt="AC coupling with SolidFlex 3600 AC, third-party grid-connected PV inverter, solar panels and household loads" width="600" />
+
+
+### Power on {#power-on-3600-ac}
+
+Check all wiring and fasteners. With the unit off, press and hold the **ON/OFF button** for 2 seconds.
+
+<img src={require("./img/power-on-3600-ac.png").default} alt="SolidFlex 3600 AC startup. Press ON/OFF. Blue LEDs light up from the center outwards." width="600" />
+
+After startup, check the status in the INDEVOLT app.
+
+<span id="indevolt-app"></span>
+
+### INDEVOLT App
+
+In the INDEVOLT app you can
+
+- Monitor device status and power in real time
+- Check battery charge and charging or discharging status
+- View daily, weekly, monthly and annual generation and consumption statistics
+- Configure energy strategies, schedule tasks and update firmware
+
+📥 Before first use, complete [app download, registration and device setup](../app/installation.md).

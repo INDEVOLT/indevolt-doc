@@ -44,25 +44,23 @@ The system supports gradual expansion. Users can start with a single device and 
 
 ---
 
-## 3. Supported Devices
+## 3. Supported Devices {#supported-devices}
 
 The following models can be used as main or sub units:
 
-<table>
-<thead>
+<table><thead>
   <tr>
     <th></th>
-    <th colspan="2">Centralized Cluster</th>
-    <th colspan="2">Coordinated Cluster</th>
-  </tr>
-</thead>
+    <th colSpan="2">Centralized cluster</th>
+    <th colSpan="2">Coordinated cluster</th>
+  </tr></thead>
 <tbody>
   <tr>
-    <td>Model</td>
-    <td>Main</td>
-    <td>Sub</td>
-    <td>Main</td>
-    <td>Sub</td>
+    <td>**Model**</td>
+    <td>**Primary unit**</td>
+    <td>**Secondary unit**</td>
+    <td>**Primary unit**</td>
+    <td>**Secondary unit**</td>
   </tr>
   <tr>
     <td>BK1600</td>
@@ -99,15 +97,18 @@ The following models can be used as main or sub units:
     <td>✅</td>
     <td>✅</td>
   </tr>
+  <tr>
+    <td>SolidFlex 3600 AC</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
 </tbody>
 </table>
 
 :::info
-
-- Mixed clusters combining SolidFlex / PowerFlex series and BK series have not been fully validated and is not recommended. However, SolidFlex and PowerFlex series models can be connected in parallel with each other.
-- During cluster operation:
-  - PV input through the **PV port** is supported
-
+In a centralized cluster, BK1600 can only be a secondary unit. In a coordinated cluster it can take either role. Mixing BK units with SolidFlex or PowerFlex has not been fully verified. When combining SolidFlex and PowerFlex, check the roles above. PV modules can connect to the PV ports during parallel operation.
 :::
 
 ---
@@ -250,43 +251,60 @@ Ensure that the maximum system output power complies with local electrical stand
 
 The maximum AC input/output capability of each device model is as follows:
 
-| Model       | Maximum AC Output/Input Power |
-| ----------- | ----------------------------- |
-| BK Series   | 1200 W                        |
-| 2000 Series | 2400 W                        |
-| 1200 Series | 1200 W                        |
-| 3000 Series | 3000 W                        |
+| Model | Maximum AC output/input |
+| --------- | --------------------- |
+| BK series   | 1200 W                |
+| SF1200 series | 1200 W                |
+| SF/PF2000 series | 2400 W                |
+| SF/PF3000 series | 3000 W                |
 
 ### 6.2 Maximum AC Input Power
 
 After parallel connection, multiple devices can support AC input simultaneously.
 
-Maximum cluster AC input power = Sum of the maximum AC input power of all cluster devices
-
 ### 6.3 Maximum AC Output Power
 
 The maximum AC output power after parallel connection depends on the cluster mode.
 
-* **Coordinated cluster:**
-  Maximum cluster AC output power = Sum of the maximum AC output power of all cluster devices
+#### Centralized cluster
 
-* **Centralized cluster:**
-  The AC input and output of all devices are ultimately connected to the grid through the main device. Therefore, the AC output capability is limited by the power capacity of the main device.
+All units connect to the grid through the primary unit. Its rating limits AC output.
 
-  | Main Model | Maximum Cluster AC Output Power |
-  | ------------ | ------------------------------- |
-  | BK1600 Ultra | 2300 W                          |
-  | 2000 Series  | 3600 W                          |
-  | 1200 Series  | 2300 W                          |
-  | 3000 Series  | 3600 W                          |
+| Primary unit | Primary only | With secondary units |
+| --- | ---: | ---: |
+| BK1600 Ultra | 1200 W | 2300 W |
+| SF1200 series | 1200 W | 2300 W |
+| SF/PF2000 series | 2400 W | 3600 W |
+| SF/PF3000 series | 3000 W | 3600 W |
+
+#### Coordinated cluster
+
+Maximum AC output is the sum of the individual limits of all connected units.
+
+| Model | Per unit | Cluster with this primary unit |
+| --- | ---: | ---: |
+| BK1600 series | 1200 W | 1200–7200 W |
+| SF1200 series | 1200 W | 1200–7200 W |
+| SF/PF2000 series | 2400 W | 2400–8400 W |
+| SF/PF3000 series | 3000 W | 3000–9000 W |
+
+**Example · Coordinated cluster**
+
+2400 W (SF/PF2000, Primary unit) + 1200 W (BK1600, Secondary unit) + 3000 W (SF/PF3000, Secondary unit) = **6600 W**.
+
+**Set the AC output limit in the INDEVOLT app**
+
+1. Go to Me → Cluster settings → Create cluster.
+2. Select the cluster mode, communication method and [supported devices](#supported-devices) for each role.
+3. Set the AC output limit. The tables give the maximum for each configuration. You can select a lower value within the app’s range.
 
 :::note
-When devices are configured as a cluster, connecting microinverters and loads through the bypass port may cause inaccurate power display. This function is still being optimized.
+When microinverters and loads are connected to the backup port in a cluster, power readings may be inaccurate. Improvements are in progress.
 :::
 
 ---
 
-## 7. Cluster Power Distribution
+## 7. Cluster Power Distribution {#power-allocation}
 
 During cluster operation, the system automatically distributes power based on device SOC and load conditions. Therefore:
 - Different devices may output different power levels
@@ -300,7 +318,6 @@ Typical system behavior under different load conditions:
 | Below 200W    | Only the device with the highest SOC supplies power |
 | 200W ~ 500W   | Two devices with higher SOC share the load |
 | Above 500W    | All sub devices participate and distribute power based on SOC ratio |
-
 
 ---
 

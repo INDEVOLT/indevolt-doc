@@ -150,6 +150,7 @@ Afin de garantir la stabilité du système, toutes les API HTTP sont soumises au
 | --------------------------------- | ------------ |
 | Intervalle de requête recommandé  | ≥ 5 secondes |
 | Intervalle minimal pris en charge | 1 seconde    |
+| Temps de réponse | 1 seconde |
 
 
 ### 2.3 Codes d’erreur {#errors}

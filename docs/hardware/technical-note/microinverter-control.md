@@ -5,6 +5,8 @@ description: Learn about the different control strategies adopted by the Indevol
 
 # Bypass Socket Microinverter Control Guide
 
+> This guide currently applies only to the SF/PF2000 series.
+
 When a microinverter is connected to the bypass socket (Backup), the system adopts different control strategies based on grid-connected or off-grid status:
 
 - **Off-grid**: Actively reduces microinverter power generation by adjusting the output frequency.
@@ -69,7 +71,7 @@ A: It automatically recovers after 15 minutes. If the anomaly still exists, it w
 
 ## 5. Notes
 
-1. This document applies to the PowerFlex 2000 / SolidFlex 2000 series.
+1. This document currently applies only to the SF/PF2000 series.
 2. Off-grid frequency regulation requires the microinverter to support frequency-power response. Please verify compatibility before use.
 3. All parameters are typical values; actual values depend on the firmware version and on-site settings.
 

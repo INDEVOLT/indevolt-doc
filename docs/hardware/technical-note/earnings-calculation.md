@@ -5,6 +5,8 @@ description: Learn how the Indevolt micro-storage system calculates PV earnings,
 
 # Explanation of Earnings Calculation Method
 
+> This guide applies to all micro storage models except the BK1600 series.
+
 In the Indevolt App, you may see data such as "Today's Earnings," "PV Earnings," or "Storage Earnings." How are these numbers calculated?
 
 Simply put: the system compares "how much you would spend without PV and storage" with "how much you actually spend now." The difference is your earnings.

@@ -1,173 +1,229 @@
 ---
 title: Accessoire vervangen
-description: Vervang de WiFi+LAN-module en migreer apparaatinstellingen en historische gegevens.
+description: Controleer de compatibiliteit van de UbiHub, vervang de communicatiemodule en zet instellingen en historische gegevens over in de INDEVOLT-app.
 ---
 
 # Accessoire vervangen
 
-Deze handleiding is van toepassing op de volgende modellen:
+## Compatibiliteit met de hoofdeenheid controleren
 
-* PowerFlex 2000
-* PowerFlex 2000 Eco
-* PowerFlex 3000 AC
-* PowerFlex 3000 Hybrid
-* SolidFlex 2000
-* SolidFlex 2000 Eco
-* SolidFlex 3000 AC
+Controleer vóór aankoop of demontage of uw model op de compatibiliteitslijst van de te installeren UbiHub staat.
 
-## Voorbereiding
-
-Controleer of de verpakking onbeschadigd is. Open de verpakking, haal alle onderdelen eruit en controleer aan de hand van de paklijst of het aantal en de modellen van de accessoires correct zijn.
-
-<img src={require("./img/packing_list.png").default} width="960"/>
-
----
-
-## Stap 1. Verwijder de oude module
+| Nr. | Accessoire | Compatibele modellen |
+| --- | --- | --- |
+| 1 | UbiHub | SolidFlex 2000, SolidFlex 2000 Eco, PowerFlex 2000, PowerFlex 2000 Eco |
 
 :::warning
-Zorg ervoor dat het apparaat is uitgeschakeld voordat u de module vervangt.
+
+- **Door de UbiHub te vervangen verandert het serienummer (SN) van de hoofdeenheid.** Noteer vooraf het oorspronkelijke SN. Vervang daarna beide SN-labels volgens [stap 4](#sn-labels). De app herkent het apparaat vervolgens aan het **nieuwe SN**.
+- Bij vroege versies van de PowerFlex 2000 en SolidFlex 2000 kan de UbiHub niet worden vervangen. Geef bij twijfel het model en het oorspronkelijke SN door aan [INDEVOLT-ondersteuning](https://www.indevolt.com/pages/contact-us). Wacht met vervangen tot de compatibiliteit is bevestigd.
 :::
 
-**1. Verwijder de bevestigingsschroeven**
+## Kennismaken met de UbiHub
 
-Gebruik de meegeleverde schroevendraaier om de 6 schroeven van de module te verwijderen.
+Hier leest u hoe u de UbiHub-communicatiemodule van de hoofdeenheid vervangt, de accessoiregegevens in de INDEVOLT-app bijwerkt en apparaatinstellingen en historische gegevens overzet.
 
-> Opmerking: Bewaar de schroeven zorgvuldig. U heeft deze nodig bij de installatie van de nieuwe module.
+### Inhoud van de verpakking
 
-<img src={require("./img/remove_screws.png").default} width="360"/>
+Controleer of de verpakking intact is. Controleer aan de hand van de afbeelding het model, de aantallen, de schroevendraaier en de nieuwe serienummerlabels.
 
-**2. Verwijder de oude module**
+<img src={require("./img/packing_list.png").default} alt="Inhoud van de verpakking" width="960"/>
+
+### Poorten en communicatiemogelijkheden
+
+Van voren gezien zit onderaan links de **LAN**-poort en rechts de **RS485**-poort. Beide zijn RJ45-aansluitingen. Controleer de opschriften om verwisseling te voorkomen.
+
+<div style={{display:'flex',flexWrap:'wrap',alignItems:'center',gap:'1rem 2rem',marginBottom:'1.5rem'}}>
+  <div style={{flex:'1 1 14rem',display:'flex',justifyContent:'center',overflow:'hidden',background:'white',borderRadius:'0.5rem'}}>
+    <img src={require("./img/ubihub_front.jpg").default} alt="Poorten en communicatiemogelijkheden" style={{width:'14rem',height:'22rem',objectFit:'cover',transform:'scale(1.48)'}} />
+  </div>
+  <div style={{flex:'3 1 24rem',minWidth:0}}>
+    {[
+      ['LAN','Via een netwerkkabel verbinden met een router of switch','Bekabelde verbinding','#lan'],
+      ['RS485','Andere INDEVOLT-apparaten met RS485 via een kabel aansluiten','Bedrading','#rs485'],
+      ['Wi-Fi','Verbinden met uw wifi-thuisnetwerk','Netwerk instellen','https://docs.indevolt.com/nl/docs/app/add-device/#stap-3-netwerkconfiguratie'],
+      ['LoRa','Draadloos verbinden met LoRa-apparaten zoals meters','Apparaten koppelen','https://docs.indevolt.com/nl/docs/hardware/technical-note/lora/#procedure'],
+      ['Bluetooth LE','Rechtstreeks verbinden met uw telefoon via Bluetooth LE zonder thuisnetwerk','Directe verbinding','https://docs.indevolt.com/nl/docs/app/profile/#8-directe-apparaatverbinding']
+    ].map(([name,usage,label,url],i) => (
+      <div key={name} style={{padding:'0.75rem 0',borderTop:i?'1px solid var(--ifm-color-emphasis-200)':'none'}}>
+        <div style={{display:'flex',alignItems:'baseline',justifyContent:'space-between',flexWrap:'wrap',gap:'0.5rem'}}>
+          <strong>{name}</strong>
+          <a href={url} style={{fontSize:"0.9rem",whiteSpace:"nowrap"}}>{label} <span aria-hidden="true">→</span></a>
+        </div>
+        <div style={{marginTop:'0.15rem',color:'var(--ifm-color-emphasis-800)'}}>{usage}</div>
+      </div>
+    ))}
+  </div>
+</div>
+
+## Vervangingsprocedure
+
+### Stap 1. Voorbereiding
+
+:::warning[Schakel de voeding uit vóór demontage]
+Koppel de externe ingangen los en schakel het apparaat uit volgens de instructies voor uw model in [In- en uitschakelen](../basic/power-on-off.md). Controleer vóór demontage of het apparaat spanningsloos is.
+:::
+
+### Stap 2. Oude module verwijderen
+
+**1. Zes schroeven verwijderen**
+
+Verwijder de zes bevestigingsschroeven met de meegeleverde schroevendraaier.
+
+> Bewaar de schroeven voor de nieuwe module.
+
+<img src={require("./img/remove_screws.png").default} alt="Zes schroeven verwijderen" width="360"/>
+
+**2. Oude module verwijderen**
 
 Trek de module voorzichtig recht uit de sleuf.
 
-<img src={require("./img/remove_module.png").default} width="360"/>
+<img src={require("./img/remove_module.png").default} alt="Oude module verwijderen" width="360"/>
 
-**3. Koppel de communicatiekabel los**
+**3. Communicatiekabel loskoppelen**
 
-Druk op de vergrendeling van de connector en trek vervolgens de communicatiekabel voorzichtig los.
+Houd het lipje van de stekker ingedrukt en trek de kabel voorzichtig los.
 
-<img src={require("./img/unplug_cable.png").default} width="360"/>
+<img src={require("./img/unplug_cable.png").default} alt="Communicatiekabel loskoppelen" width="360"/>
 
 :::tip
-Controleer na het verwijderen van de module of de sleuf en de schroefgaten overeenkomen met de nieuwe module.
+Controleer of de schroefgaten van de nieuwe module overeenkomen met die van de sleuf. Zo niet, stop dan en neem contact op met de technische ondersteuning. Forceer de module nooit.
 
-<img src={require("./img/model_confirmation.png").default} width="360"/>
+<img src={require("./img/model_confirmation.png").default} alt="Controleer of de schroefgaten van de nieuwe module overeenkomen met die van de sleuf" width="360"/>
 :::
 
----
+### Stap 3. Nieuwe module installeren
 
-## Stap 2. Installeer de nieuwe module
+**1. Communicatiekabel aansluiten**
 
-**1. Sluit de communicatiekabel aan**
+Steek de kabel in de juiste poort van de nieuwe module en controleer of deze goed vastzit.
 
-Steek de communicatiekabel in de juiste aansluiting op de nieuwe printplaat en controleer of deze stevig is aangesloten.
+<img src={require("./img/connect_cable.png").default} alt="Communicatiekabel aansluiten" width="360"/>
 
-<img src={require("./img/connect_cable.png").default} width="360"/>
+**2. Nieuwe module plaatsen**
 
-**2. Installeer de nieuwe module**
+Lijn de module uit met de sleuf en schuif deze voorzichtig helemaal naar binnen.
 
-Lijn de nieuwe module uit met de sleuf en schuif deze voorzichtig naar binnen totdat deze volledig op zijn plaats zit.
+<img src={require("./img/install_module.png").default} alt="Nieuwe module plaatsen" width="360"/>
 
-<img src={require("./img/install_module.png").default} width="360"/>
+**3. Module vastzetten**
 
-**3. Bevestig de module**
+Plaats de zes schroeven terug en draai ze vast met de schroevendraaier.
 
-Gebruik de eerder verwijderde 6 schroeven om de module vast te zetten en draai ze stevig aan met de schroevendraaier.
+<img src={require("./img/fasten_screws.png").default} alt="Module vastzetten" width="360"/>
 
-<img src={require("./img/fasten_screws.png").default} width="360"/>
+**4. Installatie controleren**
 
-**4. Controleer de installatie**
-
-Controleer het volgende:
+Controleer de volgende punten.
 
 * De module is volledig geplaatst.
-* Alle schroeven zijn stevig vastgedraaid.
-* De afdekplaat zit stevig vast en vertoont geen speling.
+* Alle schroeven zijn stevig aangedraaid.
+* De afdekking zit stevig vast en beweegt niet.
 
-<img src={require("./img/check_installation.png").default} width="360"/>
+<img src={require("./img/check_installation.png").default} alt="Installatie controleren" width="360"/>
 
-**5. Breng het nieuwe serienummerlabel aan**
+### Stap 4. Nieuwe serienummerlabels aanbrengen {#sn-labels}
 
-Gebruik het nieuwe SN-label uit de verpakking om het oorspronkelijke serienummerlabel van het apparaat af te dekken. De App zal het apparaat identificeren aan de hand van het nieuwe serienummer.
+Plak de meegeleverde labels op beide plaatsen over het oude serienummer (SN). Laat de overige gegevens op het typeplaatje zichtbaar. De app herkent het apparaat aan het nieuwe SN.
 
-Zorg ervoor dat de oorspronkelijke labels op beide onderstaande locaties correct zijn afgedekt:
+* Oorspronkelijk label rechtsboven op het apparaat
 
-* Het oorspronkelijke serienummerlabel rechtsboven op het apparaat
+  <img src={require("./img/cover_sn1.png").default} alt="Oorspronkelijk label rechtsboven op het apparaat" width="720"/>
 
-  <img src={require("./img/cover_sn1.png").default} width="720"/>
+* Oorspronkelijk SN op het typeplaatje aan de zijkant
 
-* Het typeplaatje aan de zijkant van het apparaat
+  <img src={require("./img/cover_sn2.png").default} alt="Oorspronkelijk SN op het typeplaatje aan de zijkant" width="600"/>
 
-  <img src={require("./img/cover_sn2.png").default} width="600"/>
 
----
+## Vervanging afronden in de app
 
-## Stap 3. Werk de apparaatgegevens bij in de App
+Controleer de bevestiging en schakel het apparaat weer in volgens de instructies voor uw model. Schakel Bluetooth in en houd uw telefoon tijdens het hele proces bij het apparaat.
 
-:::tip
-Controleer voordat u begint het volgende:
+### 1. Accessoiregegevens bijwerken
 
-- Bluetooth op uw telefoon is ingeschakeld.
-- Het apparaat is ingeschakeld.
-- Houd uw telefoon tijdens het hele proces zo dicht mogelijk bij het apparaat.
+1. Open in de INDEVOLT-app de instellingen van het betreffende apparaat en tik op **Accessory Replacement** (Accessoire vervangen).
+2. Scan de **QR-code op de nieuwe module**.
+3. Tik op **Next** (Volgende), controleer de gegevens in **Replacement Confirmation** (Vervanging bevestigen) en tik op **OK** als alles klopt.
+4. Wacht tot het systeem de accessoiregegevens heeft bijgewerkt en de apparaatinstellingen automatisch heeft overgezet, inclusief de clusterinstellingen, de belastingsbron en de gekoppelde apparaten.
+5. Tik na bevestiging van de update op **Next** (Volgende).
+
+<img src={require("./img/accessory_replacement.png").default} alt="Accessoire vervangen" width="240"/>
+<img src={require("./img/scan_qr_code.png").default} alt="Scan de QR-code op de nieuwe module" width="240"/>
+<img src={require("./img/accessory_info.png").default} alt="Accessoiregegevens bijwerken" width="240"/>
+<img src={require("./img/confirm_replacement.png").default} alt="Tik op Next (Volgende), controleer de gegevens in Replacement Confirmation (Vervanging bevestigen) en tik op OK als alles klopt" width="240"/>
+<img src={require("./img/connect_accessory.png").default} alt="Wacht tot het systeem de accessoiregegevens heeft bijgewerkt en de apparaatinstellingen automatisch heeft overgezet, inclusief de clusterinstellingen, de belastingsbron en de gekoppelde apparaten" width="240"/>
+<img src={require("./img/connect_accessory_success.png").default} alt="Tik na bevestiging van de update op Next (Volgende)" width="240"/>
+
+### 2. Historische gegevens overzetten
+
+Historische gegevens worden apart van de instellingen overgezet. Kies een optie.
+
+- **Nu overzetten.** Tik op **Start Migration** (Migratie starten). De overdracht verloopt automatisch in de cloud. U kunt deze pagina verlaten.
+- **Later overzetten.** Tik op **Skip** (Overslaan). Start de overdracht later vanuit de [vervangingsgeschiedenis](#history).
+
+<img src={require("./img/data_sync.png").default} alt="Historische gegevens overzetten" width="240"/>
+<img src={require("./img/skip_data_sync.png").default} alt="Later overzetten" width="240"/>
+
+### 3. Opnieuw verbinden met het netwerk
+
+Voer voor wifi de netwerknaam (SSID) en het wachtwoord in, tik op **Set Up** (Instellen) en wacht op de verbindingsbevestiging.
+
+Zie [LAN aansluiten](#lan) voor een bekabelde verbinding.
+
+<img src={require("./img/wifi_settings.png").default} alt="Opnieuw verbinden met het netwerk" width="240"/>
+<img src={require("./img/wifi_connected.png").default} alt="Opnieuw verbinden met het netwerk" width="240"/>
+
+### 4. Vervanging controleren en geschiedenis bekijken {#history}
+
+Ga naar **Settings** > **Accessory Replacement** en open **Replacement History** (Vervangingsgeschiedenis).
+
+- Zoek de vermelding op tijdstip en controleer of de apparaatinstellingen zijn overgezet.
+- Bekijk hier de voortgang en het resultaat van de overdracht van historische gegevens. Hebt u deze overgeslagen, tik dan bij de juiste vermelding op **Start Migration**.
+- Ga terug naar de apparaatpagina. Controleer of het apparaat online is en controleer de clusterinstellingen, de belastingsbron en de gekoppelde apparaten.
+
+<img src={require("./img/replacement_history.png").default} alt="Vervanging controleren en geschiedenis bekijken" width="240"/>
+
+## Randapparatuur aansluiten
+
+Alleen LAN en RS485 vereisen kabels. Bij een kant-en-klare kabel die op beide poorten past, hoeft u geen stekkers aan te krimpen.
+
+:::warning[Schakel de voeding uit vóór het aansluiten]
+Controleer of het apparaat spanningsloos is voordat u kabels aansluit. Schakel het pas na het aansluiten weer in. Controleer de opschriften en verwissel LAN en RS485 nooit.
 :::
 
-### 1. Werk de apparaatgegevens bij
+### 1. LAN aansluiten {#lan}
 
-1. Ga naar de apparaatinstellingen en tik op **Accessoire Vervangen**.
+Verbind de **LAN**-poort van de UbiHub via een netwerkkabel met een router of switch. Controleer na het inschakelen de netwerkverbinding.
 
-2. Scan de QR-code op het nieuwe accessoire.
+Zie [Modbus gebruiken](https://docs.indevolt.com/nl/docs/hardware/open-data/modbus/#4-gebruik) om gegevens uit te lezen of het apparaat via het lokale netwerk te bedienen.
 
-3. Tik op **Volgende**, controleer de informatie onder **Bevestiging van Vervanging** en tik vervolgens op **Bevestigen** om door te gaan.
+### 2. RS485 aansluiten {#rs485}
 
-4. Wacht totdat het vervangingsproces is voltooid.
+Verbind de **RS485**-poort van de UbiHub met de **RS485**-poort van een ander INDEVOLT-apparaat dat RS485 ondersteunt.
 
-   > Tijdens dit proces worden de accessoiregegevens automatisch bijgewerkt en worden apparaatinstellingen gemigreerd, waaronder clusterinstellingen, instellingen voor de belastingsbron en gekoppelde apparaten.
+#### Pinbezetting van RS485 (RJ45) {#rs485-pins}
 
-5. Tik op **Volgende** zodra de accessoiregegevens succesvol zijn bijgewerkt.
+Raadpleeg dit gedeelte alleen als u zelf een RS485-kabel maakt of verlengt. **De tabel geldt alleen voor de RS485-poort van de UbiHub en niet voor de LAN-poort.**
 
-<img src={require("./img/accessory_replacement.png").default} width="240"/>
-<img src={require("./img/scan_qr_code.png").default} width="240"/>
-<img src={require("./img/accessory_info.png").default} width="240"/>
-<img src={require("./img/confirm_replacement.png").default} width="240"/>
-<img src={require("./img/connect_accessory.png").default} width="240"/>
-<img src={require("./img/connect_accessory_success.png").default} width="240"/>
+RJ45-pinnen en T568B-draadkleuren
 
-### 2. Migreer historische gegevens
+> Van links naar rechts ziet u de draadkleuren per pin, de volgorde van pinnen 1–8 en de acht afzonderlijke aders.
 
-Tik op **Migratie Starten** om de historische gegevens te migreren.
+Pinbezetting
 
-Als u de historische gegevens nog niet wilt migreren, tik dan op **Overslaan**. U kunt de migratie later ook starten via [Vervangingsgeschiedenis](#4-bekijk-de-vervangingsgeschiedenis).
+| Pin | Aanduiding | Functie |
+| --- | --- | --- |
+| 1 | GND | Aarding van de afscherming |
+| 2 | GND | Aarding van de afscherming |
+| 3 | N.C. | Niet gebruikt |
+| 4 | RS485 A | RS485-differentieelsignaal A |
+| 5 | RS485 B | RS485-differentieelsignaal B |
+| 6 | N.C. | Niet gebruikt |
+| 7 | DC 5 V | Voeding voor externe apparaten, maximale bedrijfsstroom 200 mA |
+| 8 | DC 5 V | Voeding voor externe apparaten, maximale bedrijfsstroom 200 mA |
 
-<img src={require("./img/data_sync.png").default} width="240"/>
-<img src={require("./img/skip_data_sync.png").default} width="240"/>
+:::note
+De afbeelding toont de T568B-kleurvolgorde als voorbeeld. Controleer de pinnummers en verbind pin 4 (A) met klem A en pin 5 (B) met klem B van het externe apparaat.
 
-### 3. Verbind het apparaat opnieuw met het netwerk
-
-1. Voer de Wi-Fi-naam (SSID) en het wachtwoord in en tik op **Bevestigen**.
-2. Wacht totdat de netwerkverbinding tot stand is gebracht.
-
-<img src={require("./img/wifi_settings.png").default} width="240"/>
-<img src={require("./img/wifi_connected.png").default} width="240"/>
-
----
-
-## 4. Bekijk de vervangingsgeschiedenis
-
-Om eerdere vervangingen te bekijken, gaat u naar: **Instellingen > Accessoire Vervangen**.
-
-In **Vervangingsgeschiedenis** kunt u:
-
-* Vervangingsrecords bekijken, inclusief de vervangingstijd, de status van de instellingenmigratie en de status van de migratie van historische gegevens.
-* Op **Migratie Starten** tikken bij een record om naar de migratiepagina te gaan. Als de migratie van historische gegevens nog niet is gestart, kunt u deze hier starten.
-
-<img src={require("./img/accessory_replacement.png").default} width="240"/>
-<img src={require("./img/replacement_history.png").default} width="240"/>
-<img src={require("./img/device_migration.png").default} width="240"/>
-
-:::info
-- Nadat de migratie van historische gegevens is gestart, wordt deze automatisch via de cloud uitgevoerd. U hoeft niet op de migratiepagina te blijven.
-
-- U kunt de voortgang en status van de migratie op elk moment bekijken in **Vervangingsgeschiedenis**.
+Een afgeschermde twistedpairkabel wordt aanbevolen. Pinnen 1 en 2 dienen voor de aarding van de afscherming.
 :::

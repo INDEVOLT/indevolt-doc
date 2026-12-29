@@ -1,9 +1,9 @@
 ---
-title: PG3000Series
-description: PG3000Series Firmware-Versionsverlauf
+title: SF/PF3000-Serie
+description: SF/PF3000-Serie Firmware-Versionsverlauf
 ---
 
-# PG3000Series
+# SF/PF3000-Serie
 
 :::info[Geltungsbereich]
 Diese Firmware wird je Produktserie veröffentlicht und nicht nach einem einzelnen Modell benannt. Die folgenden Modelle derselben Serie teilen denselben Firmware-Satz:

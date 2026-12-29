@@ -1,56 +1,76 @@
 ---
-title: Productmodel onderscheid
-description: Guide
+title: "Productmodellen"
+description: INDEVOLT-hoofdeenheden en uitbreidingsaccu’s, capaciteit, PV-ingangen en firmwareseries
 ---
 
-# Productmodel onderscheid
+# Productmodellen
 
-Dit document behandelt de volgende productmodellen:
 
-- SolidFlex 2000  
-- SolidFlex 2000Eco  
-- PowerFlex 2000  
-- PowerFlex 2000Eco  
-- SFA1800  
-- PFA2000  
-- SolidFlex 1200  
-- SolidFlex 3000 Hybrid  
-- SolidFlex 3000 AC  
-- PowerFlex 3000 Hybrid  
-- PowerFlex 3000 AC  
-- SFA3600  
-- PFA4000  
+Deze gids heeft betrekking op de volgende modellen.
 
----
+## Hoofdeenheden
 
-## Modelaanduiding
+- BK1600
+- BK1600 Ultra
+- SolidFlex 1200
+- SolidFlex 2000
+- SolidFlex 2000Eco
+- PowerFlex 2000
+- PowerFlex 2000Eco
+- SolidFlex 3000 Hybrid
+- SolidFlex 3000 AC
+- PowerFlex 3000 Hybrid
+- PowerFlex 3000 AC
+- SolidFlex 3000 AC Pro
+- SolidFlex 3000 Hybrid Pro
+- SolidFlex 3600 AC
 
-Neem **PowerFlex 3000 Hybrid** als voorbeeld:
+## Batterijmodellen
+
+- SFA1800
+- PFA2000
+- SFA3600
+- SFA4000
+- PFA4000
+- SFA4000Pro
+
+## Modelidentificatie
+
+Voorbeeld met PowerFlex 3000 Hybrid
 
 <img src={require("./img/model-explanation.png").default} width="240"/>
 
-⑴: Producttype  
-⑵: Vermogen  
-⑶: Versieaanduiding  
+⑴ Productnaam  
+⑵ Vermogen  
+⑶ Versie  
 
 
+### Vergelijking van hoofdeenheden {#main-unit-models}
 
-| Hoofdunit model        | Producttype            | Vermogen | Versie |
-| ---------------------- | ---------------------- | -------- | ------ |
-| SolidFlex 2000         | Half-solid batterijtype | 2400 W   | Met PV |
-| SolidFlex 2000Eco      | Half-solid batterijtype | 2400 W   | Zonder PV |
-| PowerFlex 2000         | Lithium-ijzerfosfaat batterijtype | 2400 W | Met PV |
-| PowerFlex 2000Eco      | Lithium-ijzerfosfaat batterijtype | 2400 W | Zonder PV |
-| SolidFlex 1200         | Half-solid batterijtype | 1200 W   | Met PV |
-| SolidFlex 3000 Hybrid  | Half-solid batterijtype | 3000 W   | Met PV |
-| SolidFlex 3000 AC      | Half-solid batterijtype | 3000 W   | Zonder PV |
-| PowerFlex 3000 Hybrid  | Lithium-ijzerfosfaat batterijtype | 3000 W | Met PV |
-| PowerFlex 3000 AC      | Lithium-ijzerfosfaat batterijtype | 3000 W | Zonder PV |
+| Model hoofdeenheid | Vermogen | Versie | Ingebouwde batterijcapaciteit | Ingebouwd batterijtype |
+| --------------------- | ----- | -------- | --- | ---------------- |
+| BK1600 | 1200W | Met PV | 1636 Wh | Lithium-ijzerfosfaat |
+| BK1600 Ultra | 1200W | Met PV | 1636 Wh | Lithium-ijzerfosfaat |
+| SolidFlex 1200 | 1200W | Met PV | 1792 Wh | Halfvaste accu |
+| SolidFlex 2000 | 2400W | Met PV | 1792 Wh | Halfvaste accu |
+| SolidFlex 2000Eco | 2400W | Zonder PV | 1792 Wh | Halfvaste accu |
+| PowerFlex 2000 | 2400W | Met PV | 2009.6 Wh | Lithium-ijzerfosfaat |
+| PowerFlex 2000Eco | 2400W | Zonder PV | 2009.6 Wh | Lithium-ijzerfosfaat |
+| SolidFlex 3000 Hybrid | 3000W | Met PV | 1792 Wh | Halfvaste accu |
+| SolidFlex 3000 AC | 3000W | Zonder PV | 1792 Wh | Halfvaste accu |
+| PowerFlex 3000 Hybrid | 3000W | Met PV | 2016 Wh | Lithium-ijzerfosfaat |
+| PowerFlex 3000 AC | 3000W | Zonder PV | 2016 Wh | Lithium-ijzerfosfaat |
+| SolidFlex 3000 AC Pro | 3000W | Zonder PV | 2009.6 Wh | Halfvaste accu |
+| SolidFlex 3000 Hybrid Pro | 3000W | Met PV | 2009.6 Wh | Halfvaste accu |
+| SolidFlex 3600 AC | 3680W | Zonder PV | 4019.2 Wh | Halfvaste accu |
 
+### Vergelijking van uitbreidingsaccu’s {#battery-pack-generations}
 
-| Batterijmodel | Producttype            | Capaciteit |
-| ------------- | ---------------------- | ---------- |
-| SFA1800       | Half-solid batterijtype | 1800 Wh    |
-| PFA2000       | Lithium-ijzerfosfaat batterijtype | 2000 Wh |
-| SFA3600       | Half-solid batterijtype | 3600 Wh    |
-| PFA4000       | Lithium-ijzerfosfaat batterijtype | 4000 Wh    |
+| Batterijmodellen | Capaciteit per batterij | Firmwareserie | Batterijtype | Versie |
+| ---------- | -------- | ---------- | -------- | -------- |
+| SFA1800 | 1792 Wh | SFA/PFA, SFA/PFA_G2 | Halfvaste accu | Zonder PV |
+| PFA2000 | 2009.6 Wh | SFA/PFA, SFA/PFA_G2 | Lithium-ijzerfosfaat | Zonder PV |
+| SFA3600 | 3584 Wh | SFA/PFA_G3 | Halfvaste accu | Zonder PV |
+| SFA4000 | 4019.2 Wh | SFA/PFA_G3 | Halfvaste accu | Zonder PV |
+| PFA4000 | 4032 Wh | SFA/PFA_G3 | Lithium-ijzerfosfaat | Zonder PV |
+| SFA4000Pro | 4019.2 Wh | SFA/PFA_G3_PV | Halfvaste accu | Met PV |

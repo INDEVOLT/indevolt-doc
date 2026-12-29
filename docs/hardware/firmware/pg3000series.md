@@ -1,9 +1,9 @@
 ---
-title: PG3000Series
-description: PG3000Series Firmware Release Notes
+title: SF/PF3000 series
+description: SF/PF3000 series Firmware Release Notes
 ---
 
-# PG3000Series
+# SF/PF3000 series
 
 :::info[Scope]
 This firmware is released by product series, not named after a single model. The following models in the same series share the same firmware set:

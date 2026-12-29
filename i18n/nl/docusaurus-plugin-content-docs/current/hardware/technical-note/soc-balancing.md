@@ -5,6 +5,8 @@ description: Begrijp hoe het systeem automatisch corrigeert en beschermt wanneer
 
 # Uitleg over SOC-balancering van batterijen
 
+> Deze handleiding geldt voor alle micro-opslagsystemen behalve de BK1600-serie.
+
 ## 1. Wat is SOC-balancering
 
 SOC (State of Charge) geeft het laadniveau van een batterij in procenten weer. Wanneer meerdere batterijpacks op het micro-energiesysteem worden aangesloten, kunnen er ondanks identieke modellen verschillen ontstaan in laadniveau door gebruiksduur, temperatuur of belasting. In dat geval voert het systeem automatisch **SOC-balancering** uit om de laadniveaus van de batterijpakketten zo dicht mogelijk bij elkaar te brengen.
@@ -127,18 +129,3 @@ Alle batterijpakketten worden gelijktijdig geladen
 | 1.01.05 of hoger | Wanneer de totale SOC onder de noodreserve ligt, worden **eerst de batterijpakketten onder de noodreserve geladen**;<br />het laden stopt zodra de totale SOC de noodreserve bereikt |
 
 📌 Zie voor details: [Uitleg over bijlaadlogica](./recharge.md)
-
-### 7.3 Stand-by
-
-**◽ Stroomverbruik van de hoofdunit**
-
-Of de hoofdunit is uitgerust met een AC-hulpmodule bepaalt de energiebron in stand-by. Deze informatie wordt later in de app weergegeven.
-
-- Zonder hulpmodule: voeding via de eigen batterij (snellere SOC-daling)
-- Met hulpmodule: voeding via hulpmodule of netstroom (minder batterijverbruik)
-
-**◽ Batterijpack-verbruik**
-
-Ongeveer 2 W, altijd gevoed door de eigen batterij
-
-📌 Zie voor details: [Uitleg over standbyverbruik](./standby-power.md)

@@ -5,6 +5,8 @@ description: Einführung in die Tiefstandby-Funktion, Auslösebedingungen und Hi
 
 # Tiefstandby und Normaler Standby
 
+> Diese Anleitung gilt für alle Mikrospeichermodelle außer der BK1600-Serie.
+
 ## 1. Übersicht der Standby-Modi
 
 Wenn ein Energiespeichergerät vorübergehend keinen Lade- oder Versorgungsbedarf erkennt, wechselt das System in den Standby-Modus, um den Energieverbrauch des Geräts zu reduzieren. Im Standby-Modus überwacht das Gerät weiterhin den Batteriestatus und nimmt den Betrieb automatisch wieder auf, sobald ein Lade- oder Versorgungsbedarf erkannt wird.

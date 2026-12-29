@@ -51,7 +51,7 @@ description: 了解微储如何与电表、插座等设备通信，以及数据�
     </tr></thead>
   <tbody>
     <tr>
-      <td rowspan="3">Shelly</td>
+      <td rowSpan="3">Shelly</td>
       <td>单相电表</td>
       <td>Shelly Pro EM</td>
     </tr>
@@ -93,7 +93,7 @@ description: 了解微储如何与电表、插座等设备通信，以及数据�
   </tr></thead>
 <tbody>
   <tr>
-    <td rowspan="3">Shelly</td>
+    <td rowSpan="3">Shelly</td>
     <td>单相电表</td>
     <td>Shelly EM<br />Shelly EM Gen3</td>
   </tr>

@@ -5,6 +5,8 @@ description: Découvrez comment le système de micro-stockage Indevolt calcule l
 
 # Explication de la méthode de calcul des revenus
 
+> Ce guide s’applique à tous les modèles de microstockage, à l’exception de la série BK1600.
+
 Dans l'application Indevolt, vous pouvez voir des données telles que « Revenu du jour », « Revenu photovoltaïque » ou « Revenu du stockage ». Comment ces chiffres sont-ils calculés ?
 
 En termes simples : le système compare « combien vous dépenseriez sans photovoltaïque ni stockage » avec « combien vous dépensez réellement aujourd'hui ». La différence correspond à vos revenus.

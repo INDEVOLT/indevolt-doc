@@ -70,5 +70,26 @@
   "sidebar.appSidebar.category.Brand Connection.link.generated-index.description": {
     "message": "\n            Connectez vos appareils énergétiques domestiques aux marques prises en charge. Sur la page Profil, appuyez sur Connexion aux Marques, sélectionnez la marque à connecter et suivez le guide correspondant ci-dessous pour obtenir les identifiants API requis ou d’autres informations d’autorisation.\n            ",
     "description": "The generated-index page description for category Brand Connection in sidebar appSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indicators and ports": {
+    "message": "Voyants et ports"
+  },
+  "sidebar.tutorialSidebar.category.Home Assistant integration": {
+    "message": "Intégration de Home Assistant"
+  },
+  "sidebar.tutorialSidebar.category.Quick Start": {
+    "message": "Démarrage rapide"
+  },
+  "sidebar.tutorialSidebar.link.BK1600 series": {
+    "message": "Série BK1600"
+  },
+  "sidebar.tutorialSidebar.link.SF1200 series": {
+    "message": "Série SF1200"
+  },
+  "sidebar.tutorialSidebar.link.SF/PF2000 and SF/PF3000 series": {
+    "message": "Séries SF/PF2000 et SF/PF3000"
+  },
+  "sidebar.tutorialSidebar.link.SF3600 series": {
+    "message": "Série SF3600"
   }
 }

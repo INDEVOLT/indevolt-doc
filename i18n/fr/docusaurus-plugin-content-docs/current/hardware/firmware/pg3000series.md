@@ -1,9 +1,9 @@
 ---
-title: PG3000Series
-description: PG3000Series Historique des versions du firmware
+title: Série SF/PF3000
+description: Série SF/PF3000 Historique des versions du firmware
 ---
 
-# PG3000Series
+# Série SF/PF3000
 
 :::info[Périmètre]
 Ce firmware est publié par série de produits et non nommé d’après un modèle unique. Les modèles suivants d’une même série partagent le même ensemble de firmwares :

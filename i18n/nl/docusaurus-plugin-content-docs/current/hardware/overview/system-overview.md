@@ -1,122 +1,142 @@
 ---
-title: Systemopbouw en werkingsprincipe
-description: Inleiding tot de structuur en werking van het Indevolt-energieopslagsysteem
+title: "Systeemcomponenten en werking"
+description: "Componenten en werkingsprincipes van INDEVOLT-opslagsystemen"
 ---
 
-# Systemopbouw en werkingsprincipe
+# Systeemcomponenten en werking
 
-Indevolt-energieopslag is een slimme energieoplossing voor huishoudens en kleine verbruikstoepassingen, geschikt voor de volgende gebruikers:
+INDEVOLT levert slimme energieopslag voor woningen en kleine installaties.
 
-- Huishoudens met beperkte ruimte die toch een opslagoplossing willen gebruiken  
-- Gebruikers met bestaande of geplande zonnepanelen die overdag opgewekte energie ’s avonds willen gebruiken  
-- Gebruikers zonder zonnepanelen die via dynamische energietarieven hun energiekosten willen verlagen  
-- Gebruikers die meer inzicht willen in hun energieverbruik  
+- hebben beperkte ruimte voor energieopslag  
+- Hebben of van plan zijn zonnepanelen te installeren en 's nachts dagenergie willen gebruiken  
+- Wil profiteren van de gebruikstijden zonder zonnepanelen  
+- Betere controle over het huishoudelijk verbruik  
 
-Kort gezegd: het systeem slaat elektriciteit op, zodat je deze op het juiste moment kunt gebruiken.
+Bewaar nu elektriciteit en gebruik het wanneer het het meest nuttig is.
 
 ## Hoe werkt het systeem?
 
-Het Indevolt-energiesysteem omvat meerdere modellen. Verschillende modellen hebben verschillende aansluitmogelijkheden en zijn geschikt voor uiteenlopende scenario’s.
+Het diagram maakt gebruik van een **SolidFlex 2000 met een SFA1800 uitbreidingsbatterij** om componenten, verbindingen en energiestromen te illustreren. Aansluitingen en functies variëren per model. [modelcompatibiliteitstabel](#model-module-compatibility) en vergelijk uw model met het diagram om ondersteunde verbindingen en functies te identificeren.
 
-### SolidFlex 2000 / PowerFlex 2000
+<div style={{overflowX:"auto"}}>
+<svg viewBox="0 0 3840 1578" role="img" aria-label="Energiestroom met directe zonne-ingang of een micro-inverter op een compatibele wisselstroom-gekoppelde back-uppoort." style={{width:"100%",minWidth:"760px",display:"block",background:"white"}}>
+  <image href={require("./img/solidflex-2000-energy-flow-v2.png").default} width="3840" height="1578" />
+  <g fill="#343b42" fontFamily="Arial, sans-serif" textAnchor="middle">
+    <rect x="705" y="205" width="810" height="90" fill="white" />
+    <text x="1110" y="267" fontSize="53">Extra batterij (optioneel)</text>
+    <rect x="1960" y="362" width="660" height="90" fill="white" />
+    <text x="2290" y="424" fontSize="58">Laden / ontladen</text>
+    <rect x="985" y="535" width="500" height="90" fill="white" />
+    <text x="1235" y="597" fontSize="58">DC-ingang</text>
+    <rect x="2360" y="535" width="500" height="90" fill="white" />
+    <text x="2610" y="597" fontSize="58">Netaansluiting</text>
+    <rect x="110" y="935" width="780" height="90" fill="white" />
+    <text x="500" y="997" fontSize="58">PV-panelen (optioneel)</text>
+    <rect x="2820" y="935" width="550" height="90" fill="white" />
+    <text x="3095" y="997" fontSize="58">Huisinstallatie</text>
+    <rect x="3380" y="935" width="360" height="90" fill="white" />
+    <text x="3560" y="997" fontSize="58">Net</text>
+    <rect x="1820" y="1110" width="590" height="90" fill="white" />
+    <text x="2115" y="1172" fontSize="58">AC-koppeling</text>
+    <rect x="2600" y="1110" width="320" height="90" fill="white" />
+    <text x="2760" y="1172" fontSize="58">Back-up</text>
+    <rect x="1140" y="1418" width="810" height="90" fill="white" />
+    <text x="1545" y="1480" fontSize="58">Micro-omvormer</text>
+    <rect x="2690" y="1418" width="740" height="90" fill="white" />
+    <text x="3060" y="1480" fontSize="58">Back-upcontact</text>
+    <rect x="3430" y="1418" width="410" height="90" fill="white" />
+    <text x="3635" y="1480" fontSize="44">Back-upbelasting</text>
+  </g>
+</svg>
+</div>
 
-Dit systeem is geschikt voor gebruikers met nieuwe zonnepanelen en ondersteunt directe DC-aansluiting:
+### modelcompatibiliteitstabel {#model-module-compatibility}
 
-- Directe PV-oplading van de batterij  
-- Prioriteit voor zonne-energie voor huishoudelijk verbruik  
-- Gebruik van opgeslagen energie in de avond of tijdens piekuren om kosten te verlagen  
+| Model | Directe PV-input | AC-koppeling | Uitbreiding batterij | Noodvermogen (EPS) |
+| --- | :---: | :---: | :---: | :---: |
+| BK1600 | ✅ | ❌ | ❌ | ❌ |
+| BK1600 Ultra | ✅ | ✅ | ❌ | ✅ |
+| SolidFlex 1200 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid Pro | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC Pro | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3600 AC | ❌ | ✅ | ✅ | ✅ |
 
-Typisch werkingsproces:
+:::info[Opmerking]
 
-1. Overdag met zonlicht: zonnepanelen wekken elektriciteit op, die eerst direct naar huishoudelijke apparaten gaat.  
-2. Overschot: overtollige energie wordt automatisch opgeslagen in de batterijmodule.  
-3. ’s Nachts of tijdens piekuren: wanneer zonne-energie onvoldoende is, levert de batterij stroom aan de woning.  
+✅ Ondersteund, ❌ Niet ondersteund. Voor bedrading, bedrijfsmodi en vermogenslimieten zie [Snelstart](../quick-start.md). Zie voor EPS-uitvoercijfers [Specificaties van de hoofdeenheid](../tech-specs/power-tech-specs.md).
 
-Het systeem werkt volledig automatisch op basis van instellingen en actuele belasting.
-
-### SolidFlex 2000 ECO / PowerFlex 2000 ECO
-
-De ECO-serie heeft geen DC-ingang voor zonnepanelen en ondersteunt geen directe PV-aansluiting. Kenmerken:
-
-- Aansluiting via het stopcontact op het elektriciteitsnet  
-- Laden van de batterij tijdens daluren met lage stroomprijs  
-- Ontladen tijdens piekuren of wanneer nodig om kosten te besparen  
-
-**Geschikt voor:**
-
-- Bestaande installaties met AC-gekoppelde zonnepanelen  
-- Gebieden met dynamische energietarieven  
-- Draagbare of noodstroomtoepassingen  
-
-Typisch werkingsproces:
-
-- Lage tarieven: het systeem laadt de batterij op vanuit het net  
-- Hoge tarieven: het huishouden gebruikt stroom uit de batterij  
-- Bij lage batterijstatus: overschakeling naar netstroom en wachten op volgende goedkope periode  
-
-Volledig automatisch en te monitoren via de app.
+:::
 
 ## Systeemcomponenten
 
-Het systeem bestaat uit de volgende hoofdcomponenten:
+Het systeem omvat de volgende hoofdcomponenten.
 
 :::tip
-Afhankelijk van het model kunnen interfaces verschillen. Raadpleeg altijd het specifieke productmodel.
+Poortconfiguraties variëren. Controleer uw specifieke model.
 :::
 
-### 1. Opslaghoofdeenheid
+### 1. Hoofdeenheid
 
-De opslaghoofdeenheid is het centrale besturingssysteem en bepaalt hoe energie wordt gebruikt.
+De hoofdeenheid regelt hoe energie wordt gebruikt.
 
-Belangrijkste functies:
+Belangrijkste functies
 
-- Omzetting van DC (zonne-energie/batterij) naar AC voor huishoudelijk gebruik  
-- Bepalen of energie direct wordt gebruikt, opgeslagen of teruggeleverd aan de batterij  
-- Real-time bewaking van systeemstatus en veiligheid  
-- Uitvoeren van vermogenslimieten en netbeheerstrategieën  
-- Communicatie met de app via Wi-Fi voor data en instellingen  
+- Omzetten van gelijkstroom van zonnepanelen of batterijen naar wisselstroom voor huishoudelijke apparaten
+- Beslis of u onmiddellijk stroom wilt gebruiken, bewaar deze of ontlaad de batterij.
+- Monitoren in real time voor veilige en stabiele prestaties
+- Toepassen van vermogenslimieten en netregelingsinstellingen
+- Communiceren met de app via Wi-Fi om instellingen te ontvangen en gegevens te uploaden
 
 ### 2. Batterijmodule
 
-De batterijmodule is verantwoordelijk voor energieopslag:
+Batterijmodules slaan energie op en geven deze vrij.
 
-- Opslag van overtollige zonne-energie  
-- Levering van energie tijdens nacht, bewolking of piekverbruik  
-- Modulaire uitbreiding van capaciteit mogelijk  
-- Compact stapelbaar ontwerp met de hoofdeenheid  
+- Opslagoverschot aan zonne-energie
+- Energievoorziening 's nachts, op bewolkte dagen of tijdens de piekvraag
+- De capaciteit geleidelijk uitbreiden met extra modules
+- Stapelmodules met de hoofdeenheid voor compacte installatie
 
-Extra modules kunnen worden toegevoegd om capaciteit te vergroten.
+Compatibele hoofdeenheden accepteren uitbreidingsbatterijen. BK1600 en BK1600 Ultra hebben ingebouwde batterijen en kunnen geen uitbreidingsbatterijen accepteren.
 
-### 3. Zonnepanelen (optioneel)
+### 3. Zonnepanelen (facultatief)
 
-Zonnepanelen zetten zonlicht om in elektriciteit:
+Zonnepanelen zetten zonlicht om in elektriciteit en zijn een belangrijke energiebron.
 
-- Installatie op balkon, dak of andere zonnige locaties  
-- Prioriteit voor directe levering aan huishoudelijke apparaten  
-- Overschot wordt opgeslagen in de batterij  
-- Vermindert afhankelijkheid van het elektriciteitsnet  
+- Installeer op een zonnig balkon, terras of andere geschikte site
+- Levering huishoudelijke lasten eerst overdag en opslag overtollige energie
+- Verminderen van het vertrouwen op het net en lagere elektriciteitsrekeningen
+
+Voor opties voor zonne-verbinding per model zie [modelcompatibiliteitstabel](#model-module-compatibility).
 
 :::info
-- SolidFlex 2000 / PowerFlex 2000 **ECO** modellen ondersteunen geen directe PV-aansluiting  
-- Alle modellen kunnen functioneren als standalone opslagsysteem zonder zonnepanelen  
+Alle modellen kunnen worden gebruikt voor opslag zonder zonnepanelen.
 :::
+
 
 ### 4. INDEVOLT App
 
-De INDEVOLT App is de belangrijkste interface voor gebruikers.
+De INDEVOLT app is de belangrijkste interface voor uw opslagsysteem.
 
-Functies:
+Gebruik de app om
 
-- Real-time monitoring van productie, verbruik en batterijstatus  
-- Instellen van energiemodi en laad-/ontlaadstrategieën  
-- Beheer van apparaten en firmware-updates  
-- Volledige systeemstatus op elk moment inzichtelijk  
+- Track-productie, stroomverbruik en batterijlading in real time
+- Energiestrategieën vaststellen, zoals prioriteit voor zelfverbruik en oplaadschema's
+- Devices beheren en firmware bijwerken
+- Bediening van het monitorsysteem op elk moment
 
 ### 5. Accessoires en hulpcomponenten
 
-Voor veilige en stabiele werking bevat het systeem ook:
+Accessoires voor een veilige en stabiele bediening zijn onder andere
 
-- Voedingskabels voor aansluiting op het elektriciteitsnet (afhankelijk van lokale regelgeving)  
-- Montagebeugels en bevestigingsmaterialen voor installatie  
+- Stroomkabels voor stopcontacten voor huishoudens. Stroom wordt beperkt door systeemontwerp en lokale netvoorschriften.
+- Montagebeugels en bevestigingsmiddelen voor een veilige installatie
 
-Alle componenten zijn ontworpen voor compatibiliteit en veiligheid binnen het systeem.
+Alle accessoires komen overeen met het systeemontwerp voor compatibiliteit en veilige bediening.

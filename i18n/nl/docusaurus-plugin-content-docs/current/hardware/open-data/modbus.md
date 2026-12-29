@@ -16,7 +16,7 @@ Via Modbus kunnen Home Energy Management Systems (HEMS), computersystemen of sys
 INDEVOLT-energieopslagsystemen ondersteunen de volgende twee Modbus-communicatiemethoden:
 
 - **Modbus TCP**: Modbus-gegevens worden via Ethernet verzonden. Nadat het apparaat met het lokale netwerk is verbonden, kunnen HEMS of computersystemen via het IP-adres van het apparaat toegang krijgen tot het energieopslagsysteem voor gegevensuitlezing en besturing.
-- **Modbus RTU**: Modbus-gegevens worden via een RS485-bus verzonden. Apparaten worden via een RS485-communicatiekabel verbonden en het masterapparaat leest gegevens door middel van polling. (Momenteel niet ondersteund, wordt later beschikbaar gesteld.)
+- **Modbus RTU**: Modbus-gegevens worden via een RS485-bus verzonden. Apparaten worden via een RS485-communicatiekabel verbonden en het masterapparaat leest gegevens door middel van polling.
 
 Beide methoden gebruiken hetzelfde Modbus-protocol en bieden toegang tot dezelfde apparaatgegevens. Het verschil zit alleen in het communicatiemedium en de verbindingsmethode.
 

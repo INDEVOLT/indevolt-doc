@@ -5,6 +5,8 @@ description: Erfahren Sie, wie die Batterie Energie reserviert und den Netzbezug
 <span id="indevolt-peak-shaving"></span>
 
 # Bedienungsanleitung Spitzenlastbegrenzung
+
+> Diese Anleitung gilt für alle Mikrospeichermodelle außer der BK1600-Serie.
 Erfahren Sie, wie die Batterie Energie reserviert und den Netzbezug bei Lastspitzen senkt.
 
 ---

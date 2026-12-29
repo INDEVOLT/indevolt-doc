@@ -42,23 +42,23 @@ Het systeem ondersteunt stapsgewijze uitbreiding. Gebruikers kunnen beginnen met
 
 ---
 
-## 3. Ondersteunde apparaten
+## 3. Ondersteunde apparaten {#supported-devices}
 
 De volgende modellen kunnen worden gebruikt als hoofd- of subapparaat:
 
 <table><thead>
   <tr>
     <th></th>
-    <th colspan="2">Gecentraliseerd cluster</th>
-    <th colspan="2">Gecoördineerd cluster</th>
+    <th colSpan="2">Gecentraliseerd cluster</th>
+    <th colSpan="2">Gecoördineerd cluster</th>
   </tr></thead>
 <tbody>
   <tr>
-    <td>Model</td>
-    <td>Hoofd</td>
-    <td>Sub</td>
-    <td>Hoofd</td>
-    <td>Sub</td>
+    <td>**Model**</td>
+    <td>**Hoofdeenheid**</td>
+    <td>**Secundaire eenheid**</td>
+    <td>**Hoofdeenheid**</td>
+    <td>**Secundaire eenheid**</td>
   </tr>
   <tr>
     <td>BK1600</td>
@@ -95,15 +95,18 @@ De volgende modellen kunnen worden gebruikt als hoofd- of subapparaat:
     <td>✅</td>
     <td>✅</td>
   </tr>
+  <tr>
+    <td>SolidFlex 3600 AC</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
 </tbody>
 </table>
 
 :::info
-
-- De clusterwerking tussen SolidFlex / PowerFlex-modellen en de BK-serie is niet volledig gevalideerd en wordt daarom niet aanbevolen. SolidFlex- en PowerFlex-modellen kunnen echter met elkaar in een cluster worden gecombineerd.
-- Tijdens clustergebruik:
-  - Ondersteunt het systeem aansluiting van zonnepanelen via de **PV-interface**
-
+In een gecentraliseerd cluster kan de BK1600 alleen als secundaire eenheid werken. In een gecoördineerd cluster zijn beide rollen mogelijk. De combinatie van BK met SolidFlex of PowerFlex is niet volledig getest. Controleer bij een combinatie van SolidFlex en PowerFlex de rollen in de tabel. Bij parallel bedrijf kunnen zonnepanelen op de PV-poorten worden aangesloten.
 :::
 
 ---
@@ -243,43 +246,60 @@ Zorg ervoor dat het maximale uitgangsvermogen van het systeem voldoet aan de lok
 
 De maximale AC-ingangs-/uitgangscapaciteit van afzonderlijke apparaten is als volgt:
 
-| Model      | Maximaal AC-uitgangs-/ingangsvermogen |
-| ---------- | ------------------------------------- |
-| BK-serie   | 1200 W                                |
-| 2000-serie | 2400 W                                |
-| 1200-serie | 1200 W                                |
-| 3000-serie | 3000 W                                |
+| Model | Maximaal AC-uitgangs-/ingangsvermogen |
+| --------- | --------------------- |
+| BK-serie   | 1200 W                |
+| SF1200-serie | 1200 W                |
+| SF/PF2000-serie | 2400 W                |
+| SF/PF3000-serie | 3000 W                |
 
 ### 6.2 Maximaal AC-ingangsvermogen
 
 Na het instellen van een cluster kunnen meerdere apparaten tegelijkertijd AC-energie opnemen.
 
-Maximaal AC-ingangsvermogen van het cluster = som van het maximale AC-ingangsvermogen van alle clusterapparaten
-
 ### 6.3 Maximaal AC-uitgangsvermogen
 
 Het maximale AC-uitgangsvermogen van een cluster is afhankelijk van de clustermethode.
 
-* **Gecoördineerd cluster:**
-  Maximaal AC-uitgangsvermogen van het cluster = som van het maximale AC-uitgangsvermogen van alle clusterapparaten
+#### Gecentraliseerd cluster
 
-* **Gecentraliseerd cluster:**
-  De AC-ingang en AC-uitgang van alle apparaten worden uiteindelijk via het hoofdapparaat op het elektriciteitsnet aangesloten. Daarom wordt het AC-uitgangsvermogen beperkt door de capaciteit van het hoofdapparaat.
+Alle apparaten zijn via de hoofdeenheid op het net aangesloten. Het vermogen hiervan begrenst het AC-uitgangsvermogen.
 
-  | Model hoofdapparaat | Maximaal AC-uitgangsvermogen van het cluster |
-  | ------------------- | -------------------------------------------- |
-  | BK1600 Ultra        | 2300 W                                       |
-  | 2000-serie          | 3600 W                                       |
-  | 1200-serie          | 2300 W                                       |
-  | 3000-serie          | 3600 W                                       |
+| Hoofdeenheid | Alleen hoofdeenheid | Met secundaire eenheden |
+| --- | ---: | ---: |
+| BK1600 Ultra | 1200 W | 2300 W |
+| SF1200-serie | 1200 W | 2300 W |
+| SF/PF2000-serie | 2400 W | 3600 W |
+| SF/PF3000-serie | 3000 W | 3600 W |
+
+#### Gecoördineerd cluster
+
+Het maximale AC-uitgangsvermogen is de som van de maximale vermogens van alle aangesloten eenheden.
+
+| Model | Per eenheid | Cluster met deze hoofdeenheid |
+| --- | ---: | ---: |
+| BK1600-serie | 1200 W | 1200–7200 W |
+| SF1200-serie | 1200 W | 1200–7200 W |
+| SF/PF2000-serie | 2400 W | 2400–8400 W |
+| SF/PF3000-serie | 3000 W | 3000–9000 W |
+
+**Voorbeeld · Gecoördineerd cluster**
+
+2400 W (SF/PF2000, Hoofdeenheid) + 1200 W (BK1600, Secundaire eenheid) + 3000 W (SF/PF3000, Secundaire eenheid) = **6600 W**.
+
+**Het AC-uitgangsvermogen beperken in de INDEVOLT-app**
+
+1. Ga naar Ik → Clusterinstellingen → Cluster aanmaken.
+2. Selecteer de modus, communicatiemethode en [ondersteunde apparaten](#supported-devices) per rol.
+3. Stel de AC-uitgangslimiet in. De tabellen tonen het maximum per configuratie. Een lagere waarde binnen het bereik van de app is mogelijk.
 
 :::note
-Tijdens clusterbedrijf kan het aansluiten van micro-omvormers en belastingen via de bypass-aansluiting leiden tot onnauwkeurige vermogensweergaven. Deze functie wordt momenteel verder geoptimaliseerd.
+Met micro-omvormers en belastingen op de back-uppoort in een cluster kan de vermogensweergave onnauwkeurig zijn. Er wordt aan verbeteringen gewerkt.
 :::
 
 ---
 
-## 7. Vermogensverdeling in het cluster
+## 7. Vermogensverdeling in het cluster {#power-allocation}
 
 Tijdens clustergebruik verdeelt het systeem het vermogen automatisch op basis van het batterijniveau en de belasting:
 

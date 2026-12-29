@@ -5,6 +5,8 @@ description: Leer hoe de batterij capaciteit reserveert en het netverbruik verla
 <span id="indevolt-peak-shaving"></span>
 
 # Handleiding pieklastbegrenzing
+
+> Deze handleiding geldt voor alle micro-opslagsystemen behalve de BK1600-serie.
 Leer hoe de batterij capaciteit reserveert en het netverbruik verlaagt tijdens piekuren.
 
 ---

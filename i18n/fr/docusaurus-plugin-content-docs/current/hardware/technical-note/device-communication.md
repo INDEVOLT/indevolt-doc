@@ -52,7 +52,7 @@ Les données sont récupérées via une API HTTP sur le réseau local, avec une 
     </tr></thead>
   <tbody>
     <tr>
-      <td rowspan="3">Shelly</td>
+      <td rowSpan="3">Shelly</td>
       <td>Compteur monophasé</td>
       <td>Shelly Pro EM</td>
     </tr>
@@ -93,7 +93,7 @@ Les appareils suivants ne sont pas encore intégrés au système micro-stockage 
   </tr></thead>
 <tbody>
   <tr>
-    <td rowspan="3">Shelly</td>
+    <td rowSpan="3">Shelly</td>
     <td>Compteur monophasé</td>
     <td>Shelly EM<br />Shelly EM Gen3</td>
   </tr>

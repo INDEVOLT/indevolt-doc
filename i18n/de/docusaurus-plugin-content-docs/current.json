@@ -70,5 +70,26 @@
   "sidebar.appSidebar.category.Brand Connection.link.generated-index.description": {
     "message": "\n            Verbinden Sie Ihre Heimenergiegeräte mit unterstützten Marken. Tippen Sie auf der Profilseite auf „Energie-Integrationen“, wählen Sie die gewünschte Marke aus und folgen Sie der entsprechenden Anleitung unten, um die erforderlichen API-Zugangsdaten oder andere Autorisierungsinformationen zu erhalten.\n            ",
     "description": "The generated-index page description for category Brand Connection in sidebar appSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indicators and ports": {
+    "message": "Anzeigen und Anschlüsse"
+  },
+  "sidebar.tutorialSidebar.category.Home Assistant integration": {
+    "message": "Home Assistant-Integration"
+  },
+  "sidebar.tutorialSidebar.category.Quick Start": {
+    "message": "Schnellstart"
+  },
+  "sidebar.tutorialSidebar.link.BK1600 series": {
+    "message": "BK1600-Serie"
+  },
+  "sidebar.tutorialSidebar.link.SF1200 series": {
+    "message": "SF1200-Serie"
+  },
+  "sidebar.tutorialSidebar.link.SF/PF2000 and SF/PF3000 series": {
+    "message": "Serien SF/PF2000 und SF/PF3000"
+  },
+  "sidebar.tutorialSidebar.link.SF3600 series": {
+    "message": "SF3600-Serie"
   }
 }

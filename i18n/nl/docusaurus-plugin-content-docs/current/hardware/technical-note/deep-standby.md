@@ -5,6 +5,8 @@ description: Introductie van de diepe standbyfunctie, activeringsvoorwaarden en 
 
 # Diepe standby en normale standby
 
+> Deze handleiding geldt voor alle micro-opslagsystemen behalve de BK1600-serie.
+
 ## 1. Overzicht van standbymodi
 
 Wanneer een energieopslagsysteem tijdelijk geen laad- of voedingsbehoefte heeft, schakelt het systeem over naar de standbymodus om het energieverbruik van het apparaat te verminderen. In de standbymodus blijft het apparaat de batterijstatus bewaken en wordt de normale werking automatisch hervat zodra een laad- of voedingsbehoefte wordt gedetecteerd.

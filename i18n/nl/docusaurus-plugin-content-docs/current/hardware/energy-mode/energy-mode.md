@@ -5,6 +5,10 @@ description: Begrijp hoe het opslagsysteem energie beheert en kies de juiste geb
 
 # Energiebeheer
 
+:::note
+De energiemodi in dit hoofdstuk gelden voor alle modellen voor micro-opslag.
+:::
+
 Energiebeheer bepaalt hoe het opslagsysteem op verschillende momenten en onder verschillende verbruiksomstandigheden laadt en ontlaadt.  
 Door de juiste gebruiksmodus te kiezen, bepaal je **waar de energie vandaan komt, wanneer deze wordt gebruikt en hoe deze wordt verdeeld**, waardoor de energie-efficiëntie wordt verhoogd en energiekosten worden verlaagd.
 
@@ -21,8 +25,33 @@ Het systeem biedt meerdere gebruiksmodi om aan verschillende huishoudelijke en t
 
 ## Overzicht van gebruiksmodi
 
-Het INDEVOLT-energiesysteem ondersteunt vier gebruiksmodi:
+Het INDEVOLT-energieopslagsysteem biedt twee soorten energiemodi.
 
 import DocCardList from '@theme/DocCardList';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
-<DocCardList />
+export function ModeCards({modes}) {
+  const base = useBaseUrl('/docs/hardware/energy-mode/');
+  const items = modes.map(([id, label]) => ({
+    type: 'link',
+    docId: 'hardware/energy-mode/' + id,
+    href: base + id,
+    label,
+  }));
+  return <DocCardList items={items} />;
+}
+
+**Standaardmodi (lokaal)**
+
+<ModeCards modes={[
+  ['self-consumption', 'Eigen verbruik'],
+  ['charge-discharge-schedule', 'Laad- en ontlaadschema'],
+  ['real-time-control', 'Realtime-Regeling'],
+]} />
+
+**Slimme modi (via de cloud)**
+
+<ModeCards modes={[
+  ['price-strategy', 'Dynamische prijsmodus'],
+  ['AI-strategy', 'AI-strategie'],
+]} />

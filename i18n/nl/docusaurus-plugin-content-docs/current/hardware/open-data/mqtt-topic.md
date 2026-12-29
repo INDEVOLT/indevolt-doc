@@ -45,17 +45,43 @@ De Key in het JSON-bericht komt overeen met het gegevenspunt van het apparaat, e
 
 **Voorbeeldbericht**
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+  <TabItem value="battery" label="battery_data" default>
+
 ```json
 {
-  "GW_SN": "xxxxxxxx",
-  "dataType": "gateway_data",
-  "firmwareVersion": "V140C.0B.0036",
-  "rssiWifi": "-41",
-  "ssidWifi": "QXTS",
-  "bssidWifi": "",
-  "iP": "190.160.3.167"
+    "GW_SN": "xxxxxxxxxx",
+    "dataType": "battery_data",
+    "1118": 10108,
+    "1109": 10045,
+    "1119": 138,
+    "1120": 10175,
+    "614": 1792,
+    "142": 3.59,
+    ...
 }
 ```
+
+  </TabItem>
+  <TabItem value="gateway" label="gateway_data">
+
+```json
+{
+    "GW_SN": "xxxxxxxxxx",
+    "dataType": "gateway_data",
+    "firmwareVersion": "V140C.0B.0036",
+    "rssiWifi": "-41",
+    "ssidWifi": "QXTS",
+    "bssidWifi": "",
+    "iP": "190.160.3.167"
+}
+```
+
+  </TabItem>
+</Tabs>
 
 ---
 

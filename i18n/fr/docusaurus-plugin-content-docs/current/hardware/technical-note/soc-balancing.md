@@ -5,6 +5,8 @@ description: Comprendre comment le système ajuste et protège automatiquement l
 
 # Équilibrage du SOC des batteries
 
+> Ce guide s’applique à tous les modèles de microstockage, à l’exception de la série BK1600.
+
 ## 1. Qu’est-ce que l’équilibrage du SOC
 
 Le SOC (State of Charge) représente le pourcentage de charge d’une batterie.
@@ -157,21 +159,3 @@ Toutes les batteries se chargent simultanément.
 | 1.01.05 ou supérieur | Lorsque le SOC total est inférieur au seuil, priorité aux batteries sous le seuil ; arrêt lorsque le SOC atteint le seuil |
 
 📌 Voir les détails : [Logique de recharge](./recharge.md)
-
-### 7.3 Veille
-
-**◽ Consommation de l’unité principale**
-
-La présence d’un module d’alimentation auxiliaire AC influence la source d’alimentation en veille. Cette information sera affichée dans l’application ultérieurement.
-
-Consommation en veille profonde de l’unité principale : environ 6 W
-
-- Sans module auxiliaire : alimenté par la **batterie interne**, ce qui entraîne une baisse plus rapide du SOC de l’unité principale  
-- Avec module auxiliaire : alimenté par le **module auxiliaire**, lequel utilise le réseau électrique lorsqu’il est connecté, réduisant ainsi la consommation de la batterie  
-
-
-**◽ Consommation des batteries**
-
-Environ 2 W, toujours alimentée par la batterie elle-même.
-
-📌 Voir : [Consommation en veille](./standby-power.md)

@@ -1,14 +1,22 @@
 ---
-title: Status en gegevens bekijken
-description: Bekijk apparaatstatus, opwekking en verbruiksstatistieken in de INDEVOLT App
+title: "Status en gegevens"
+description: "Bekijk apparaatstatus, generatie en verbruik in de INDEVOLT-app."
 ---
 
-# Status en gegevens bekijken
+# Status en gegevens
 
-Je kunt in de INDEVOLT App op elk moment de actuele status van het apparaat bekijken, evenals statistieken over opwekking, opslag en energieverbruik in je huishouden.
+Controleer op elk moment de huidige apparaatstatus en de statistieken over de productie, opslag en consumptie van huishoudelijke apparaten in de INDEVOLT-app.
 
-- **Apparaatstatus bekijken**  
-  Nadat je het apparaat in de app hebt toegevoegd, kun je op de apparaatkaart tikken om naar de [apparaatdetails](../../app/device.md#2-apparaatdetails) te gaan. Hier kun je informatie bekijken zoals verbindingsstatus, bedrijfsmodus en huidig vermogen.
+- **Apparaatstatus**  
+  Na het toevoegen van het apparaat, tikt u op de kaart op de pagina Apparaten om te openen [Details apparaat](../../app/device.md) en controleer de status van het netwerk, de bedrijfsmodus en het huidige vermogen.
 
-- **Opwek- en verbruiksgegevens bekijken**  
-  Tik in de onderste navigatiebalk van de app op [Statistieken](../../app/report.md) om het overzicht van huishoudelijke energiedata te openen. Hier kun je dagelijkse / wekelijkse / maandelijkse / jaarlijkse trends bekijken, evenals zonne-opwekking en een schatting van bespaarde energiekosten.
+
+- **Productie en consumptie**  
+    Tik in de onderste navigatiebalk op [Statistieken](../../app/report.md) de dagelijkse, wekelijkse, maandelijkse en jaarlijkse consumptietrends, zonne-energie en geschatte besparingen te zien.
+
+## Download de INDEVOLT-app
+
+- **iPhone**: [Downloaden in de App Store](https://apps.apple.com/cn/app/indevolt/id6740477657)
+- **Android**: [Zet het op Google Play](https://play.google.com/store/apps/details?id=com.indevolt.smarthome&pli=1)
+
+Beschikbaarheid is afhankelijk van uw app store regio.

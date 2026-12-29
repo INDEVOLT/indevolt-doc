@@ -1,9 +1,9 @@
 ---
-title: PG2000Series
-description: PG2000Series Firmware-Versionsverlauf
+title: SF/PF2000-Serie
+description: SF/PF2000-Serie Firmware-Versionsverlauf
 ---
 
-# PG2000Series
+# SF/PF2000-Serie
 
 :::info[Geltungsbereich]
 Diese Firmware wird je Produktserie veröffentlicht und nicht nach einem einzelnen Modell benannt. Die folgenden Modelle derselben Serie teilen denselben Firmware-Satz:
@@ -64,8 +64,8 @@ Das Firmware-Paket enthält die Firmware der Module CMS, Pfile, EMS, BMS MB, INV
 | 2025/12/10 | V1.00.57 | 1. Optimierung der PV-Leistungsverteilung im Parallelbetrieb<br />2. Verbesserung der PV-Priorität im Echtzeitmodus<br />3. Optimierung der Update-Logik<br />4. Beenden des Tiefstandby per kurzem Tastendruck hinzugefügt |
 | 2025/11/28 | V1.00.55 | 1. Optimierung der Update-Logik |
 | 2025/11/04 | V1.00.50 | 1. Optimierung des Tiefstandby-Modus (20 W bei offenem Bypass, 8 W bei geschlossenem Bypass)<br />2. Verbesserung der LED-Animation beim Ausschalten<br />3. Optimierung der Notstrom-SOC-Logik<br />4. Verbesserung der Update-Logik<br />5. Optimierung der PV-Logik<br />6. Verbesserung der Standby-Parameter im Echtzeitmodus<br />7. Reduzierung des Gesamtenergieverbrauchs<br />8. Unterstützung für fünftes Erweiterungsbatteriemodul (App derzeit nicht unterstützt, Hardware funktioniert) |
-| 2025/10/14 | V1.00.48 | 1. EPS-Modus als Standard beim Einschalten des Off-Grid-Ports<br />2. Einführung eines kritischen Lastmodus (App nicht verfügbar)<br />3. Automatische Volllade-Kalibrierung alle 15 Tage<br />4. Umstellung der Netzleistung auf AC-Leitungsmessung<br />5. Einführung eines Echtzeitsteuerungsmodus (App nicht verfügbar)<br />6. Optimierung des Tiefstandby-Modus<br />7. Verbesserung des Parallelbetriebs<br />8. Reduzierung des Standby-Verbrauchs |
-| 2025/08/04 | V1.00.43 | 1. Einführung von Parallelbetrieb, Netzparameter- und Grid-Regel-Einstellungen; Erhöhung der Einspeiseleistung auf 3600 W<br />2. LED-Steuerung und Bypass-Relais-Optimierung<br />3. Erhöhung der Entladeleistung auf 0,6P; Optimierung der SOC-Verteilung mehrerer Batteriemodule; AC-Ladeleistung standardmäßig 2400 W<br />4. Verbesserung des Niedriglade-SOC (2,8 %), Heiz- und MOS-Temperatursteuerung<br />5. Verbesserung des Überlastschutzes und Fehlerverhaltens<br />6. Firmware-Update ab SOC ≥ 5 % erlaubt; Optimierung der Abschalt- und Protokollfunktionen<br />7. Verbesserung von Echtzeit- und Zeitsteuerungsmodus |
+| 2025/10/14 | V1.00.48 | 1. EPS-Modus als Standard beim Einschalten des Off-Grid-Ports<br />2. Einführung eines kritischen Lastmodus (App nicht verfügbar)<br />3. Automatische Vollladung zur Kalibrierung, wenn der SOC innerhalb des Zeitraums (Standard 15 Tage) keine 100 % erreicht hat (noch nicht in der App verfügbar)<br />4. Umstellung der Netzleistung auf AC-Leitungsmessung<br />5. Einführung eines Echtzeitsteuerungsmodus (App nicht verfügbar)<br />6. Optimierung des Tiefstandby-Modus<br />7. Verbesserung des Parallelbetriebs<br />8. Reduzierung des Standby-Verbrauchs |
+| 2025/08/04 | V1.00.43 | 1. Parallelbetrieb sowie Einstellungen für Netzparameter und Netzanschlussregeln hinzugefügt. Leistungsgrenze im Netzbetrieb auf 3600 W angehoben.<br />2. Steuerung des LED-Streifens und des Bypass-Relais hinzugefügt und LED-Animationen optimiert.<br />3. Entladeleistung auf 0,6P erhöht und Leistungsverteilung zwischen mehreren Akkupacks nach Ladezustand (SOC) optimiert. Standardwert für die AC-Ladeleistung auf 2400 W gesetzt und Leistungsregelung des Mikrowechselrichters korrigiert.<br />4. Standby-Schwelle bei niedrigem Ladezustand auf 2,8 % gesenkt. Nachladelogik und MOS-Temperaturregelung optimiert und Leistungsaufteilung zwischen den Akkupacks angepasst.<br />5. Schutzreserve bei Überlast des Mikrowechselrichters erhöht und Auslösezeit auf 30 Sekunden verlängert. Selbstständig rücksetzbare Wechselrichterfehler lösen keine Folgeabschaltungen mehr aus.<br />6. EMS-Updates ab einem SOC von 5 % zugelassen. Abschaltdaten werden gespeichert und gemeldet. Speicherzugriffe optimiert, um ruckelnde Animationen zu reduzieren.<br />7. Meldung von Abschaltgrund, Zeitpunkt und Anzahl der Abschaltungen hinzugefügt. Echtzeit- und Zeitsteuerung verbessert. |
 | 2025/06/17 | V1.00.35 | / |
 | 2025/06/04 | V1.00.32 | / |
 

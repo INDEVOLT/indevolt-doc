@@ -78,7 +78,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 <Tabs>
-  <TabItem value="sf2000" label="PG1000Series/PG2000Series/PG3000Series" default>
+  <TabItem value="sf2000" label="SF1200 系列、SF/PF2000 系列、SF/PF3000 系列" default>
 
 <table><thead>
   <tr>
@@ -93,7 +93,7 @@ import TabItem from '@theme/TabItem';
   </tr></thead>
 <tbody>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>AC Output / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>AC Output / Settings</td>
   </tr>
   <tr>
     <td>11009</td>
@@ -116,7 +116,7 @@ import TabItem from '@theme/TabItem';
     <td>Grid Charging Enable (0 = Disable, 1 = Enable)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>AC Output / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>AC Output / Real Time Data</td>
   </tr>
   <tr>
     <td>2278</td>
@@ -149,7 +149,7 @@ import TabItem from '@theme/TabItem';
     <td>AC Input Frequency. Independent of charging/discharging status. Can be used for grid frequency detection.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>AC Output / Info</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>AC Output / Info</td>
   </tr>
   <tr>
     <td>11032</td>
@@ -162,7 +162,7 @@ import TabItem from '@theme/TabItem';
     <td>Rated grid-connected output power. This represents the maximum active output power of the inverter.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Info</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Info</td>
   </tr>
   <tr>
     <td>1109</td>
@@ -385,7 +385,7 @@ import TabItem from '@theme/TabItem';
     <td>Slave BMS5 software version. Parse the decimal value directly (e.g. 14501 → V1.45.01)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Settings</td>
   </tr>
   <tr>
     <td>6105</td>
@@ -398,7 +398,7 @@ import TabItem from '@theme/TabItem';
     <td>Backup SOC (%) Range:0-100</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Statistics</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Statistics</td>
   </tr>
   <tr>
     <td>6006</td>
@@ -521,7 +521,7 @@ import TabItem from '@theme/TabItem';
     <td>Daily Battery Discharge Energy</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Real Time Data</td>
   </tr>
   <tr>
     <td>9002</td>
@@ -904,7 +904,7 @@ import TabItem from '@theme/TabItem';
     <td>System SOC</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Real Time State</td>
   </tr>
   <tr>
     <td>6001</td>
@@ -1037,7 +1037,7 @@ import TabItem from '@theme/TabItem';
     <td>Slave Battery Pack 5 Heater Status</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Bypass / Statistics</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Bypass / Statistics</td>
   </tr>
   <tr>
     <td>9284</td>
@@ -1080,7 +1080,7 @@ import TabItem from '@theme/TabItem';
     <td>Daily Microinverter Energy Generation</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Bypass / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Bypass / Settings</td>
   </tr>
   <tr>
     <td>680</td>
@@ -1103,7 +1103,7 @@ import TabItem from '@theme/TabItem';
     <td>Critical Load Enable (higher priority than Smart Meter and Smart Socket)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Bypass / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Bypass / Real Time Data</td>
   </tr>
   <tr>
     <td>667</td>
@@ -1116,7 +1116,7 @@ import TabItem from '@theme/TabItem';
     <td>Bypass Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Bypass / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Bypass / Real Time State</td>
   </tr>
   <tr>
     <td>11039</td>
@@ -1129,7 +1129,7 @@ import TabItem from '@theme/TabItem';
     <td>Bypass Mode (The EMS automatically detects the current direction to determine the operating mode.)，0: EPS Mode；1: Microinverter Mode</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Cluster / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Cluster / Settings</td>
   </tr>
   <tr>
     <td>669</td>
@@ -1142,7 +1142,7 @@ import TabItem from '@theme/TabItem';
     <td>Cluster Type</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Grid / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Grid / Settings</td>
   </tr>
   <tr>
     <td>11010</td>
@@ -1155,7 +1155,7 @@ import TabItem from '@theme/TabItem';
     <td>Maximum Grid Feed-in Power.Range: 0-10800</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Inverter / Info</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Inverter / Info</td>
   </tr>
   <tr>
     <td>1119</td>
@@ -1218,7 +1218,7 @@ import TabItem from '@theme/TabItem';
     <td>Rated off-grid output power.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Inverter / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Inverter / Real Time Data</td>
   </tr>
   <tr>
     <td>2086</td>
@@ -1291,7 +1291,7 @@ import TabItem from '@theme/TabItem';
     <td>INV AC input/output power with direction. Positive = AC input (charging); Negative = AC output (discharging). Replaces the definition of register 114.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Inverter / Event</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Inverter / Event</td>
   </tr>
   <tr>
     <td>8100</td>
@@ -1304,7 +1304,7 @@ import TabItem from '@theme/TabItem';
     <td>INV Fault 1</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Inverter / Statistics</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Inverter / Statistics</td>
   </tr>
   <tr>
     <td>11007</td>
@@ -1347,7 +1347,7 @@ import TabItem from '@theme/TabItem';
     <td>Daily Off-grid Discharge Energy (INV output energy)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Inverter / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Inverter / Settings</td>
   </tr>
   <tr>
     <td>11011</td>
@@ -1360,7 +1360,7 @@ import TabItem from '@theme/TabItem';
     <td>Maximum INV Output Power.Range:0-3600</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Load / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Load / Real Time Data</td>
   </tr>
   <tr>
     <td>5000</td>
@@ -1373,7 +1373,7 @@ import TabItem from '@theme/TabItem';
     <td>Home Load Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Meter / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Meter / Real Time State</td>
   </tr>
   <tr>
     <td>7120</td>
@@ -1386,7 +1386,7 @@ import TabItem from '@theme/TabItem';
     <td>Meter Status</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
   </tr>
   <tr>
     <td>11016</td>
@@ -1399,7 +1399,7 @@ import TabItem from '@theme/TabItem';
     <td>Meter Phase U Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV / Info</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV / Info</td>
   </tr>
   <tr>
     <td>120</td>
@@ -1422,7 +1422,7 @@ import TabItem from '@theme/TabItem';
     <td>Rated MPPT power.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV / Statistics</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV / Statistics</td>
   </tr>
   <tr>
     <td>1502</td>
@@ -1435,7 +1435,7 @@ import TabItem from '@theme/TabItem';
     <td>PV Daily Energy Generation</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV / Real Time Data</td>
   </tr>
   <tr>
     <td>1632</td>
@@ -1568,7 +1568,7 @@ import TabItem from '@theme/TabItem';
     <td>PV4 Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV / Real Time State</td>
   </tr>
   <tr style={{ color: '#999' }}>
     <td><s>7119</s></td>
@@ -1651,7 +1651,7 @@ import TabItem from '@theme/TabItem';
     <td>PV4 Operating Status</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV / Event</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV / Event</td>
   </tr>
   <tr>
     <td>8138</td>
@@ -1694,7 +1694,7 @@ import TabItem from '@theme/TabItem';
     <td>PV4 Alarm Code</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Info</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Info</td>
   </tr>
   <tr>
     <td>1118</td>
@@ -1717,7 +1717,7 @@ import TabItem from '@theme/TabItem';
     <td>Platform protocol version. Used to identify the platform protocol version supported by the device. Parse the decimal value directly (e.g. 15 → V1.5).</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Real Time State</td>
   </tr>
   <tr>
     <td>11006</td>
@@ -1730,7 +1730,7 @@ import TabItem from '@theme/TabItem';
     <td>System Operating Status</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Settings</td>
   </tr>
   <tr>
     <td>11008</td>
@@ -1813,7 +1813,7 @@ import TabItem from '@theme/TabItem';
     <td>AC Charging Power，Charging power when battery SOC falls below Backup SOC. Configurable range: 100–2400 W.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Mode</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Mode</td>
   </tr>
   <tr>
     <td>7101</td>
@@ -2336,7 +2336,7 @@ import TabItem from '@theme/TabItem';
     <td>Simulated load for Time Slot 48 (30-minute interval, 48 time slots in total. For simplicity, only the first and last time slots are listed.)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>SN</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>SN</td>
   </tr>
   <tr>
     <td>0</td>
@@ -2349,7 +2349,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System Operating Information</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System Operating Information</td>
   </tr>
   <tr>
     <td>2101</td>
@@ -2372,7 +2372,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Cluster Information</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Cluster Information</td>
   </tr>
   <tr>
     <td>606</td>
@@ -2385,7 +2385,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Electrical Energy Information</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Electrical Energy Information</td>
   </tr>
   <tr>
     <td>2104</td>
@@ -2418,7 +2418,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
   </tr>
   <tr>
     <td>6002</td>
@@ -2458,7 +2458,7 @@ import TabItem from '@theme/TabItem';
     <td>Batt Cell1 V-MB</td>
     <td></td>
     <td>Indevolt.GetData</td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>SF1200 系列、SF/PF2000 系列、SF/PF3000 系列</td>
   </tr>
   <tr>
     <td>9011</td>
@@ -2468,7 +2468,7 @@ import TabItem from '@theme/TabItem';
     <td>Batt Cell2 V-MB</td>
     <td></td>
     <td>Indevolt.GetData</td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>SF1200 系列、SF/PF2000 系列、SF/PF3000 系列</td>
   </tr>
   <tr>
     <td>9016</td>
@@ -2671,7 +2671,7 @@ import TabItem from '@theme/TabItem';
     <td>SFA/PFA//SFA/PFA_G2//SFA/PFA_G3</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
   </tr>
   <tr>
     <td>1501</td>
@@ -2699,7 +2699,7 @@ import TabItem from '@theme/TabItem';
 </tr></thead>
 <tbody>
 <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>SN </td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>SN </td>
 </tr>
 <tr>
     <td>0</td>
@@ -2711,7 +2711,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
 </tr>
 <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Firmware Version Information </td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Firmware Version Information </td>
 </tr>
 <tr>
     <td>1118</td>
@@ -2750,7 +2750,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
 </tr>
 <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System Operating Information</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System Operating Information</td>
 </tr>
   <tr>
     <td>142</td>
@@ -2933,7 +2933,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Bypass power (Not applicable to BK1600)</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Bypass power (Not applicable to BK1600)</td>
 </tr>
 <tr>
     <td>667</td>
@@ -2945,7 +2945,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
 </tr>
 <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
   </tr>
   <tr>
     <td>6001</td>
@@ -3083,7 +3083,7 @@ import TabItem from '@theme/TabItem';
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
   </tr>
   <tr>
     <td>1501</td>
@@ -3269,7 +3269,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
   </tr></thead>
 <tbody>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>AC Output / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>AC Output / Settings</td>
   </tr>
   <tr>
     <td>11009</td>
@@ -3292,7 +3292,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Grid Charging Enable (0 = Disable, 1 = Enable)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Battery / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Battery / Settings</td>
   </tr>
   <tr>
     <td>6505</td>
@@ -3305,7 +3305,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Backup SOC (%) Range:0-100</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Grid / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Grid / Settings</td>
   </tr>
   <tr>
     <td>11010</td>
@@ -3318,7 +3318,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Maximum Grid Feed-in Power.Range: 0-10800</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
   </tr>
   <tr>
     <td>15203</td>
@@ -3341,7 +3341,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Meter Phase U Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Socket / Real Time State</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Socket / Real Time State</td>
   </tr>
   <tr>
     <td>18000</td>
@@ -3354,7 +3354,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Smart Socket Status</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Socket / Real Time Data</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Socket / Real Time Data</td>
   </tr>
   <tr>
     <td>18001</td>
@@ -3367,7 +3367,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Smart Plug Power</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Settings</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Settings</td>
   </tr>
   <tr>
     <td>35001</td>
@@ -3430,7 +3430,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>AC Charging Power，Charging power when battery SOC falls below Backup SOC. Configurable range: 100–2400 W.</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>System / Mode</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>System / Mode</td>
   </tr>
   <tr>
     <td>4</td>
@@ -3923,7 +3923,7 @@ curl -g -X POST -H "Content-Type: application/json" "http://192.168.31.213:8080/
     <td>Simulated load for Time Slot 48 (30-minute interval, 48 time slots in total. For simplicity, only the first and last time slots are listed.)</td>
   </tr>
   <tr>
-    <td colspan="8" style={{ textAlign: 'center' }}>Real-Time Control<br/> and System Parameter Configuration / Setting</td>
+    <td colSpan="8" style={{ textAlign: 'center' }}>Real-Time Control<br/> and System Parameter Configuration / Setting</td>
   </tr>
   <tr>
     <td>47005</td>

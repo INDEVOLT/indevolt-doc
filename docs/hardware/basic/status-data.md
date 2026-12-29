@@ -1,14 +1,22 @@
 ---
-title: View Status and Data
-description: View device operating information, generation, and energy consumption statistics in the INDEVOLT App.
+title: "Status and data"
+description: "View device status, generation and consumption in the INDEVOLT app."
 ---
 
-# View Status and Data
+# Status and data
 
-You can check the current operating status of your device and view household generation, storage, and consumption statistics anytime in the INDEVOLT App.
+Check current device status and household generation, storage and consumption statistics in the INDEVOLT app at any time.
 
-- **View Device Status**  
-  After adding the device in the app, tap the corresponding device card on the device page to enter [Device Details](../../app/device.md#2-device-details) and view network status, operating mode, current power, and other information.
+- **Device status**  
+  After adding the device, tap its card on the Devices page to open [Device details](../../app/device.md) and check network status, operating mode and current power.
 
-- **View Energy Generation and Consumption Data**  
-  In the bottom navigation bar of the app, tap [Report](../../app/report.md) to open the household energy overview page. You can view daily / weekly / monthly / yearly energy consumption trends, solar generation, and estimated electricity cost savings.
+
+- **Generation and consumption**  
+    In the bottom navigation bar, tap [Statistics](../../app/report.md) to see daily, weekly, monthly and yearly consumption trends, solar generation and estimated savings.
+
+## Download the INDEVOLT app
+
+- **iPhone**: [Download on the App Store](https://apps.apple.com/cn/app/indevolt/id6740477657)
+- **Android**: [Get it on Google Play](https://play.google.com/store/apps/details?id=com.indevolt.smarthome&pli=1)
+
+Availability depends on your app store region.

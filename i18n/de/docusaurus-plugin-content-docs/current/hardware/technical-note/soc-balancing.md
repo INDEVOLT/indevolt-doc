@@ -5,6 +5,8 @@ description: Erfahren Sie, wie das System bei unterschiedlichem Ladezustand der 
 
 # SoC-Ausgleich von Batterien
 
+> Diese Anleitung gilt für alle Mikrospeichermodelle außer der BK1600-Serie.
+
 ## 1. Was ist SoC-Ausgleich
 
 SoC (State of Charge) bezeichnet den Ladezustand einer Batterie in Prozent. Wenn mehrere Batteriepacks in das Mikrospeicher-System eingebunden sind, können sich deren Ladezustände trotz gleicher Bauart im Laufe der Zeit unterscheiden – z. B. durch unterschiedliche Nutzungsdauer, Temperatur oder Lastverteilung.
@@ -128,21 +130,3 @@ Alle Batteriepacks werden gleichzeitig geladen
 | ≥ 1.01.05 | Batterien unterhalb des Notstromreserve werden bevorzugt geladen; Stop bei Erreichen |
 
 📌 Details: [Erklärung zum Nachladeverhalten](./recharge.md)
-
-### 7.3 Standby
-
-**◽ Eigenverbrauch des Hauptgeräts**
-
-Ob ein AC-Hilfsmodul vorhanden ist, beeinflusst die Standby-Versorgung. Diese Information wird später in der App angezeigt.
-
-Deep-Standby des Hauptgeräts: ca. 6 W
-
-* **Ohne AC-Hilfsmodul**: Versorgung über den **eigenen Akku**, wodurch der SoC der Haupteinheit schneller sinkt als der der Batteriepacks
-* **Mit AC-Hilfsmodul**: Versorgung über das **AC-Hilfsmodul** (bei Netzanschluss über das Stromnetz), wodurch der Batterieverbrauch reduziert wird
-
-
-**◽ Verbrauch des Batteriepacks**
-
-ca. 2 W, wird stets aus der eigenen Batterie gespeist
-
-📌 Detaillierte Informationen zum Standby-Verbrauch finden Sie unter: [Standby-Verbrauch](./standby-power.md)

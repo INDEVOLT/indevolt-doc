@@ -1,14 +1,22 @@
 ---
-title: Consultation des états et des données
-description: Consultez les informations de fonctionnement, la production et la consommation d’énergie dans l’application INDEVOLT.
+title: "État et données"
+description: "Voir l'état, la génération et la consommation du périphérique dans l'application INDEVOLT."
 ---
 
-# Consultation des états et des données
+# État et données
 
-Vous pouvez à tout moment consulter, dans l’application INDEVOLT, l’état de fonctionnement de l’appareil ainsi que les données de production solaire, de stockage et de consommation du foyer.
+Vérifiez à tout moment l'état actuel de l'appareil et les statistiques relatives à la génération, au stockage et à la consommation des ménages dans l'application INDEVOLT.
 
-- **Consulter l’état de fonctionnement de l’appareil**  
-  Après avoir ajouté un appareil dans l’application, appuyez sur la carte correspondante pour accéder à la [page de détails de l’appareil](../../app/device.md#2-détails-de-lappareil). Vous pouvez y consulter l’état de connexion, le mode de fonctionnement et la puissance actuelle.
+- **État du périphérique**  
+  Après avoir ajouté l'appareil, appuyez sur sa carte sur la page Appareils pour ouvrir [Détails du périphérique](../../app/device.md) et vérifier l'état du réseau, le mode d'exploitation et la puissance actuelle.
 
-- **Consulter les données de production et de consommation**  
-  Dans la barre de navigation inférieure de l’application, appuyez sur [Rapport](../../app/report.md) pour accéder à la page de synthèse énergétique du foyer. Vous pouvez y consulter les tendances de consommation (jour / semaine / mois / année), la production photovoltaïque ainsi que l’estimation des économies réalisées.
+
+- **Production et consommation**  
+    Dans la barre de navigation inférieure, appuyez sur [Statistiques](../../app/report.md) voir les tendances quotidiennes, hebdomadaires, mensuelles et annuelles de la consommation, de la production solaire et des économies estimées.
+
+## Téléchargez l'application INDEVOLT
+
+- **iPhone**: [Télécharger sur l'App Store](https://apps.apple.com/cn/app/indevolt/id6740477657)
+- **Android**: [Obtenez-le sur Google Play](https://play.google.com/store/apps/details?id=com.indevolt.smarthome&pli=1)
+
+La disponibilité dépend de votre région de magasin d'applications.
