@@ -6,26 +6,26 @@ toc_max_heading_level: 2
 
 ## Voraussetzungen {#prerequisite}
 
-### 1😱 Home Assistant Umgebung
+### 1. Home Assistant Umgebung
 
 Installieren Sie Home Assistant nach dem [Offizielle Installationsanleitung](https://www.home-assistant.io/installation/) vor dem Verfahren.
 
 
-### 2😁 Gleiches lokales Netzwerk
+### 2. Gleiches lokales Netzwerk
 
 Das Gerät und der Home Assistant-Server müssen sich ein lokales Netzwerk teilen.
 
 
-### 3️� Finden Sie die IP-Adresse des Geräts
+### 3. Finden Sie die IP-Adresse des Geräts
 
 Schalten Sie das INDEVOLT-Gerät ein und überprüfen Sie, ob es eine IP-Adresse hat. Verwenden Sie eine der folgenden Methoden.
 
-**🧩 Methode 1 – Router**
+**Methode 1 – Router**
 
 Melden Sie sich beim Router an und finden Sie die IP-Adresse in der Liste der angeschlossenen Geräte.
 
 
-**🧩 Methode 2 – INDEVOLT App**
+**Methode 2 – INDEVOLT App**
 
 Geräteeinstellungen in der App öffnen.
 
@@ -33,7 +33,7 @@ Geräteeinstellungen in der App öffnen.
 <img src={require("../img/view_ip.png").default} width="240"/>
 
 
-**🧩 Methode 3 – UDP Broadcast (fortgeschritten)**
+**Methode 3 – UDP Broadcast (fortgeschritten)**
 
 1. Verbinden Sie den Computer mit dem gleichen lokalen Netzwerk wie das Wi-Fi-Gerät.  
 2. Öffnen Sie das Netzwerk-Debugging-Tool.  
@@ -58,7 +58,7 @@ Geräteeinstellungen in der App öffnen.
 <img src={require("../img/udp-message.png").default} width="360"/>
 
 
-### 4😠 Lokale API aktivieren
+### 4. Lokale API aktivieren
 
 Stellen Sie sicher, dass die lokale API auf dem INDEVOLT-Gerät aktiviert ist.
 
@@ -79,7 +79,7 @@ Konfigurieren Sie die lokale API in der INDEVOLT App.
 <img src={require("../img/http.png").default} width="200"/>
 
 
-### 5😠 Firmware-Anforderungen
+### 5. Firmware-Anforderungen
 
 Überprüfen Sie, ob Ihre Firmware die unten aufgeführten Mindestversionen erfüllt oder überschreitet.
 
@@ -185,7 +185,7 @@ config directory/
 
    <img src={require("../img/finish.png").default} width="360"/>
 
-## View Integration {#view-integration}
+## Integration anzeigen {#view-integration}
 
 Öffnen Sie die INDEVOLT-Integration. Nach erfolgreicher Einrichtung sehen Sie Geräte und Entitäten.
   <img src={require("../img/view-integration.png").default} width="360"/>

@@ -11,21 +11,21 @@ toc_max_heading_level: 2
 Home Assistant installeren na de [officiële installatiegids](https://www.home-assistant.io/installation/) voordat de procedure wordt voortgezet.
 
 
-### 2️⃣ Hetzelfde lokale netwerk
+### 2. Hetzelfde lokale netwerk
 
 Het apparaat en de Home Assistant server moeten een lokaal netwerk delen.
 
 
-### 3️⃣ Het IP-adres van het apparaat vinden
+### 3. Het IP-adres van het apparaat vinden
 
 Power op het INDEVOLT-apparaat en controleer of het een IP-adres heeft. Gebruik een van de volgende methoden.
 
-**Methode 1 Router**
+**Methode 1 – Router**
 
 Meld je aan bij de router en vind het IP-adres in de lijst met aangesloten apparaten.
 
 
-**Methode 2 - INDEVOLT-app**
+**Methode 2 – INDEVOLT-app**
 
 Open apparaatinstellingen in de app.
 
@@ -33,7 +33,7 @@ Open apparaatinstellingen in de app.
 <img src={require("../img/view_ip.png").default} width="240"/>
 
 
-**Methode 3 UDP-uitzendingen (geavanceerd)**
+**Methode 3 – UDP-uitzendingen (geavanceerd)**
 
 1. Sluit de computer aan op hetzelfde lokale netwerk als het Wi-Fi-apparaat.  
 2. Open het netwerk debugprogramma.  
@@ -58,7 +58,7 @@ Open apparaatinstellingen in de app.
 <img src={require("../img/udp-message.png").default} width="360"/>
 
 
-### 4• Schakel de lokale API in
+### 4. Schakel de lokale API in
 
 Controleer of de lokale API is ingeschakeld op het INDEVOLT-apparaat.
 
@@ -79,7 +79,7 @@ Configureer de lokale API in de INDEVOLT app.
 <img src={require("../img/http.png").default} width="200"/>
 
 
-### 5• Firmware eisen
+### 5. Firmware eisen
 
 Controleer of uw firmware voldoet of de minimumversies overschrijdt.
 

@@ -6,17 +6,17 @@ toc_max_heading_level: 2
 
 ## Préalables {#prerequisite}
 
-### 1️⃣ Environnement Home Assistant
+### 1. Environnement Home Assistant
 
 Installez Home Assistant en suivant le [guide officiel de l'installation](https://www.home-assistant.io/installation/) avant de poursuivre.
 
 
-### 2️⃣ Même réseau local
+### 2. Même réseau local
 
 L'appareil et le serveur Home Assistant doivent partager un réseau local.
 
 
-### 3️⃣ Trouver l’adresse IP de l’appareil
+### 3. Trouver l’adresse IP de l’appareil
 
 Puissance sur le dispositif INDEVOLT et vérifier qu'il a une adresse IP. Utilisez l'une des méthodes suivantes.
 
@@ -58,7 +58,7 @@ Ouvrez les paramètres de l'appareil dans l'application.
 <img src={require("../img/udp-message.png").default} width="360"/>
 
 
-### 4️⃣ Activer l’API locale
+### 4. Activer l’API locale
 
 Vérifiez que l'API locale est activée sur le périphérique INDEVOLT.
 
@@ -79,7 +79,7 @@ Configurez l'API locale dans l'application INDEVOLT.
 <img src={require("../img/http.png").default} width="200"/>
 
 
-### 5️⃣ Versions de micrologiciel requises
+### 5. Versions de micrologiciel requises
 
 Vérifiez que votre firmware répond ou dépasse les versions minimales ci-dessous.
 
@@ -185,7 +185,7 @@ config directory/
 
    <img src={require("../img/finish.png").default} width="360"/>
 
-## Intégration de la vue {#view-integration}
+## Afficher l’intégration {#view-integration}
 
 Ouvrez l'intégration INDEVOLT. Après une configuration réussie, vous verrez des périphériques et des entités.
   <img src={require("../img/view-integration.png").default} width="360"/>

@@ -6,26 +6,26 @@ toc_max_heading_level: 2
 
 ## Prerequisites {#prerequisite}
 
-### 1️⃣ Home Assistant environment
+### 1. Home Assistant environment
 
 Install Home Assistant following the [official installation guide](https://www.home-assistant.io/installation/) before proceeding.
 
 
-### 2️⃣ Same local network
+### 2. Same local network
 
 The device and the Home Assistant server must share a local network.
 
 
-### 3️⃣ Find the device IP address
+### 3. Find the device IP address
 
 Power on the INDEVOLT device and verify that it has an IP address. Use one of the following methods.
 
-**🧩 Method 1 – Router**
+**Method 1 – Router**
 
 Sign in to the router and find the IP address in the connected devices list.
 
 
-**🧩 Method 2 – INDEVOLT app**
+**Method 2 – INDEVOLT app**
 
 Open device settings in the app.
 
@@ -33,7 +33,7 @@ Open device settings in the app.
 <img src={require("../img/view_ip.png").default} width="240"/>
 
 
-**🧩 Method 3 – UDP broadcast (advanced)**
+**Method 3 – UDP broadcast (advanced)**
 
 1. Connect the computer to the same local network as the Wi-Fi device.  
 2. Open the network debugging tool.  
@@ -58,7 +58,7 @@ Open device settings in the app.
 <img src={require("../img/udp-message.png").default} width="360"/>
 
 
-### 4️⃣ Enable the local API
+### 4. Enable the local API
 
 Verify that the local API is enabled on the INDEVOLT device.
 
@@ -79,7 +79,7 @@ Configure the local API in the INDEVOLT app.
 <img src={require("../img/http.png").default} width="200"/>
 
 
-### 5️⃣ Firmware requirements
+### 5. Firmware requirements
 
 Check that your firmware meets or exceeds the minimum versions below.
 

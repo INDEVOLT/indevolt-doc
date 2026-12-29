@@ -6,26 +6,26 @@ toc_max_heading_level: 2
 
 ## 前提条件 {#prerequisite}
 
-### 1️⃣ Home Assistant 环境
+### 1. Home Assistant 环境
 
 已按照 [官方安装指南](https://www.home-assistant.io/installation/) 完成 Home Assistant 的安装。
 
 
-### 2️⃣ 同一局域网环境
+### 2. 同一局域网环境
 
 设备与 Home Assistant 服务器处于同一局域网内。
 
 
-### 3️⃣ 获取设备 IP 地址
+### 3. 获取设备 IP 地址
 
 确保 Indevolt 设备已开机并成功获取 IP 地址。可通过以下任一方式获取设备 IP：
 
-**🧩 方法 1 – 通过路由器查询**
+**方法 1 – 通过路由器查询**
 
 登录路由器后台，在已连接设备列表中查找设备 IP 地址。
 
 
-**🧩 方法 2 – 在 INDEVOLT App 中查看**
+**方法 2 – 在 INDEVOLT App 中查看**
 
 在 App 设备设置中查看：
 
@@ -33,7 +33,7 @@ toc_max_heading_level: 2
 <img src={require("../img/view_ip.png").default} width="240"/>
 
 
-**🧩 方法 3 – 通过 UDP 广播获取（高级方式）**
+**方法 3 – 通过 UDP 广播获取（高级方式）**
 
 1. 确保设备所连接的 WiFi 网络与电脑处于同一局域网。  
 2. 打开网络调试工具。  
@@ -58,7 +58,7 @@ toc_max_heading_level: 2
 <img src={require("../img/udp-message.png").default} width="360"/>
 
 
-### 4️⃣ 启用本地 API
+### 4. 启用本地 API
 
 确保 Indevolt 设备已启用本地 API。
 
@@ -79,7 +79,7 @@ OpenData 提供三种模式，但当前集成仅支持 **HTTP** 模式：
 <img src={require("../img/http.png").default} width="200"/>
 
 
-### 5️⃣ 固件版本要求
+### 5. 固件版本要求
 
 请确保设备固件版本满足或高于下表所列的最低版本要求。
 
