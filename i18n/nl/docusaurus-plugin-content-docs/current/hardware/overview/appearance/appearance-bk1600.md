@@ -21,9 +21,9 @@ Geldt voor BK1600 en BK1600 Ultra.
 
 </div>
 
-**schakels en knoppen**
+**Schakelaars en knoppen**
 
-Schakel de wipschakelaar in en zet de draaischakelaar aan op ON-GRID of PORTABLE om te starten. Zet de roterende schakelaar op OFF om uit te schakelen. Zet de rockerknop uit op OFF.
+Zet de wipschakelaar op ON en draai vervolgens de draaischakelaar naar ON-GRID of PORTABLE om het apparaat in te schakelen. Draai de draaischakelaar naar OFF om het apparaat uit te schakelen. Zet de wipschakelaar op OFF om het apparaat geforceerd uit te schakelen.
 
 ### Panelindicatoren
 

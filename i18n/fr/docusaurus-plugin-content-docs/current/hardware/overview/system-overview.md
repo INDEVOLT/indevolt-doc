@@ -71,7 +71,7 @@ Le diagramme utilise **SolidFlex 2000 avec une batterie d'extension SFA1800** po
 
 :::info[Remarque]
 
-Pour le câblage, les modes de fonctionnement et les limites de puissance voir [Démarrage rapide](../quick-start.md). Pour les cotes de sortie EPS voir [Caractéristiques de l’unité principale](../tech-specs/power-tech-specs.md).
+✅ Pris en charge, ❌ Non pris en charge. Pour le câblage, les modes de fonctionnement et les limites de puissance voir [Démarrage rapide](../quick-start.md). Pour les cotes de sortie EPS voir [Caractéristiques de l’unité principale](../tech-specs/power-tech-specs.md).
 
 :::
 

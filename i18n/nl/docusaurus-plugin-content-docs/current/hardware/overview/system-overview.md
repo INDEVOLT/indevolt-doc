@@ -71,7 +71,7 @@ Het diagram maakt gebruik van een **SolidFlex 2000 met een SFA1800 uitbreidingsb
 
 :::info[Opmerking]
 
-Ondersteund, niet ondersteund. Voor bedrading, bedrijfsmodi en vermogenslimieten zie [Snelstart](../quick-start.md). Zie voor EPS-uitvoercijfers [Specificaties van de hoofdeenheid](../tech-specs/power-tech-specs.md).
+✅ Ondersteund, ❌ Niet ondersteund. Voor bedrading, bedrijfsmodi en vermogenslimieten zie [Snelstart](../quick-start.md). Zie voor EPS-uitvoercijfers [Specificaties van de hoofdeenheid](../tech-specs/power-tech-specs.md).
 
 :::
 

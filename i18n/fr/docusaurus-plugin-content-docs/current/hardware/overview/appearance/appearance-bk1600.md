@@ -23,7 +23,7 @@ S'applique à BK1600 et BK1600 Ultra.
 
 **Interrupteurs et boutons**
 
-Réglez l'interrupteur à bascule sur ON-GRID ou PORTABLE pour démarrer. Tournez l'interrupteur rotatif sur OFF pour l'arrêter. Réglez l ́interrupteur à bascule vers OFF pour forcer l'arrêt.
+Pour démarrer l’appareil, placez l’interrupteur à bascule sur ON, puis tournez le sélecteur rotatif sur ON-GRID ou PORTABLE. Pour arrêter l’appareil, tournez le sélecteur rotatif sur OFF. Pour forcer l’arrêt, placez l’interrupteur à bascule sur OFF.
 
 ### Indicateurs du Groupe
 

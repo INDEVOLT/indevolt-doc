@@ -23,7 +23,7 @@ Gilt für BK1600 und BK1600 Ultra.
 
 **Schalter und Knöpfe**
 
-Stellen Sie den Wippschalter auf EIN und schalten Sie den Drehschalter auf EIN-GRID oder PORTABLE, um zu starten. Schalten Sie den Drehregler auf AUS, um herunterzufahren.
+Zum Einschalten stellen Sie den Wippschalter auf ON und drehen Sie anschließend den Drehschalter auf ON-GRID oder PORTABLE. Zum Ausschalten drehen Sie den Drehschalter auf OFF. Um das Ausschalten zu erzwingen, stellen Sie den Wippschalter auf OFF.
 
 ### Panelindikatoren
 
