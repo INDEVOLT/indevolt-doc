@@ -1,9 +1,9 @@
 ---
-title: PG1000Series
-description: PG1000Series Historique des versions du firmware
+title: Série SF1200
+description: Série SF1200 Historique des versions du firmware
 ---
 
-# PG1000Series
+# Série SF1200
 
 :::info[Périmètre]
 Ce firmware est publié par série de produits et non nommé d’après un modèle unique. Les modèles suivants d’une même série partagent le même ensemble de firmwares :

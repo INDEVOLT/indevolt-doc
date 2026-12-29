@@ -1,91 +1,106 @@
 ---
-title: Link Devices
-description: Link INDEVOLT Micro Energy Storage with household devices for smarter and safer energy management
+title: "Load monitoring devices"
+description: "Configure load monitoring so INDEVOLT can adjust output to real-time demand."
 ---
 
-# Link Devices
+# Load monitoring devices
 
-By linking the Micro Energy Storage system with other household devices (such as smart plugs, smart meters, or meter readers), the system can securely share energy consumption data within the local network.
+Smart plugs, smart meters or meter readers provide real-time consumption data so the storage system can adjust charging and discharging as demand changes.
 
-This allows the system to more accurately determine load demand and automatically adjust charge and discharge power.
+## Why monitor loads?
 
-## Why Link Other Devices?
+Without monitoring, the system has no real-time load data and runs at a set power or on a schedule.
 
-If the Micro Energy Storage system is not connected to any external devices, it cannot detect load changes during operation and can only work based on fixed rules:
+- It cannot adjust power automatically as household demand changes.  
+- Charging and discharging follow fixed power settings or a schedule.   
 
-- The system cannot determine real-time household power consumption and cannot automatically adjust power output accordingly  
-- Charging and discharging can only follow fixed power levels or scheduled time plans  
+Possible effects
 
-In practical use, this may lead to:
-
-- **Excessive discharge** → Energy may be fed back into the grid  
-- **Insufficient discharge** → Household loads may still draw power from the grid, preventing optimal battery utilization  
+- **Excessive discharge** → Energy flows back to the grid. 
+- **Insufficient discharge** → The household still draws grid power while battery capacity goes unused.
 
 :::tip
-The core purpose of device connection is to **provide load feedback to the Micro Energy Storage system**, enabling real-time load awareness and dynamic charge/discharge control.
+Real-time load feedback allows the system to adjust charge and discharge power.
 :::
 
-## Supported Device Types
+## Which devices can monitor loads? {#supported-http-devices}
 
-Depending on your usage scenario, the Micro Energy Storage system can connect to the following device types:
+Choose a device according to the loads you want to monitor.
 
-### Smart Plugs
+### Smart plugs
 
-Suitable for scenarios requiring precise control of energy consumption for **specific appliances or circuits**.
+| Brand | Type | Model |
+| --- | --- | --- |
+| Shelly | Socket | Shelly Plug<br />Shelly Plug S Gen3 |
+| SOLARMAN | Socket | SP-2W-EU |
+| INDEVOLT | Socket | SP16 |
 
-**Capabilities:**
+For precise control of **a single circuit or selected appliances** only.
 
-- Real-time monitoring of power consumption on the plug-connected device  
-- The Micro Energy Storage system will discharge following this load to achieve precise power matching  
-- Supplies power only to devices connected to the plug without affecting other household circuits  
+**Functions**
 
----
+- Measure consumption at the socket in real time  
+- Match discharge power to the connected load  
+- Supply only the appliances on that socket without affecting other circuits  
 
-### Smart Meters
+### Smart meters {#smart-meter}
 
-Suitable for users who want **whole-house energy management**.
+| Brand | Type | Model |
+| --- | --- | --- |
+| Shelly | Single-phase meter | Shelly Pro EM |
+| SOLARMAN | Single-phase meter | MR1-D5-WR<br />MR1-D5-W |
+| Shelly | Three-phase meter | Shelly 3EM<br />Shelly Pro 3 EM (400)<br />Shelly Pro 3EM 3CT 63 |
+| SOLARMAN | Three-phase meter | MR3-D5-WR<br />MR3-D5-W<br />MR3-D4-WRE<br />MR3-D4-WE |
+| INDEVOLT | Single-phase meter | SMD1 |
+| INDEVOLT | Three-phase meter | SMD3 |
 
-**Capabilities:**
+For users who want to manage **energy use throughout the home**.
 
-- Real-time monitoring of total household power consumption  
-- Determine whether energy is drawn from the grid or fed back to the grid  
-- Automatically adjust system power based on meter data to achieve **zero feed-in** or maximize self-consumption  
+**Functions**
 
----
+- Measure total household demand in real time  
+- Identify grid imports and exports  
+- Automatically adjust power from meter readings to achieve **zero export** or maximize self-consumption
 
-### Meter Readers
 
-Used as an alternative when the meter itself cannot be connected to the network.
+### Meter readers
 
-**Working Principle:**
+| Brand | Type | Model |
+| --- | --- | --- |
+| Ecotracker | Infrared meter reader | EcoTracker IR |
+| Stromleser | Infrared meter reader | stormleser.one |
+| SOLARMAN | Infrared meter reader | NIR-12-EU<br />NIR-32-EU |
+| Homewizard | P1 meter reader | HWE-P1 |
+| SOLARMAN | P1 meter reader | P1-2W<br />P1-2W-C |
 
-- The Micro Energy Storage system does not connect directly to the meter  
-- Energy data is obtained through the meter reader  
-- System power output is adjusted indirectly based on the measured consumption data  
+An option for meters without a direct network connection.
 
----
+**How it works**
 
-## How to Link Devices
+- The storage system has no direct connection to the meter.  
+- A reader retrieves meter data.  
+- The system adjusts power based on these readings.  
+
+## Setting up load monitoring {#link-devices}
 
 :::info Preparation
-Before starting, please ensure the following conditions are met:
+Before linking devices, check the following conditions.
 
-- The Micro Energy Storage and the devices to be connected (such as smart plugs, smart meters, or meter readers) are **added to the same home** in the app.  
-- All devices to be connected are **powered on and properly connected to the network**.
+- The storage unit and the device to link (smart plug, meter or reader) **belong to the same home**
+- All linked devices **are switched on and online**
 
-👉 If devices have not been added yet, please refer to: [Add Device](../../app/add-device.md)
+👉 To add a device first, see [Add a device](../../app/add-device.md)
 :::
 
-1. On the INDEVOLT App **Devices** page, tap the Micro Energy Storage device card to enter the **Device Details** page  
-2. Tap **+ Add Sub-Device** at the bottom of the page  
-3. Select the device you want to connect from the list of available devices  
-4. Tap **Link** and wait for the system to complete configuration  
+1. In the INDEVOLT app, open **Devices** and tap the storage unit to open **Device details**
+2. At the bottom, tap **+ Add subdevice**
+3. Select the device from the list of available devices.
+4. Tap **Link** and wait for setup to finish.
 
 <img src={require("../energy-mode/img/select_device.png").default} width="240"/>
 <img src={require("../energy-mode/img/device_info.png").default} width="240"/>
 <img src={require("./img/link_device.png").default} width="240"/>
 
-After successful connection, you can see the connected device card at the bottom of the device details page.
 
-Tap the sub-device card to view real-time power, operating status, and historical data.
+The linked device appears at the bottom of the details page. Tap its card to see real-time power, operating status and historical data.
 <img src={require("./img/device_linked.png").default} width="240"/>

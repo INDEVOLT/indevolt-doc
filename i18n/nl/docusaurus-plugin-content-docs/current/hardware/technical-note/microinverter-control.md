@@ -5,6 +5,8 @@ description: Leer welke verschillende regiestrategieën het Indevolt-micro-opsla
 
 # Gids voor micro-omvormerregeling op de bypasspoort
 
+> Deze handleiding geldt momenteel alleen voor de SF/PF2000-serie.
+
 Wanneer een micro-omvormer op de bypasspoort (Backup) wordt aangesloten, past het systeem verschillende regiestrategieën toe op basis van de netstatus:
 
 - **Netontkoppeld (eilandbedrijf)**: Actieve vermindering van het micro-omvormervermogen door aanpassing van de uitgangsfrequentie.
@@ -69,6 +71,6 @@ A: Het automatische herstel vindt plaats na 15 minuten. Als de storing nog steed
 
 ## 5. Opmerkingen
 
-1. Dit document is van toepassing op de series PowerFlex 2000 / SolidFlex 2000.
+1. Dit document is momenteel alleen van toepassing op de serie SF/PF2000.
 2. De frequentie regeling in netontkoppeld bedrijf vereist dat de micro-omvormer de frequentie-vermogensrespons ondersteunt. Controleer voor gebruik de compatibiliteit.
 3. Alle parameters zijn typische waarden; de werkelijke waarden zijn afhankelijk van de firmwareversie en de instellingen ter plaatse.

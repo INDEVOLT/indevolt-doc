@@ -5,6 +5,8 @@ description: Learn how the system automatically balances and protects batteries 
 
 # Battery SOC Balancing
 
+> This guide applies to all micro storage models except the BK1600 series.
+
 ## 1. What Is SOC Balancing
 
 SOC (State of Charge) represents the battery charge level as a percentage.
@@ -164,8 +166,7 @@ All battery packs charge simultaneously.
 
 📌 For detailed recharge behavior, see: [Backup Charging Logic](./recharge.md)
 
-### 7.3 Standby
-
+{/* 暂时隐藏：### 7.3 Standby
 **◽ Main Unit Power Consumption**
 
 Whether the main unit includes an AC auxiliary power module affects where standby power is sourced from. This information will be displayed in the App in future versions.
@@ -180,3 +181,4 @@ Deep standby power consumption of the main unit is approximately 6W:
 Approximately 2W, always powered by the battery pack itself.
 
 📌 For more details, see: [Standby Power Consumption](./standby-power.md)
+*/}

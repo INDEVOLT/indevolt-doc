@@ -1,62 +1,75 @@
 ---
-title: LoRa-Anbindungsanleitung
-description: Benutzeranleitung zur Anbindung von Mikrospeichergeräten an LoRa-Endgeräte
+title: "LoRa-Verbindung"
+description: "Verbinden von LoRa-Geräten mit Ihrem Speichersystem"
 ---
 
-# LoRa-Anbindungsanleitung
+# LoRa-Verbindung
 
-## Was ist LoRa
+## Was ist LoRa?
 
-LoRa (Long Range, große Reichweite) ist eine energiearme Funktechnologie für Weitbereichsnetzwerke (LPWAN), die auf Spread-Spectrum-Modulation basiert. Dabei wird das Signal über ein breiteres Frequenzband verteilt übertragen, wodurch eine hohe Störfestigkeit und eine sehr hohe Empfangsempfindlichkeit erreicht wird.
+LoRa (Long Range) ist eine LPWAN-Technologie (Low Power Wide Area Network), die Signale über ein breiteres Frequenzband sendet, was eine hohe Empfängerempfindlichkeit und einen starken Störwiderstand ermöglicht.
 
-Einfach gesagt: LoRa ist eine Technologie, die es Geräten ermöglicht, über große Distanzen drahtlos miteinander zu kommunizieren. Im Gegensatz zu Wi-Fi oder Bluetooth ist sie nicht auf ein Heimnetzwerk angewiesen und erfordert keine komplexe Konfiguration. Man kann sie sich wie einen dedizierten Funkkanal zwischen Geräten vorstellen.
+LoRa ermöglicht es Geräten, über große Entfernungen ohne Heimnetzwerk oder komplexe Einrichtung zu kommunizieren. Es bietet eine dedizierte drahtlose Verbindung zwischen Geräten.  
 
-Mit LoRa können Geräte automatisch Informationen austauschen. Beispielsweise übermittelt ein Stromzähler Verbrauchsdaten an das Mikrospeichersystem, das darauf basierend Lade- und Entladevorgänge automatisch steuert. Dieser gesamte Prozess läuft im Hintergrund und ist für den Nutzer nahezu unsichtbar.
+Geräte tauschen automatisch Informationen aus, beispielsweise sendet ein Zähler Haushaltsverbrauchsdaten an das Speichersystem, das das Laden und Entladen im Hintergrund anpasst.
 
-**Kernmerkmale**
+**Hauptmerkmale**
 
-- Sehr große Reichweite: In idealen Umgebungen (z. B. ländliche oder offene Gebiete) bis zu 10–20 km oder mehr  
-- Sehr geringer Energieverbrauch: Batterielaufzeiten von mehreren Jahren bis zu zehn Jahren möglich  
-- Hohe Kapazität: Ein Gateway kann Tausende von Endgeräten verbinden  
-- Geringe Kosten: Hardware- und Netzwerkinfrastruktur vergleichsweise günstig  
+- Lange Reichweite: Unter idealen Bedingungen wie offenem Gelände können Signale 10-20 km oder mehr zurücklegen.
+- Niedrige Leistung. Sensorbatterien können mehrere Jahre oder sogar ein Jahrzehnt halten.
+- Hohe Kapazität. Ein Gateway kann Tausende von Geräten bedienen.
+- Niedrige Modul- und Netzwerkbereitstellungskosten.
 
----
 
-## Unterschied zwischen LoRa und Wi-Fi
+## LoRa und Wi-Fi
 
-Wi-Fi kann man sich als schnelles Heimnetzwerk vorstellen, das für Internetzugang, Video-Streaming usw. genutzt wird. Es ist schnell, verbraucht jedoch mehr Energie und ist stark von der Netzverfügbarkeit abhängig.
+Home Wi-Fi bietet schnelles Internet zum Surfen und Video, verbraucht aber mehr Strom. Viele Geräte verlieren ihre Funktionalität, wenn das Netzwerk ausfällt.  
 
-LoRa hingegen ist speziell für die Übertragung kleiner Datenmengen gedacht, wie z. B. Stromverbrauch oder Gerätestatus. Die Datenrate ist geringer, dafür ist die Reichweite deutlich größer und der Energieverbrauch sehr niedrig. Zudem ist LoRa unabhängig vom Heimnetzwerk – auch bei Internetausfall bleibt die Kommunikation zwischen Geräten bestehen.
+LoRa sendet kleine Datenmengen wie Energieverbrauch und Gerätestatus. Es ist langsamer, hat aber eine größere Reichweite, verbraucht wenig Strom und funktioniert auch bei Ausfall des Heimnetzwerks.
 
-Kurz gesagt: Wi-Fi ist für das Internet da, LoRa für die direkte Kommunikation zwischen Geräten, um das System intelligenter und zuverlässiger zu machen.
+Wi-Fi bietet Internetzugang, während LoRa Geräte direkt kommunizieren lässt.
 
----
 
-## Anwendungsbereiche
+## Anwendungsfälle
 
-- Orte mit schlechter Netzwerkabdeckung oder schwachem Wi-Fi-Signal, z. B. Keller oder Dachboden  
-- Umgebungen mit starken Störungen, z. B. Serverräume oder Energieanlagen  
+- Schwaches Netzwerk oder begrenzte Wi-Fi-Abdeckung, wie Keller und Dachböden
+- Starke Interferenzen wie Geräteräume und Kraftwerke
 
----
 
 ## Unterstützte Geräte
 
-Wenn die Firmware-Version eines Geräts unter der in der Tabelle angegebenen Mindestversion liegt, aktualisieren Sie diese bitte in der INDEVOLT-App im Gerätebereich.
+Wenn die Firmware älter als die Mindestversion in der Tabelle ist, aktualisieren Sie sie in den Geräteeinstellungen in der INDEVOLT-App.
 
 <table><thead>
   <tr>
-    <th>Gerät</th>
+    <th>Geräte</th>
     <th>Modell</th>
-    <th>Mindest-Firmwareversion</th>
+    <th>Mindestfirmwareversion</th>
   </tr></thead>
 <tbody>
   <tr>
-    <td>Mikrospeicher</td>
-    <td>SolidFlex 2000<br />PowerFlex 2000<br />SolidFlex 2000 Eco<br />PowerFlex 2000 Eco<br />PowerFlex 3000 Hybrid<br />PowerFlex 3000 AC<br />SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC</td>
-    <td>CMS: V1406.07.002B <br/>Pfile: V0D.00.11</td>
+    <td rowSpan="5">Speichereinheit</td>
+    <td>BK1600</td>
+    <td>CMS: V1406.0B.1047</td>
   </tr>
   <tr>
-    <td rowspan="2">Stromzähler</td>
+    <td>SolidFlex 1200</td>
+    <td>CMS: V140B.09.2035</td>
+  </tr>
+  <tr>
+    <td>SolidFlex 2000<br />PowerFlex 2000<br />SolidFlex 2000 Eco<br />PowerFlex 2000 Eco</td>
+    <td>CMS: V1406.07.002B</td>
+  </tr>
+  <tr>
+    <td>PowerFlex 3000 Hybrid<br />PowerFlex 3000 AC<br />SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC</td>
+    <td>CMS: V140C.09.3038</td>
+  </tr>
+  <tr>
+    <td>SolidFlex 3600 AC</td>
+    <td>CMS: V140C.09.3038</td>
+  </tr>
+  <tr>
+    <td rowSpan="2">Messwert</td>
     <td>MR1-D5-WR</td>
     <td>V1.4.09_R00B.082_M051A_00000037</td>
   </tr>
@@ -65,75 +78,78 @@ Wenn die Firmware-Version eines Geräts unter der in der Tabelle angegebenen Min
     <td>V1.4.09_R01C.0D2_M0515_00000016</td>
   </tr>
   <tr>
-    <td>Nah-Infrarot-Zählerausleser</td>
+    <td>Nah-Infrarot-Messgerätleser</td>
     <td>NIR-3</td>
     <td>V1.4.09_R016.082_M0000_0000001E</td>
+  </tr>
+  <tr>
+    <td>P1-Meter-Lesegerät</td>
+    <td>P1-2WR</td>
+    <td>V1.4.06_R021.0B2_MP12WR_000000061</td>
   </tr>
 </tbody>
 </table>
 
----
 
-## Bedienungsschritte
+## Verfahren
 
-### Verbindung mit LoRa-Endgerät herstellen
 
-:::info Vorbereitung
-Bitte stellen Sie sicher, dass folgende Bedingungen erfüllt sind:
-- Das Mikrospeichergerät wurde bereits in der INDEVOLT-App hinzugefügt, ist eingeschaltet und online  
-- Das LoRa-fähige Endgerät ist installiert und mit Strom versorgt  
+### Verbinden Sie ein LoRa-Gerät
+
+:::info Zubereitung
+Überprüfen Sie zuerst diese Bedingungen.
+- Die Speichereinheit wurde in der INDEVOLT App hinzugefügt und ist ein- und online geschaltet.  
+- Das LoRa-Gerät wird installiert und betrieben.  
 :::
 
-1. Öffnen Sie die INDEVOLT-App, tippen Sie auf der Geräteseite oben rechts auf „**+**“ und wählen Sie das hinzuzufügende Gerät aus (z. B. Stromzähler).
-
+1. Tippen Sie in der INDEVOLT-App oben rechts auf Geräte auf + und wählen Sie das hinzuzufügende Gerät aus. In diesem Beispiel wird ein Meter verwendet.
+   
    <img src={require("./img/click_add_device.png").default} width="200"/>
    <img src={require("./img/select_lora_device.png").default} width="200"/>
 
-2. Scannen Sie den QR-Code auf dem Stromzähler und tippen Sie nach erfolgreicher Erkennung auf **Mit Gerät verbinden**.
-
+2. Scannen Sie den QR-Code auf dem Messgerät. **Anschlussvorrichtung**.
+   <img src={require("./img/scan_qr_code.png").default} width="200"/>
    <img src={require("./img/connect_device.png").default} width="200"/>
 
-3. Wählen Sie als Verbindungsmethode **LoRa-Funkverbindung** aus, wählen Sie anschließend das zu bindende Mikrospeichergerät und tippen Sie auf **Binden**, dann warten Sie auf den Abschluss der Verbindung.
+3. Wählen **drahtlose LoRa-Verbindung**, wählen Sie die Speichereinheit zu verknüpfen, tippen **Link** Und warten Sie auf die Verbindung.  
 
    <img src={require("./img/select_lora.png").default} width="210"/>
    <img src={require("./img/select_bind_device.png").default} width="200"/>
+   <img src={require("./img/connecting_device.png").default} width="200"/>
    <img src={require("./img/connected_device.png").default} width="200"/>
+
 
 4. Überprüfen Sie die Verbindung
 
-   Öffnen Sie die Geräteseite, tippen Sie auf den Stromzähler, gehen Sie zur Detailseite und wählen Sie oben rechts das Einstellungsmenü <img src={require("./img/settings_icon.png").default} width="30" style={{verticalAlign: "middle"}}/>, dann **Netzwerk-Einstellungen**. Prüfen Sie, ob die aktuelle Verbindung **LoRa-Funkverbindung** ist.
+   Tippen Sie auf das Messgerät unter Geräte, dann öffnen Sie die Einstellungen oben rechts<img src={require("./img/settings_icon.png").default} width="30" style={{verticalAlign: "middle"}}/>und wählen **Netzeinstellungen**. Überprüfen Sie, ob das Verbindungsverfahren **drahtlose LoRa-Verbindung**.
 
    <img src={require("./img/tap_device.png").default} width="210"/>
    <img src={require("./img/device_setting.png").default} width="200"/>
    <img src={require("./img/network_setting.png").default} width="200"/>
    <img src={require("./img/network_info_lora.png").default} width="200"/>
 
-   Zusätzlich wird in der Geräteliste oben rechts ein Symbol angezeigt, das die aktuelle Verbindung (Wi-Fi oder LoRa) kennzeichnet.
-
+   Das Symbol oben rechts auf der Gerätekarte zeigt auch Wi-Fi oder LoRa an.
    <img src={require("./img/lora_icon.png").default} width="210"/>
 
----
 
-### Verbindungsart wechseln (Wi-Fi / LoRa)
+### Wechsel zwischen Wi-Fi und LoRa
 
-Falls Sie die Verbindungsmethode ändern möchten, gehen Sie wie folgt vor:
+Befolgen Sie diese Schritte, um die Verbindung zu ändern.
 
-1. Öffnen Sie die Geräteseite des Stromzählers, tippen Sie auf das Einstellungsmenü <img src={require("./img/settings_icon.png").default} width="30" style={{verticalAlign: "middle"}}/>, wählen Sie **Netzwerk-Einstellungen** und tippen Sie auf **Verbindungsart Wechseln**.
+1. Öffnen Sie das Messgerät unter Geräte und tippen Sie oben rechts auf Einstellungen<img src={require("./img/settings_icon.png").default} width="30" style={{verticalAlign: "middle"}}/>und wählen **Netzeinstellungen**. Am unteren Abgriff **Änderungsverbindungsmethode**.
+    <img src={require("./img/tap_device.png").default} width="210"/>
+    <img src={require("./img/device_setting.png").default} width="200"/>
+    <img src={require("./img/network_setting.png").default} width="200"/>
+    <img src={require("./img/switch_connection_method.png").default} width="200"/>
 
-   <img src={require("./img/tap_device.png").default} width="210"/>
-   <img src={require("./img/device_setting.png").default} width="200"/>
-   <img src={require("./img/network_setting.png").default} width="200"/>
-   <img src={require("./img/switch_connection_method.png").default} width="200"/>
-
-2. Tippen Sie auf **Mit Gerät verbinden** und wählen Sie **Wi-Fi-Verbindung**.
-
+2. Tape **Anschlussvorrichtung** und wählen **Wi-Fi-Verbindung**.
    <img src={require("./img/connect_device.png").default} width="200"/>
    <img src={require("./img/select_wifi.png").default} width="210"/>
 
-3. Wählen Sie das gewünschte Wi-Fi-Netzwerk aus, schließen Sie die Konfiguration ab und warten Sie auf die erfolgreiche Verbindung.
+3. Wählen Sie ein Wi-Fi-Netzwerk, schließen Sie die Einrichtung ab und warten Sie auf die Verbindung.
+   <img src={require("./img/configure_wifi.png").default} width="200"/>
+   <img src={require("./img/connecting_wifi.png").default} width="200"/>
+   <img src={require("./img/connected_wifi.png").default} width="200"/>
 
-   <!-- <img src={require("./img/configure_wifi.png").default} width="200"/> -->
-
-4. Kehren Sie zur Gerätedetailseite zurück und prüfen Sie in den **Netzwerk-Einstellungen**, ob die Verbindung auf Wi-Fi umgestellt wurde.
-
-   <!-- <img src={require("./img/network_info_wifi.png").default} width="200"/> -->
+4. Zurück zu den Gerätedetails und öffnen **Netzeinstellungen** um zu bestätigen, dass die Verbindung jetzt Wi-Fi ist. 
+   <img src={require("./img/network_info_wifi.png").default} width="200"/>

@@ -5,6 +5,8 @@ description: Ontdek hoe het Indevolt-micro-opslagsysteem de PV-opbrengst, opslag
 
 # Uitleg over de berekeningsmethode van opbrengsten
 
+> Deze handleiding geldt voor alle micro-opslagsystemen behalve de BK1600-serie.
+
 In de Indevolt App ziet u mogelijk gegevens zoals 'Opbrengst van vandaag', 'PV-opbrengst' of 'Opslagopbrengst'. Hoe worden deze cijfers berekend?
 
 Simpel gezegd: het systeem vergelijkt 'hoeveel u zou uitgeven zonder PV en opslag' met 'hoeveel u nu daadwerkelijk uitgeeft'. Het verschil is uw opbrengst.

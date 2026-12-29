@@ -1,14 +1,22 @@
 ---
-title: Status und Daten anzeigen
-description: Geräteinformationen sowie Statistiken zu Stromerzeugung und Energieverbrauch in der INDEVOLT App anzeigen.
+title: "Status und Daten"
+description: "Anzeige des Gerätestatus, der Erzeugung und des Verbrauchs in der INDEVOLT App."
 ---
 
-# Status und Daten anzeigen
+# Status und Daten
 
-In der INDEVOLT App können Sie jederzeit den aktuellen Betriebsstatus Ihres Geräts sowie Statistiken zur Stromerzeugung, Energiespeicherung und zum Energieverbrauch Ihres Haushalts einsehen.
+Überprüfen Sie jederzeit den aktuellen Gerätestatus und die Statistiken zu Erzeugung, Speicherung und Verbrauch im Haushalt in der INDEVOLT App.
 
-- **Gerätestatus anzeigen**  
-  Nachdem Sie ein Gerät in der App hinzugefügt haben, tippen Sie auf die entsprechende Gerätekarte, um die [Gerätedetails](../../app/device.md#2-gerätedetails) zu öffnen. Dort können Sie den Verbindungsstatus, den aktuellen Betriebsmodus und die momentane Leistung einsehen.
+- **Status des Geräts**  
+  Tippen Sie nach dem Hinzufügen des Geräts auf seine Karte auf der Geräteseite zum Öffnen [Angaben zum Gerät](../../app/device.md) und überprüfen Sie den Netzwerkstatus, den Betriebsmodus und die aktuelle Leistung.
 
-- **Stromerzeugungs- und Verbrauchsdaten anzeigen**  
-Tippen Sie in der unteren Navigationsleiste der App auf [Bericht](../../app/report.md), um die Energieübersicht Ihres Haushalts zu öffnen. Dort können Sie den Energieverbrauch nach Tag, Woche, Monat und Jahr, die erzeugte Solarenergie sowie die geschätzte Stromkostenersparnis einsehen.
+
+- **Erzeugung und Verbrauch**  
+    In der unteren Navigationsleiste, tippen [Statistik](../../app/report.md) tägliche, wöchentliche, monatliche und jährliche Verbrauchstrends, Solarerzeugung und geschätzte Einsparungen zu sehen.
+
+## Laden Sie die INDEVOLT App herunter
+
+- **iPhone**: [Download im App Store](https://apps.apple.com/cn/app/indevolt/id6740477657)
+- **Android**: [Holen Sie sich es auf Google Play](https://play.google.com/store/apps/details?id=com.indevolt.smarthome&pli=1)
+
+Die Verfügbarkeit hängt von Ihrer App Store Region ab.

@@ -70,5 +70,26 @@
   "sidebar.appSidebar.category.Brand Connection.link.generated-index.description": {
     "message": "Verbind uw energieapparaten thuis met ondersteunde merken. Tik op de profielpagina op Energie-integraties, selecteer het merk waarmee u verbinding wilt maken en volg de onderstaande handleiding om de vereiste API-referenties of andere autorisatiegegevens te verkrijgen.",
     "description": "The generated-index page description for category Brand Connection in sidebar appSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indicators and ports": {
+    "message": "Indicatoren en aansluitingen"
+  },
+  "sidebar.tutorialSidebar.category.Home Assistant integration": {
+    "message": "Home Assistant-integratie"
+  },
+  "sidebar.tutorialSidebar.category.Quick Start": {
+    "message": "Snelstart"
+  },
+  "sidebar.tutorialSidebar.link.BK1600 series": {
+    "message": "BK1600-serie"
+  },
+  "sidebar.tutorialSidebar.link.SF1200 series": {
+    "message": "SF1200-serie"
+  },
+  "sidebar.tutorialSidebar.link.SF/PF2000 and SF/PF3000 series": {
+    "message": "SF/PF2000- en SF/PF3000-serie"
+  },
+  "sidebar.tutorialSidebar.link.SF3600 series": {
+    "message": "SF3600-serie"
   }
 }

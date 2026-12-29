@@ -1,9 +1,9 @@
 ---
-title: PG2000Series
-description: PG2000Series Historique des versions du firmware
+title: Série SF/PF2000
+description: Série SF/PF2000 Historique des versions du firmware
 ---
 
-# PG2000Series
+# Série SF/PF2000
 
 :::info[Périmètre]
 Ce firmware est publié par série de produits et non nommé d’après un modèle unique. Les modèles suivants d’une même série partagent le même ensemble de firmwares :
@@ -64,8 +64,8 @@ Le paquet de firmware contient les firmwares des modules CMS, Pfile, EMS, BMS MB
 | 2025/12/10          | V1.00.57   | 1. Optimisation de la répartition de puissance PV en parallèle<br />2. Optimisation de la priorité PV en mode contrôle temps réel<br />3. Optimisation du processus de mise à jour<br />4. Ajout de la sortie de veille profonde via appui court sur bouton |
 | 2025/11/28          | V1.00.55   | 1. Optimisation de la logique de mise à jour |
 | 2025/11/04           | V1.00.50   | 1. Optimisation de la veille profonde (consommation : 20 W bypass activé, 8 W désactivé)<br />2. Optimisation de l’animation LED à l’arrêt<br />3. Optimisation de la logique SOC de secours<br />4. Optimisation du comportement de mise à jour<br />5. Optimisation de la logique PV<br />6. Optimisation des paramètres de veille en mode temps réel<br />7. Optimisation de la consommation globale<br />8. Ajout du support du cinquième pack batterie (non disponible dans l’app, fonctionnement matériel OK) |
-| 2025/10/14          | V1.00.48   | 1. Mode EPS par défaut au démarrage en mode hors réseau<br />2. Ajout du mode charge critique (non disponible dans l’app)<br />3. Calibration automatique SOC tous les 15 jours si 100 % non atteint<br />4. Puissance réseau basée sur la puissance AC ligne<br />5. Ajout du mode contrôle temps réel (non disponible dans l’app)<br />6. Optimisation de la veille profonde<br />7. Optimisation du fonctionnement en parallèle<br />8. Optimisation de la consommation en veille |
-| 2025/08/04            | V1.00.43   | 1. Ajout du fonctionnement en parallèle, paramètres réseau et normes réseau, puissance réseau augmentée à 3600 W<br />2. Ajout du contrôle LED et bypass, amélioration des animations LED<br />3. Augmentation de la puissance de décharge à 0,6P, optimisation de la répartition SOC multi-pack<br />4. Optimisation de la charge AC par défaut à 2400 W et du contrôle micro-onduleur<br />5. Amélioration de la protection basse tension et du contrôle thermique MOS<br />6. Amélioration de la protection surcharge et récupération automatique<br />7. Ajout des rapports d’état arrêt/temps/fréquence |
+| 2025/10/14          | V1.00.48   | 1. Mode EPS par défaut au démarrage en mode hors réseau<br />2. Ajout du mode charge critique (non disponible dans l’app)<br />3. Charge complète de calibrage si le SOC n’a pas atteint 100 % pendant la période définie (15 jours par défaut, option indisponible dans l’application)<br />4. Puissance réseau basée sur la puissance AC ligne<br />5. Ajout du mode contrôle temps réel (non disponible dans l’app)<br />6. Optimisation de la veille profonde<br />7. Optimisation du fonctionnement en parallèle<br />8. Optimisation de la consommation en veille |
+| 2025/08/04 | V1.00.43 | 1. Ajout du fonctionnement en parallèle et du réglage des paramètres et des normes de raccordement au réseau. Limite de puissance en mode raccordé au réseau portée à 3600 W.<br />2. Ajout de la commande du bandeau LED et du relais de dérivation. Optimisation des animations LED.<br />3. Puissance de décharge portée à 0,6P et répartition de la puissance entre plusieurs batteries optimisée selon leur état de charge (SOC). Puissance de charge CA réglée par défaut sur 2400 W. Correction de la régulation de puissance du micro-onduleur.<br />4. Seuil de mise en veille à faible charge abaissé à 2,8 %. Optimisation de la recharge et de la régulation thermique des MOS. Ajustement de la répartition de la consommation entre les batteries.<br />5. Augmentation de la marge de protection contre les surcharges du micro-onduleur et allongement du délai de déclenchement à 30 secondes. Les défauts de l’onduleur à réarmement automatique ne se propagent plus en cascade.<br />6. Mise à jour de l’EMS autorisée dès que le SOC atteint 5 %. Enregistrement et transmission des informations d’arrêt. Optimisation du stockage pour réduire les saccades des animations.<br />7. Ajout du signalement du motif, de l’heure et du nombre d’arrêts. Amélioration des modes de commande en temps réel et de commande programmée. |
 | 2025/06/17          | V1.00.35   | / |
 | 2025/06/04          | V1.00.32   | / |
 

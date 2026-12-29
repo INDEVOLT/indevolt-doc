@@ -16,7 +16,7 @@ Modbus ist ein weit verbreitetes Kommunikationsprotokoll im Bereich der industri
 Das Energiespeichersystem unterstützt die folgenden zwei Modbus-Kommunikationsarten:
 
 - **Modbus TCP**: Überträgt Modbus-Daten über Ethernet. Nachdem das Gerät mit dem lokalen Netzwerk verbunden wurde, können HEMS oder übergeordnete Systeme über die IP-Adresse des Geräts auf das Energiespeichersystem zugreifen, um Daten auszulesen und Steuerungen durchzuführen.
-- **Modbus RTU**: Überträgt Modbus-Daten über einen RS485-Bus. Geräte werden über RS485-Kommunikationsleitungen verbunden und der Master liest Daten durch zyklisches Abfragen aus. (Derzeit nicht unterstützt, bitte warten.)
+- **Modbus RTU**: Überträgt Modbus-Daten über einen RS485-Bus. Geräte werden über RS485-Kommunikationsleitungen verbunden und der Master liest Daten durch zyklisches Abfragen aus.
 
 Beide Varianten verwenden dasselbe Modbus-Protokoll und greifen auf dieselben Gerätedaten zu. Der Unterschied liegt lediglich im Kommunikationsmedium und der Verbindungsart.
 

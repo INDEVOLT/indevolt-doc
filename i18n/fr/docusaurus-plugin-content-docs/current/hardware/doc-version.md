@@ -7,9 +7,10 @@ description: Historique des versions de la documentation des équipements de sto
 
 | Date de mise à jour | Version | Contenu de la mise à jour |
 | ------------------- | ------- | -------------------------- |
+| 2026-12-24 | V1.0.29 | 1. Mise à jour – [Démarrage rapide](./quick-start.md)<br />2. Ajout – [Modèles de produits](./overview/product-models.md)<br />3. Mise à jour – [Composants du système et fonctionnement](./overview/system-overview.md) et [Voyants et ports](./overview/appearance-interface.md)<br />4. Mise à jour – [Mise en marche et arrêt](./basic/power-on-off.md)<br />5. Mise à jour – [Consommation en veille](./technical-note/standby-power.md)<br />6. Ajout – [Caractéristiques de l’unité principale](./tech-specs/power-tech-specs.md) et [Caractéristiques de la batterie](./tech-specs/battery-tech-specs.md)<br />7. Mise à jour – [Guide du Cluster](./technical-note/cluster.md) (puissance de sortie CA maximale)<br />8. Ajout – Home Assistant (versions du micrologiciel requises), [Notes de publication sur l'intégration](./open-data/home-assistant/ha-release-notes.md)<br />9. Ajout – [Série SF3600](./firmware/pg3600series.md) (historique des versions – CMS, Pfile, EMS, PCS, BMS MB, DCDC MB)<br />10. Ajout – [Glossaire](./glossary.md) |
 | 2026-11-26 | V1.0.28 | 1. Mise à jour du contenu du Guide du Cluster |
 | 2026-11-13 | V1.0.27 | 1. Mise à jour du contenu de Prise en main rapide |
-| 2026-11-10 | V1.0.26 | 1. Ajout de l'historique des versions du firmware des séries 1000, 3000 et SFA&PFA |
+| 2026-11-10 | V1.0.26 | Ajout de l’historique des versions du micrologiciel des séries SF1200, SF/PF3000, SFA et PFA. |
 | 2026-11-04 | V1.0.25 | Mise à jour de l'historique des versions du firmware du micro-stockage |
 | 2026-10-28 | V1.0.24 | Ajout de la [Guide d’utilisation de la limitation des pics](./technical-note/Peak-Shaving.md)|
 | 2026-09-24 | V1.0.23 | Mise à jour de la documentation OpenData :<br />1. Mise à jour des points de données d’état PV |

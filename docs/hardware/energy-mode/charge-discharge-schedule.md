@@ -84,6 +84,9 @@ To prevent overload or abnormal operation, the system will automatically select 
 
 In the device details page, tap the **⚙ Settings** icon in the upper right corner to enter the settings page.
 
+<img src={require("./img/device_info.png").default} width="240"/>
+<img src={require("./img/device_setting.png").default} width="240"/>
+
 To achieve a more stable user experience, the following configurations are recommended:
 
 | Settings | Recommended Configuration |

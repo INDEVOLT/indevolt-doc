@@ -18,7 +18,7 @@ description: Définition des points de données MQTT et des formats de données 
   </tr></thead>
 <tbody>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>AC Output / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>AC Output / Settings</td>
   </tr>
   <tr>
     <td>11009</td>
@@ -57,7 +57,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Grid Charging Enable (0 = Disable, 1 = Enable)</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>AC Output / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>AC Output / Real Time Data</td>
   </tr>
   <tr>
     <td>2278</td>
@@ -87,7 +87,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>AC Input Frequency. Independent of charging/discharging status. Can be used for grid frequency detection.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>AC Output / Info</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>AC Output / Info</td>
   </tr>
   <tr>
     <td>11032</td>
@@ -99,7 +99,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Rated grid-connected output power. This represents the maximum active output power of the inverter.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery / Info</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery / Info</td>
   </tr>
   <tr>
     <td>1109</td>
@@ -300,7 +300,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Slave BMS5 software version. Parse the decimal value directly (e.g. 14501 → V1.45.01)</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery / Settings</td>
   </tr>
   <tr>
     <td>6105</td>
@@ -321,7 +321,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Backup SOC (%) Range:0-100</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery / Statistics</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery / Statistics</td>
   </tr>
   <tr>
     <td>6006</td>
@@ -432,7 +432,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Daily Battery Discharge Energy</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery / Real Time Data</td>
   </tr>
   <tr>
     <td>9002</td>
@@ -777,7 +777,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>System SOC</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery / Real Time State</td>
   </tr>
   <tr>
     <td>6001</td>
@@ -897,7 +897,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Slave Battery Pack 5 Heater Status</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Bypass / Statistics</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Bypass / Statistics</td>
   </tr>
   <tr>
     <td>9284</td>
@@ -936,7 +936,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Daily Microinverter Energy Generation</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Bypass / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Bypass / Settings</td>
   </tr>
   <tr>
     <td>680</td>
@@ -957,7 +957,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Critical Load Enable (higher priority than Smart Meter and Smart Socket)</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Bypass / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Bypass / Real Time Data</td>
   </tr>
   <tr>
     <td>667</td>
@@ -969,7 +969,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Bypass Power</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Bypass / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Bypass / Real Time State</td>
   </tr>
   <tr>
     <td>11039</td>
@@ -981,7 +981,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Bypass Mode (The EMS automatically detects the current direction to determine the operating mode.)，0: EPS Mode；1: Microinverter Mode</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Cluster / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Cluster / Settings</td>
   </tr>
   <tr>
     <td>669</td>
@@ -993,7 +993,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Cluster Type</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Grid / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Grid / Settings</td>
   </tr>
   <tr>
     <td>11010</td>
@@ -1014,7 +1014,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Maximum Grid Feed-in Power.Range: 0-10800</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Inverter / Info</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Inverter / Info</td>
   </tr>
   <tr>
     <td>1119</td>
@@ -1071,7 +1071,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Rated off-grid output power.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Inverter / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Inverter / Real Time Data</td>
   </tr>
   <tr>
     <td>2086</td>
@@ -1137,7 +1137,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>INV AC input/output power with direction. Positive = AC input (charging); Negative = AC output (discharging). Replaces the definition of register 114.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Inverter / Event</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Inverter / Event</td>
   </tr>
   <tr>
     <td>8100</td>
@@ -1149,7 +1149,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>INV Fault 1</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Inverter / Statistics</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Inverter / Statistics</td>
   </tr>
   <tr>
     <td>11007</td>
@@ -1188,7 +1188,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Daily Off-grid Discharge Energy (INV output energy)</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Inverter / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Inverter / Settings</td>
   </tr>
   <tr>
     <td>11011</td>
@@ -1200,7 +1200,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Maximum INV Output Power.Range:0-3600</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Load / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Load / Real Time Data</td>
   </tr>
   <tr>
     <td>5000</td>
@@ -1212,7 +1212,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Home Load Power</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Meter / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Meter / Real Time State</td>
   </tr>
   <tr>
     <td>7120</td>
@@ -1224,7 +1224,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Meter Status</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Meter / Real Time Data</td>
   </tr>
   <tr>
     <td>11016</td>
@@ -1254,7 +1254,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Meter Phase U Power</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV / Info</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV / Info</td>
   </tr>
   <tr>
     <td>120</td>
@@ -1275,7 +1275,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Rated MPPT power.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV / Statistics</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV / Statistics</td>
   </tr>
   <tr>
     <td>1502</td>
@@ -1287,7 +1287,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>PV Daily Energy Generation</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV / Real Time Data</td>
   </tr>
   <tr>
     <td>1632</td>
@@ -1407,43 +1407,43 @@ description: Définition des points de données MQTT et des formats de données 
     <td>PV4 Power</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV / Real Time State</td>
   </tr>
   <tr style={{ color: '#999' }}>
-    <td>7119</td>
+    <td><s>7119</s></td>
     <td>Enum</td>
     <td>R</td>
     <td></td>
     <td>DCSt</td>
     <td>1:Powered Off<br/>2:Sleep<br/>3:Starting<br/>4:Running<br/>5:Power-Limited Operation<br/>6:Shutting Down<br/>7:Fault<br/>8:Standby<br/>9:Test Mode</td>
-    <td>PV1 Operating Status<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23.Use point 26912 instead.</strong></td>
+    <td>PV1 Operating Status<br/>Indevolt.GetData<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23. Use point 26910 instead.</strong></td>
   </tr>
   <tr style={{ color: '#999' }}>
-    <td>7124</td>
+    <td><s>7124</s></td>
     <td>Enum</td>
     <td>R</td>
     <td></td>
     <td>DCSt</td>
     <td>1:Powered Off<br/>2:Sleep<br/>3:Starting<br/>4:Running<br/>5:Power-Limited Operation<br/>6:Shutting Down<br/>7:Fault<br/>8:Standby<br/>9:Test Mode</td>
-    <td>PV2 Operating Status<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23.Use point 26912 instead.</strong></td>
+    <td>PV2 Operating Status<br/>Indevolt.GetData<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23. Use point 26911 instead.</strong></td>
   </tr>
   <tr style={{ color: '#999' }}>
-    <td>7126</td>
+    <td><s>7126</s></td>
     <td>Enum</td>
     <td>R</td>
     <td></td>
     <td>DCSt</td>
     <td>1:Powered Off<br/>2:Sleep<br/>3:Starting<br/>4:Running<br/>5:Power-Limited Operation<br/>6:Shutting Down<br/>7:Fault<br/>8:Standby<br/>9:Test Mode</td>
-    <td>PV3 Operating Status<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23.Use point 26912 instead.</strong></td>
+    <td>PV3 Operating Status<br/>Indevolt.GetData<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23. Use point 26912 instead.</strong></td>
   </tr>
   <tr style={{ color: '#999' }}>
-    <td>7127</td>
+    <td><s>7127</s></td>
     <td>Enum</td>
     <td>R</td>
     <td></td>
     <td>DCSt</td>
     <td>1:Powered Off<br/>2:Sleep<br/>3:Starting<br/>4:Running<br/>5:Power-Limited Operation<br/>6:Shutting Down<br/>7:Fault<br/>8:Standby<br/>9:Test Mode</td>
-    <td>PV4 Operating Status<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23.Use point 26912 instead.</strong></td>
+    <td>PV4 Operating Status<br/>Indevolt.GetData<br/><strong>⚠️ BREAKING: Deprecated since V0D.00.23. Use point 26913 instead.</strong></td>
   </tr>
   <tr>
     <td>26910</td>
@@ -1452,8 +1452,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
     <td>DCSt</td>
     <td>1000:Connected<br/>1001:Disconnected<br/>1003:OFF<br/>1004:SLEEPING<br/>1005:STARTING<br/>1006:MPPT<br/>1007:THROTTLED<br/>1008:SHUTTING_DOWN<br/>1009:FAULT<br/>1010:STANDBY<br/>1011:TEST</td>
-    <td>Indevolt.GetData</td>
-    <td>PV1 Operating Status</td>
+    <td>PV1 Operating Status<br/>Indevolt.GetData</td>
   </tr>
   <tr>
     <td>26911</td>
@@ -1462,8 +1461,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
     <td>DCSt</td>
       <td>1000:Connected<br/>1001:Disconnected<br/>1003:OFF<br/>1004:SLEEPING<br/>1005:STARTING<br/>1006:MPPT<br/>1007:THROTTLED<br/>1008:SHUTTING_DOWN<br/>1009:FAULT<br/>1010:STANDBY<br/>1011:TEST</td>
-    <td>Indevolt.GetData</td>
-    <td>PV2 Operating Status</td>
+    <td>PV2 Operating Status<br/>Indevolt.GetData</td>
   </tr>
   <tr>
     <td>26912</td>
@@ -1472,8 +1470,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
     <td>DCSt</td>
     <td>1000:Connected<br/>1001:Disconnected<br/>1003:OFF<br/>1004:SLEEPING<br/>1005:STARTING<br/>1006:MPPT<br/>1007:THROTTLED<br/>1008:SHUTTING_DOWN<br/>1009:FAULT<br/>1010:STANDBY<br/>1011:TEST</td>
-    <td>Indevolt.GetData</td>
-    <td>PV3 Operating Status</td>
+    <td>PV3 Operating Status<br/>Indevolt.GetData</td>
   </tr>
     <tr>
     <td>26913</td>
@@ -1482,11 +1479,10 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
     <td>DCSt</td>
     <td>1000:Connected<br/>1001:Disconnected<br/>1003:OFF<br/>1004:SLEEPING<br/>1005:STARTING<br/>1006:MPPT<br/>1007:THROTTLED<br/>1008:SHUTTING_DOWN<br/>1009:FAULT<br/>1010:STANDBY<br/>1011:TEST</td>
-    <td>Indevolt.GetData</td>
-    <td>PV4 Operating Status</td>
+    <td>PV4 Operating Status<br/>Indevolt.GetData</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV / Event</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV / Event</td>
   </tr>
   <tr>
     <td>8138</td>
@@ -1525,7 +1521,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>PV4 Alarm Code</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Socket / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Socket / Real Time State</td>
   </tr>
   <tr>
     <td>18000</td>
@@ -1537,7 +1533,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Smart Socket Status</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Socket / Real Time Data</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Socket / Real Time Data</td>
   </tr>
   <tr>
     <td>18001</td>
@@ -1549,7 +1545,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Smart Plug Power</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System / Info</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System / Info</td>
   </tr>
   <tr>
     <td>1118</td>
@@ -1570,7 +1566,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Platform protocol version. Used to identify the platform protocol version supported by the device. Parse the decimal value directly (e.g. 15 → V1.5).</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System / Real Time State</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System / Real Time State</td>
   </tr>
   <tr>
     <td>11006</td>
@@ -1582,7 +1578,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>System Operating Status</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System / Settings</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System / Settings</td>
   </tr>
   <tr>
     <td>11008</td>
@@ -1711,7 +1707,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>AC Charging Power，Charging power when battery SOC falls below Backup SOC. Configurable range: 100–2400 W.</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System / Mode</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System / Mode</td>
   </tr>
   <tr>
     <td>7101</td>
@@ -2623,7 +2619,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>Simulated load for Time Slot 48 (30-minute interval, 48 time slots in total. For simplicity, only the first and last time slots are listed.)</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Real-Time Control<br/> and System Parameter Configuration / Setting</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Real-Time Control<br/> and System Parameter Configuration / Setting</td>
   </tr>
   <tr>
     <td>47005</td>
@@ -2734,7 +2730,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>SN</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>SN</td>
   </tr>
   <tr>
     <td>0</td>
@@ -2746,7 +2742,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>System Operating Information</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>System Operating Information</td>
   </tr>
   <tr>
     <td>2101</td>
@@ -2767,7 +2763,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Cluster Information</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Cluster Information</td>
   </tr>
   <tr>
     <td>606</td>
@@ -2779,7 +2775,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Electrical Energy Information</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Electrical Energy Information</td>
   </tr>
   <tr>
     <td>2104</td>
@@ -2809,7 +2805,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td></td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>Battery Pack Operating Parameters</td>
   </tr>
   <tr>
     <td>6002</td>
@@ -2845,7 +2841,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>V</td>
     <td>Batt Cell1 V-MB</td>
     <td></td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>Série SF1200, Série SF/PF2000, Série SF/PF3000</td>
   </tr>
   <tr>
     <td>9011</td>
@@ -2854,7 +2850,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>V</td>
     <td>Batt Cell2 V-MB</td>
     <td></td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>Série SF1200, Série SF/PF2000, Série SF/PF3000</td>
   </tr>
   <tr>
     <td>9016</td>
@@ -3037,7 +3033,7 @@ description: Définition des points de données MQTT et des formats de données 
     <td>SFA/PFA//SFA/PFA_G2//SFA/PFA_G3</td>
   </tr>
   <tr>
-    <td colspan="7" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
+    <td colSpan="7" style={{ textAlign: 'center' }}>PV Operating Parameters</td>
   </tr>
   <tr>
     <td>1501</td>

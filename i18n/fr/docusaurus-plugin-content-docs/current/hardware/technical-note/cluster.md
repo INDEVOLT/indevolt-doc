@@ -42,23 +42,23 @@ Le système permet une extension progressive. Les utilisateurs peuvent commencer
 
 ---
 
-## 3. Appareils compatibles
+## 3. Appareils compatibles {#supported-devices}
 
 Les modèles suivants peuvent être utilisés comme appareil principal ou secondaire :
 
 <table><thead>
   <tr>
     <th></th>
-    <th colspan="2">Cluster centralisé</th>
-    <th colspan="2">Cluster coordonné</th>
+    <th colSpan="2">Cluster centralisé</th>
+    <th colSpan="2">Cluster coordonné</th>
   </tr></thead>
 <tbody>
   <tr>
-    <td>Modèle</td>
-    <td>Principal</td>
-    <td>Secondaire</td>
-    <td>Principal</td>
-    <td>Secondaire</td>
+    <td>**Modèle**</td>
+    <td>**Unité principale**</td>
+    <td>**Unité secondaire**</td>
+    <td>**Unité principale**</td>
+    <td>**Unité secondaire**</td>
   </tr>
   <tr>
     <td>BK1600</td>
@@ -95,15 +95,18 @@ Les modèles suivants peuvent être utilisés comme appareil principal ou second
     <td>✅</td>
     <td>✅</td>
   </tr>
+  <tr>
+    <td>SolidFlex 3600 AC</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
 </tbody>
 </table>
 
 :::info
-
-- Le fonctionnement en cluster entre les modèles SolidFlex / PowerFlex et la série BK n’a pas été entièrement validé et n’est donc pas recommandé. Toutefois, les modèles SolidFlex et PowerFlex peuvent être utilisés ensemble dans un même cluster.
-- En mode cluster :
-  - Les panneaux photovoltaïques peuvent être connectés via les interfaces **PV**
-
+Dans un cluster centralisé, le BK1600 ne peut être qu’une unité secondaire. Dans un cluster coordonné, les deux rôles sont possibles. L’association de la série BK avec SolidFlex ou PowerFlex n’a pas été entièrement vérifiée. Pour combiner SolidFlex et PowerFlex, vérifiez les rôles ci-dessus. Les modules PV peuvent être raccordés aux ports PV en fonctionnement parallèle.
 :::
 
 ---
@@ -243,43 +246,60 @@ Assurez-vous que la puissance maximale de sortie du système respecte les normes
 
 Les capacités maximales d’entrée/sortie AC des différents modèles sont les suivantes :
 
-| Modèle     | Puissance maximale d’entrée/sortie AC |
-| ---------- | ------------------------------------- |
-| Série BK   | 1200 W                                |
-| Série 2000 | 2400 W                                |
-| Série 1200 | 1200 W                                |
-| Série 3000 | 3000 W                                |
+| Modèle | Puissance CA maximale en sortie/entrée |
+| --------- | --------------------- |
+| Série BK   | 1200 W                |
+| Série SF1200 | 1200 W                |
+| Série SF/PF2000 | 2400 W                |
+| Série SF/PF3000 | 3000 W                |
 
 ### 6.2 Puissance maximale d’entrée AC
 
 Après la connexion en cluster, plusieurs appareils peuvent effectuer une entrée AC simultanément.
 
-Puissance maximale d’entrée AC du cluster = somme des puissances maximales d’entrée AC de tous les appareils connectés en cluster
-
 ### 6.3 Puissance maximale de sortie AC
 
 La puissance maximale de sortie AC après la mise en cluster dépend du mode de connexion.
 
-* **Cluster coordonné :**
-  Puissance maximale de sortie AC du cluster = somme des puissances maximales de sortie AC de tous les appareils connectés en cluster
+#### Cluster centralisé
 
-* **Cluster centralisé :**
-  Les entrées et sorties AC de tous les appareils sont finalement connectées au réseau électrique via l’appareil principal. Par conséquent, la puissance de sortie AC est limitée par la capacité de puissance de l’appareil principal.
+Toutes les unités sont raccordées au réseau via l’unité principale. Sa puissance limite la sortie CA.
 
-  | Modèle principal | Puissance maximale de sortie AC du cluster |
-  | ---------------- | ------------------------------------------ |
-  | BK1600 Ultra     | 2300 W                                     |
-  | Série 2000       | 3600 W                                     |
-  | Série 1200       | 2300 W                                     |
-  | Série 3000       | 3600 W                                     |
+| Unité principale | Unité principale seule | Avec unités secondaires |
+| --- | ---: | ---: |
+| BK1600 Ultra | 1200 W | 2300 W |
+| Série SF1200 | 1200 W | 2300 W |
+| Série SF/PF2000 | 2400 W | 3600 W |
+| Série SF/PF3000 | 3000 W | 3600 W |
+
+#### Cluster coordonné
+
+La puissance de sortie CA maximale est la somme des puissances maximales de toutes les unités raccordées.
+
+| Modèle | Par unité | Cluster avec cette unité principale |
+| --- | ---: | ---: |
+| Série BK1600 | 1200 W | 1200–7200 W |
+| Série SF1200 | 1200 W | 1200–7200 W |
+| Série SF/PF2000 | 2400 W | 2400–8400 W |
+| Série SF/PF3000 | 3000 W | 3000–9000 W |
+
+**Exemple · Cluster coordonné**
+
+2400 W (SF/PF2000, Unité principale) + 1200 W (BK1600, Unité secondaire) + 3000 W (SF/PF3000, Unité secondaire) = **6600 W**.
+
+**Régler la limite de sortie CA dans l’application INDEVOLT**
+
+1. Ouvrez Moi → Paramètres du cluster → Créer un cluster.
+2. Choisissez le mode, la communication et les [appareils compatibles](#supported-devices) pour chaque rôle.
+3. Réglez la limite de sortie CA. Les tableaux indiquent le maximum par configuration. Vous pouvez choisir une valeur inférieure dans la plage autorisée.
 
 :::note
-En fonctionnement en cluster, la connexion de micro-onduleurs et de charges via le port bypass peut entraîner une indication de puissance incorrecte. Cette fonction est toujours en cours d’optimisation.
+Lorsque des micro-onduleurs et des charges sont raccordés au port de secours en cluster, la puissance affichée peut être imprécise. Des améliorations sont en cours.
 :::
 
 ---
 
-## 7. Répartition de puissance
+## 7. Répartition de puissance {#power-allocation}
 
 En fonctionnement parallèle, le système répartit automatiquement la puissance selon le niveau de batterie et la charge :
 

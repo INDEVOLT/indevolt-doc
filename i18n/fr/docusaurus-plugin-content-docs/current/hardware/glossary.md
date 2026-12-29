@@ -1,82 +1,121 @@
 ---
-title: Glossaire
-description: Description des termes couramment utilisés dans le système de stockage d’énergie INDEVOLT
+title: "Glossaire"
+description: "Termes communs dans les systèmes de stockage d'énergie INDEVOLT"
 ---
 
 # Glossaire
 
-## Anti-injection réseau
+## Unité principale
 
-Fonction permettant de limiter la puissance injectée afin d’éviter le retour d’énergie vers le réseau public.
+L'unité centrale intègre un onduleur et un contrôleur pour la conversion de puissance, la gestion de l'énergie et la protection.
 
-## Authentification Digest
+## Module de batterie
 
-Méthode d’authentification réseau utilisant un mécanisme de chiffrement afin d’éviter la transmission en clair des mots de passe, améliorant la sécurité des appels API locaux.
+Une unité empilable qui stocke l'énergie. Ajouter des modules pour augmenter la capacité.
 
-## Autoconsommation
+## Exportation zéro
 
-Mode dans lequel le système privilégie l’alimentation des charges domestiques via l’énergie photovoltaïque, en utilisant l’excédent pour charger la batterie et en réduisant au minimum l’import/export avec le réseau.
+Limiter l'alimentation électrique pour empêcher le retour de l'électricité dans le réseau public.
 
-## Charge
+## Charger
 
-Appareils électriques ou demande totale d’énergie dans un foyer, tels que les équipements électroménagers et l’éclairage.
+Un appareil ou la demande totale des ménages, y compris l'éclairage et d'autres dispositifs.
 
-## Charge clé
+## Profil de charge
 
-Équipements essentiels connectés via l’interface de secours (bypass), dont l’alimentation est prioritaire. Le système assure uniquement l’alimentation de ces charges sans injection vers le réseau.
+Puissance de la cible définie par l'utilisateur pour différents moments de la journée.
 
-## Contrôle en temps réel
+## Charges critiques
 
-Fonction permettant à l’utilisateur de contrôler immédiatement les états de charge, décharge ou veille du système.
+Dispositifs essentiels connectés au port de contournement. Dans ce mode, le système n'alimente que ces charges et n’injecte aucune énergie dans le réseau.
 
-## Courbe de charge
 
-Profil de puissance défini par l’utilisateur pour différentes périodes de la journée.
+## Sortie de secours
 
-## Injection réseau
+Un port AC sur l'unité principale. Voir [Guide du port de contournement](./technical-note/bypass.md) pendant une panne la batterie peut alimenter les appareils directement branchés dans ce port, comme un routeur ou une lampe. Certains modèles acceptent également un micro-onduleur ici. Suivez les instructions de câblage pour votre modèle.
 
-Action consistant à injecter l’énergie électrique produite dans le réseau public.
+## Module PV
 
-## Mode de tarification dynamique
+Convertit la lumière du soleil en électricité. Généralement installé sur un balcon ensoleillé, un toit ou une terrasse.
 
-Fonction permettant au système de déterminer automatiquement les phases de charge, de décharge ou de repos en fonction des seuils de prix définis par l’utilisateur, afin de réduire le coût énergétique global.
+## PV
 
-## Module batterie
+Short pour photovoltaïque. Connectez les modules solaires aux entrées DC marquées PV.
 
-Module de stockage d’énergie modulaire, pouvant être empilé afin d’augmenter la capacité du système selon les besoins.
+## Tension en circuit ouvert (Voc)
 
-## Module photovoltaïque
+Avant de connecter un module ou une chaîne, vérifiez que sa tension en circuit ouvert à la température ambiante la plus basse prévue répond aux exigences d'entrée du PV.
 
-Dispositif convertissant l’énergie solaire en électricité, généralement installé sur un balcon, un toit ou une terrasse exposée au soleil.
+## Courant court-circuit (ISc)
+
+Courant dans ampères (A) à travers les bornes de sortie raccourcies d'un module PV éclairé. Vérifiez la fiche de données du module pour vous assurer que le courant court-circuité de chaque module ou chaîne répond aux exigences de son entrée PV.
+
+## MPPT
+
+Suivi maximal du point de puissance. L'appareil ajuste la tension de fonctionnement et le courant des modules PV comme la lumière du soleil et le changement de température pour maximiser la puissance de sortie.
+
+## Optimisation dynamique des tarifs
+
+Le système utilise les seuils de prix que vous fixez pour décider quand facturer, décharger ou rester inactif pour réduire les coûts.
+
+
+## Injection dans le réseau
+
+Fourniture d'électricité au réseau public.
+
 
 ## Onduleur
 
-Composant principal convertissant le courant continu (DC) provenant de la batterie ou du photovoltaïque en courant alternatif (AC) utilisable par les appareils domestiques.
+Convertit le courant direct (DC) des batteries ou des panneaux solaires en courant alternatif (AC) pour usage domestique.
+
+## Contrôle en temps réel
+
+Changez manuellement l'appareil pour recharger, décharger ou maintenir en veille immédiatement.
+
+## Réserve d ' urgence
+ 
+Énergie réservée aux charges critiques lors d'une panne de courant.
+
+## Sortie CA
+
+L'onduleur convertit la batterie DC en courant alternatif pour le réseau ou le port de secours. La puissance de sortie AC est le taux de distribution d'énergie en watts (W).
+
+## Couplage CA
+
+Une connexion AC entre un onduleur PV et un système de stockage. L'onduleur convertit DC des panneaux solaires en AC avant de fournir l'unité principale. [Raccordement AC en démarrage rapide](./quick-start.md#ac-coupling-connection).
+
+## Fonctionnement connecté au réseau
+
+L'unité de stockage ou l'onduleur PV fonctionne sur le réseau public via le câblage domestique. Le réseau peut couvrir un déficit. L'exportation vers le réseau dépend des paramètres de l'appareil et des limites d'alimentation.
+
+## Opérations hors réseau
+
+L'unité principale fonctionne indépendamment du réseau. Lors d'une panne de courant, les modèles compatibles peuvent alimenter des appareils tels que les routeurs ou les lampes directement via le port de secours.
+
+## Puissance de sortie maximale en courant alternatif
+
+Puissance de décharge maximale admissible.
+
+## Puissance maximale d'entrée en courant alternatif
+
+Puissance de charge maximale admissible. Elle affecte la vitesse de charge de la batterie à partir de l'énergie solaire ou du réseau.
+
+## Chargement personnalisé et calendrier de décharge
+
+Préciser quand charger, décharger ou rester au ralenti.
+
+## Priorité de l'autoconsommation
+
+L'énergie solaire fournit d'abord des charges domestiques. L'énergie excédentaire charge la batterie pour minimiser les importations et les exportations du réseau.
+
+## Authentification du répertoire
+
+Une méthode d'authentification qui protège les appels d'API locaux en évitant la transmission du mot de passe en texte simple.
 
 ## OpenData
 
-Interface HTTP locale permettant aux utilisateurs ou systèmes tiers d’accéder aux données de l’appareil et d’envoyer des commandes de contrôle.
-
-## Plan de charge/décharge
-
-Fonction permettant à l’utilisateur de définir des plages horaires précises pour la charge, la décharge ou l’état de repos du système.
-
-## Puissance d’entrée AC Max
-
-Puissance de charge maximale autorisée par l’équipement, influençant la vitesse de charge de la batterie via le photovoltaïque ou le réseau.
-
-## Puissance de sortie AC Max
-
-Puissance de décharge maximale autorisée par le système.
-
-## Réserve de secours
-
-Énergie réservée pour alimenter les charges critiques en cas de coupure de courant.
+Une interface HTTP locale pour les utilisateurs et les systèmes tiers pour lire les données des périphériques et envoyer des commandes.
 
 ## SoC
 
-State of Charge (état de charge), indiquant le niveau d’énergie restante de la batterie en pourcentage, compris entre 0 % et 100 %.
-
-## Unité principale de stockage
-
-Unité centrale du système, intégrant l’onduleur et le module de contrôle. Elle assure la conversion d’énergie, la gestion énergétique et les fonctions de protection de sécurité.
+État de charge. Le reste de la charge de batterie exprimée en pourcentage de 0% à 100%.

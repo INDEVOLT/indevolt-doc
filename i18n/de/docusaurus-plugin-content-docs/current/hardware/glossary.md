@@ -1,82 +1,121 @@
 ---
-title: Glossar
-description: Erklärung häufig verwendeter Begriffe des INDEVOLT-Energiespeichersystems
+title: "Glossar"
+description: "Allgemeine Begriffe in INDEVOLT Energiespeichersystemen"
 ---
 
 # Glossar
 
+## Haupteinheit
+
+Die Zentraleinheit integriert einen Wechselrichter und Controller für Energieumwandlung, Energiemanagement und Schutz.
+
 ## Batteriemodul
 
-Modulare Batterieeinheit zur Speicherung elektrischer Energie. Die Kapazität kann durch Stapelung mehrerer Module erweitert werden.
+Eine stapelbare Einheit, die Energie speichert, Module hinzufügen, um die Kapazität zu erhöhen.
 
-## Digest-Authentifizierung
+## Nullausfuhren
 
-Ein Authentifizierungsverfahren zur sicheren Netzwerkkommunikation, das Passwörter verschlüsselt überträgt und die Sicherheit lokaler API-Zugriffe erhöht.
+Begrenzt die Einspeiseleistung, um zu verhindern, dass Strom wieder in das öffentliche Netz fließt.
 
-## Dynamischer Tarifmodus
+## Belastung
 
-Das System entscheidet basierend auf den vom Nutzer festgelegten Strompreisgrenzen automatisch, wann geladen, entladen oder in den Ruhezustand gewechselt wird, um die Stromkosten zu minimieren.
+Ein Gerät oder der gesamte Haushaltsbedarf, einschließlich Beleuchtung und anderer Geräte.
 
-## Echtzeit-Steuerung
+## Lastprofil
 
-Ermöglicht dem Nutzer die direkte und sofortige Steuerung von Laden, Entladen oder Standby-Modus.
+Zielleistung, die vom Benutzer für verschiedene Tageszeiten festgelegt wird.
 
-## Eigenverbrauch
+## Kritische Lasten
 
-Das System priorisiert die Nutzung von PV-Energie für Haushaltsverbrauch. Überschüssige Energie wird bevorzugt in die Batterie geladen, um Netzbezug und Einspeisung zu minimieren.
+Wichtige Geräte, die an den Bypass-Anschluss angeschlossen sind: In diesem Modus versorgt das System nur diese Lasten und entlädt nicht in das Netz.
 
-## Energiespeicher-Hauptgerät
 
-Die zentrale Einheit des Systems, die Wechselrichter- und Steuerungsmodul integriert. Sie ist für Energieumwandlung, Energiemanagement und Sicherheitsfunktionen verantwortlich.
+## Backup-Port
 
-## Lade-/Entladeplan
+Ein AC-Anschluss an der Haupteinheit. [Bypass-Anschlussführung](./technical-note/bypass.md) Für den alternativen Begriff &quot;Bypass-Anschluss&quot; kann der Akku Geräte, die direkt an diesen Anschluss angeschlossen sind, wie einen Router oder eine Lampe, versorgen. Einige Modelle akzeptieren hier auch einen Mikrowechselrichter. Befolgen Sie die Verdrahtungsanweisungen für Ihr Modell.
 
-Zeitbasierte Konfiguration, bei der der Nutzer festlegt, wann das System laden, entladen oder im Ruhezustand bleiben soll.
+## PV-Modul
 
-## Last
+wandelt Sonnenlicht in Elektrizität um, die normalerweise auf einem sonnigen Balkon, Dach oder einer Terrasse installiert ist.
 
-Elektrische Verbraucher im Haushalt oder die gesamte aktuelle Leistungsaufnahme, z. B. Haushaltsgeräte oder Beleuchtung.
+## PV
 
-## Lastkurve
+Abkürzung für Photovoltaik: Solarmodule an die mit PV gekennzeichneten Gleichstromeingänge anschließen.
 
-Vom Nutzer definierte Ziel-Leistungskurve für verschiedene Zeitabschnitte eines Tages.
+## Leerlaufspannung (Voc)
 
-## Max. AC-Ausgangsleistung
+Spannung in Volt (V) an den Anschlüssen eines beleuchteten PV-Moduls ohne Last; vor dem Anschließen eines Moduls oder Strangs ist zu überprüfen, ob seine Leerlaufspannung bei der niedrigsten erwarteten Umgebungstemperatur den PV-Eingangsanforderungen entspricht.
 
-Die maximal zulässige Entladeleistung des Systems.
+## Kurzschlussstrom (Isc)
 
-## Max. AC-Eingangsleistung
+Strom in Ampere (A) durch die kurzgeschlossenen Ausgangsklemmen eines beleuchteten PV-Moduls: Überprüfen Sie das Moduldatenblatt, um sicherzustellen, dass der Kurzschlussstrom jedes Moduls oder Strings die Anforderungen seines PV-Eingangs erfüllt.
 
-Die maximal zulässige Ladeleistung des Geräts, die bestimmt, wie schnell die Batterie aus PV oder Netz geladen werden kann.
+## MPPT
 
-## Netzeinspeisung
+Maximum Power Point Tracking: Das Gerät passt die Betriebsspannung und den Strom der PV-Module als Sonnenlicht und Temperaturänderung an, um die Ausgangsleistung zu maximieren.
 
-Die Einspeisung elektrischer Energie vom Gerät in das öffentliche Stromnetz.
+## Dynamische Tarifoptimierung
 
-## Notstromreserve
+Das System verwendet die von Ihnen festgelegten Preisschwellen, um zu entscheiden, wann Sie aufladen, entladen oder im Leerlauf bleiben, um die Kosten zu senken.
 
-Reservierte Batteriekapazität, die bei einem Stromausfall für kritische Verbraucher vorgesehen ist.
 
-## OpenData
+## Netzausfuhr
 
-Lokale HTTP-Schnittstelle des Geräts, die den Zugriff auf Gerätedaten sowie das Senden von Steuerbefehlen für Drittanbieter-Systeme ermöglicht.
+Einspeisung von Strom in das öffentliche Netz.
 
-## Photovoltaikmodul
-
-Bauteil zur Umwandlung von Sonnenenergie in elektrische Energie. Wird typischerweise auf Balkon, Dach oder Terrasse mit ausreichender Sonneneinstrahlung installiert.
-
-## Rückspeiseverhinderung
-
-Funktion zur Begrenzung der Einspeiseleistung, um zu verhindern, dass Energie in das öffentliche Stromnetz zurückgespeist wird.
-
-## Schlüssel-Last
-
-Wichtige Verbraucher, die über den Bypass-Anschluss versorgt werden. Das System stellt nur deren Stromversorgung sicher und speist keine Energie ins Netz zurück.
-
-## SoC
-
-State of Charge (Ladezustand). Gibt den aktuellen Batterieladezustand in Prozent an, im Bereich von 0 % bis 100 %.
 
 ## Wechselrichter
 
-Kernkomponente, die Gleichstrom (DC) aus Batterie oder PV in Wechselstrom (AC) für den Haushaltsverbrauch umwandelt.
+Konvertiert Gleichstrom (DC) aus Batterien oder Solarpaneelen in Wechselstrom (AC) für den Haushaltsgebrauch.
+
+## Echtzeit-Kontrolle
+
+Schalten Sie das Gerät manuell sofort auf Laden, Entladen oder Standby.
+
+## Notfallreserve
+ 
+Energie, die für kritische Lasten während eines Stromausfalls reserviert ist.
+
+## Wechselstromausgang
+
+Der Wechselrichter wandelt den Gleichstrom der Batterie in Wechselstrom für den Netz- oder Backup-Anschluss um. Die Wechselstromausgangsleistung ist die Rate der Energieabgabe in Watt (W).
+
+## AC-Kopplung
+
+Wechselstromverbindung zwischen einem PV-Wechselrichter und einem Speichersystem: Der Wechselrichter wandelt Gleichstrom von den Solarmodulen in Wechselstrom um, bevor er die Haupteinheit versorgt. [AC-Kopplung in Quick Start](./quick-start.md#ac-coupling-connection).
+
+## Betrieb mit Netzanschluss
+
+Die Speichereinheit bzw. der PV-Wechselrichter arbeitet über Haushaltsverdrahtung im öffentlichen Netz, wobei das Netz einen Fehlbetrag decken kann, der Export in das Netz hängt von Geräteeinstellungen und Einspeisegrenzen ab.
+
+## Außernetzbetrieb
+
+Das Hauptgerät arbeitet netzunabhängig: Bei Stromausfall können kompatible Modelle Geräte wie Router oder Lampen direkt über den Backup-Anschluss mit Strom versorgen.
+
+## Maximale AC-Ausgangsleistung
+
+Höchstzulässige Entladeleistung.
+
+## Maximale AC-Eingangsleistung
+
+Maximal zulässige Ladeleistung: Sie beeinflusst, wie schnell sich die Batterie aus Solarenergie oder dem Netz auflädt.
+
+## Zeitplan für die zolltarifliche Aufladung und Entladung
+
+Geben Sie an, wann Sie aufladen, entladen oder im Leerlauf bleiben sollen.
+
+## Eigenverbrauchspriorität
+
+Solarenergie versorgt die Haushaltslasten zuerst. Überschüssige Energie lädt die Batterie auf, um Netzimporte und -exporte zu minimieren.
+
+## Digest-Authentifizierung
+
+Eine Authentifizierungsmethode, die lokale API-Aufrufe schützt, indem die Übertragung des Passworts im Klartext vermieden wird.
+
+## OpenData
+
+Eine lokale HTTP-Schnittstelle für Benutzer und Systeme von Drittanbietern, um Gerätedaten zu lesen und Befehle zu senden.
+
+## SoC
+
+Ladezustand: Die verbleibende Batterieladung wird in Prozent von 0% bis 100% ausgedrückt.

@@ -7,9 +7,10 @@ description: Versionsverlauf der INDEVOLT-Energiespeicherdokumentation
 
 | Aktualisierungsdatum | Versionsnummer | Änderungen |
 | -------------------- | -------------- | ---------- |
+| 2026-12-24 | V1.0.29 | 1. Aktualisiert – [Schnellstart](./quick-start.md)<br />2. Ergänzt – [Produktmodelle](./overview/product-models.md)<br />3. Aktualisiert – [Systemkomponenten und -betrieb](./overview/system-overview.md) und [Anzeigen und Anschlüsse](./overview/appearance-interface.md)<br />4. Aktualisiert – [Ein- und Ausschalten](./basic/power-on-off.md)<br />5. Aktualisiert – [Standby-Verbrauch](./technical-note/standby-power.md)<br />6. Ergänzt – [Spezifikationen für die Haupteinheiten](./tech-specs/power-tech-specs.md) und [Spezifikationen für Batterien](./tech-specs/battery-tech-specs.md)<br />7. Aktualisiert – [Cluster](./technical-note/cluster.md) (maximale AC-Ausgangsleistung)<br />8. Ergänzt – Home Assistant (Firmwareanforderungen), [Versionshinweise zur Integration](./open-data/home-assistant/ha-release-notes.md)<br />9. Ergänzt – [SF3600-Serie](./firmware/pg3600series.md) (Versionsverlauf – CMS, Pfile, EMS, PCS, BMS MB, DCDC MB)<br />10. Ergänzt – [Glossar](./glossary.md) |
 | 2026-11-26 | V1.0.28 | 1. Inhalt von Cluster aktualisieren |
 | 2026-11-13 | V1.0.27 | 1. Inhalt von Schnellstart aktualisieren |
-| 2026-11-10 | V1.0.26 | 1. Firmware-Versionsverlauf der Serien 1000, 3000 und SFA&PFA hinzugefügt |
+| 2026-11-10 | V1.0.26 | Versionshinweise zur Firmware der Serien SF1200, SF/PF3000, SFA und PFA hinzugefügt. |
 | 2026-11-04 | V1.0.25 | Firmware-Versionsverlauf des Speichers aktualisiert |
 | 2026-10-28 | V1.0.24 | Beschreibung zu [Bedienungsanleitung Spitzenlastbegrenzung](./technical-note/Peak-Shaving.md) |
 | 2026-09-24 | V1.0.23 | Aktualisierung der OpenData-Dokumentation:<br />1. Aktualisierung der PV-Status-Datenpunkte |

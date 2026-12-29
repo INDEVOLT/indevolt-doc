@@ -450,3 +450,100 @@ article.markdown:has(#indevolt-peak-shaving) blockquote {
   margin: 1rem 0;
   color: var(--ifm-secondary-text-color);
 }
+
+.spec-details.alert--info[open] {
+  --ifm-alert-background-color: var(--ifm-background-color);
+  --ifm-alert-background-color-highlight: var(--ifm-color-emphasis-100);
+  --ifm-alert-border-color: var(--ifm-color-emphasis-300);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+}
+
+.appearance-series-nav > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.power-switch-diagrams {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+}
+
+.power-switch-diagrams figure {
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+}
+
+.power-switch-diagrams img {
+  display: block;
+  width: 100%;
+  max-width: 11rem;
+  max-height: 13rem;
+  margin: 0 auto 0.5rem;
+  object-fit: contain;
+}
+
+.power-switch-single {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  max-height: 18rem;
+  margin: 0.5rem 0;
+  object-fit: contain;
+}
+
+.appearance-series-nav a {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  padding: 0.35rem 0.7rem;
+}
+
+.appearance-port-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.appearance-port-layout > :is(img, table) {
+  flex: 1 1 21rem;
+  min-width: 0;
+  max-width: 100%;
+  margin-bottom: 0;
+}
+
+/* On the Chinese quick-start page, highlight the linked section in the sidebar. */
+body[data-quick-start-section]
+  .menu__list-item-collapsible--active:has(> a[href$="/hardware/quick-start"]) {
+  background: transparent;
+}
+
+body[data-quick-start-section]
+  .menu__list-item-collapsible > a[href$="/hardware/quick-start"] {
+  color: var(--ifm-menu-color);
+}
+
+body[data-quick-start-section="quick-start-bk1600"] .menu__link[href$="/hardware/quick-start#quick-start-bk1600"],
+body[data-quick-start-section="quick-start-1200"] .menu__link[href$="/hardware/quick-start#quick-start-1200"],
+body[data-quick-start-section="quick-start-2000-3000"] .menu__link[href$="/hardware/quick-start#quick-start-2000-3000"],
+body[data-quick-start-section="quick-start-3600"] .menu__link[href$="/hardware/quick-start#quick-start-3600"] {
+  color: var(--ifm-menu-color-active);
+  background: var(--ifm-menu-color-background-active);
+}
+
+/* Jump link that sits right under the "how to estimate standby power" heading. */
+.calc-jump {
+  margin-top: -0.85rem;
+  margin-bottom: 1.15rem;
+  font-size: 0.94rem;
+}
+
+/* Standalone calculator entry placed after a paragraph, e.g. under the power tables intro. */
+.calc-jump-inline {
+  margin-top: -0.6rem;
+  font-size: 0.94rem;
+}

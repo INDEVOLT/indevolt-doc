@@ -16,7 +16,7 @@ Grâce à Modbus, les systèmes de gestion de l'énergie domestique (HEMS), les 
 Les appareils de stockage d'énergie compacts prennent en charge les deux méthodes de communication Modbus suivantes :
 
 - **Modbus TCP** : transmet les données Modbus via Ethernet. Une fois l'appareil connecté au réseau local, le HEMS ou l'ordinateur hôte peut accéder au système de stockage via son adresse IP pour lire les données et effectuer des opérations de contrôle.
-- **Modbus RTU** : transmet les données Modbus via un bus RS485. Les appareils sont connectés par des câbles de communication RS485 et l'appareil maître interroge les appareils pour lire les données. (Non pris en charge pour le moment, à venir.)
+- **Modbus RTU** : transmet les données Modbus via un bus RS485. Les appareils sont connectés par des câbles de communication RS485 et l'appareil maître interroge les appareils pour lire les données.
 
 Les deux méthodes utilisent le même protocole Modbus et permettent d'accéder aux mêmes données d'appareil. La seule différence concerne le support de communication et la méthode de connexion.
 

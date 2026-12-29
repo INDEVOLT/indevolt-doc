@@ -1,9 +1,9 @@
 ---
-title: PG1000Series
-description: PG1000Series Firmware-Versionsverlauf
+title: SF1200-Serie
+description: SF1200-Serie Firmware-Versionsverlauf
 ---
 
-# PG1000Series
+# SF1200-Serie
 
 :::info[Geltungsbereich]
 Diese Firmware wird je Produktserie veröffentlicht und nicht nach einem einzelnen Modell benannt. Die folgenden Modelle derselben Serie teilen denselben Firmware-Satz:

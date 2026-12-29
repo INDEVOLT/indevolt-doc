@@ -222,7 +222,7 @@ description: Häufig gestellte Fragen und Hinweise zur Nutzung der INDEVOLT-Ener
 
   - Wenn die PV-Leistung ausreichend ist, versorgt das System die Verbraucher bevorzugt direkt über Solarenergie. Überschüsse werden zur Batterieladung genutzt.
   - Wenn die PV-Leistung nicht ausreicht, übernimmt die Batterie die Versorgung.
-  - Bei Geräten ab Produktion Dezember 2025 wird im Tief-Standby zusätzlich eine AC-Hilfsversorgung aus dem Netz genutzt.
+  - Geräte, die nach Dezember 2025 hergestellt wurden, verfügen über ein AC-Hilfsnetzteil. Im Tiefenstandby werden sie über das Stromnetz versorgt.
 </details>
 
 ## IV. Erweiterung, Batterien und Parallelbetrieb

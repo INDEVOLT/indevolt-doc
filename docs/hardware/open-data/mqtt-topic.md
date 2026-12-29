@@ -45,17 +45,43 @@ The Key in the JSON message corresponds to the device data point, and the Value 
 
 **Example Message**
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+  <TabItem value="battery" label="battery_data" default>
+
 ```json
 {
-  "GW_SN": "xxxxxxxx",
-  "dataType": "gateway_data",
-  "firmwareVersion": "V140C.0B.0036",
-  "rssiWifi": "-41",
-  "ssidWifi": "QXTS",
-  "bssidWifi": "",
-  "iP": "190.160.3.167"
+    "GW_SN": "xxxxxxxxxx",
+    "dataType": "battery_data",
+    "1118": 10108,
+    "1109": 10045,
+    "1119": 138,
+    "1120": 10175,
+    "614": 1792,
+    "142": 3.59,
+    ...
 }
 ```
+
+  </TabItem>
+  <TabItem value="gateway" label="gateway_data">
+
+```json
+{
+    "GW_SN": "xxxxxxxxxx",
+    "dataType": "gateway_data",
+    "firmwareVersion": "V140C.0B.0036",
+    "rssiWifi": "-41",
+    "ssidWifi": "QXTS",
+    "bssidWifi": "",
+    "iP": "190.160.3.167"
+}
+```
+
+  </TabItem>
+</Tabs>
 
 ---
 
@@ -107,7 +133,7 @@ mosquitto_pub -h 127.0.0.1 -t "/test/subtopic/control" -m '{}'
 | `SN1`      | String | Target device serial number.           |
 | `dataMap`  | Array  | List of Modbus commands.               |
 
-### `dataMap` Description
+**`dataMap` Description**
 
 The `dataMap` array can contain one or multiple Modbus commands. The device executes commands sequentially according to the array order.
 

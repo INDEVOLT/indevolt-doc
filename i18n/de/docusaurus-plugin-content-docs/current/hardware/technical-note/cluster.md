@@ -42,23 +42,23 @@ Das System unterstützt schrittweise Erweiterung. Nutzer können zunächst ein G
 
 ---
 
-## 3. Unterstützte Geräte
+## 3. Unterstützte Geräte {#supported-devices}
 
 Die folgenden Modelle werden als Haupt- oder Nebengerät unterstützt:
 
 <table><thead>
   <tr>
     <th></th>
-    <th colspan="2">Zentralisiert</th>
-    <th colspan="2">Koordiniert</th>
+    <th colSpan="2">Zentraler Cluster</th>
+    <th colSpan="2">Koordinierter Cluster</th>
   </tr></thead>
 <tbody>
   <tr>
-    <td>Modell</td>
-    <td>Haupt</td>
-    <td>Neben</td>
-    <td>Haupt</td>
-    <td>Neben</td>
+    <td>**Modell**</td>
+    <td>**Hauptgerät**</td>
+    <td>**Nebengerät**</td>
+    <td>**Hauptgerät**</td>
+    <td>**Nebengerät**</td>
   </tr>
   <tr>
     <td>BK1600</td>
@@ -81,7 +81,7 @@ Die folgenden Modelle werden als Haupt- oder Nebengerät unterstützt:
     <td>✅</td>
     <td>✅</td>
   </tr>
-  <tr>
+    <tr>
     <td>SolidFlex 1200</td>
     <td>✅</td>
     <td>✅</td>
@@ -95,15 +95,18 @@ Die folgenden Modelle werden als Haupt- oder Nebengerät unterstützt:
     <td>✅</td>
     <td>✅</td>
   </tr>
+  <tr>
+    <td>SolidFlex 3600 AC</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
 </tbody>
 </table>
 
 :::info
-
-- Die Cluster-Funktion zwischen SolidFlex / PowerFlex Modellen und der BK-Serie wurde nicht vollständig validiert und wird daher nicht empfohlen. SolidFlex- und PowerFlex-Modelle können jedoch miteinander zu einem Cluster verbunden werden.
-- Im Cluster-Betrieb:
-  - Der Anschluss von PV-Modulen über den **PV-Anschluss** wird unterstützt.
-
+Im zentralen Cluster kann BK1600 nur als Nebengerät arbeiten, im koordinierten Cluster in beiden Rollen. Der Mischbetrieb von BK mit SolidFlex oder PowerFlex wurde nicht vollständig geprüft. Bei Kombination von SolidFlex und PowerFlex gelten die Rollen in der Tabelle. PV-Module können im Parallelbetrieb an die PV-Anschlüsse angeschlossen werden.
 :::
 
 ---
@@ -244,43 +247,60 @@ Stellen Sie sicher, dass die maximale Ausgangsleistung des Systems den lokalen e
 
 Die maximale AC-Eingangs-/Ausgangsleistung der einzelnen Gerätemodelle ist wie folgt:
 
-| Modell     | Maximale AC-Ausgangs-/Eingangsleistung |
-| ---------- | -------------------------------------- |
-| BK-Serie   | 1200 W                                 |
-| 2000-Serie | 2400 W                                 |
-| 1200-Serie | 1200 W                                 |
-| 3000-Serie | 3000 W                                 |
+| Modell | Maximale AC-Ausgangs-/Eingangsleistung |
+| --------- | --------------------- |
+| BK-Serie   | 1200 W                |
+| SF1200-Serie | 1200 W                |
+| SF/PF2000-Serie | 2400 W                |
+| SF/PF3000-Serie | 3000 W                |
 
 ### 6.2 Maximale AC-Eingangsleistung
 
 Nach der Cluster-Einrichtung können mehrere Geräte gleichzeitig AC-Energie aufnehmen.
 
-Maximale AC-Eingangsleistung des Clusters = Summe der maximalen AC-Eingangsleistung aller Cluster-Geräte
-
 ### 6.3 Maximale AC-Ausgangsleistung
 
 Die maximale AC-Ausgangsleistung eines Clusters hängt vom Cluster-Modus ab.
 
-* **Koordinierter Cluster:**
-  Maximale AC-Ausgangsleistung des Clusters = Summe der maximalen AC-Ausgangsleistung aller Cluster-Geräte
+#### Zentraler Cluster
 
-* **Zentralisierter Cluster:**
-  Der AC-Eingang und AC-Ausgang aller Geräte werden letztendlich über das Hauptgerät mit dem Stromnetz verbunden. Daher ist die AC-Ausgangsleistung durch die Leistungsfähigkeit des Hauptgeräts begrenzt.
+Alle Geräte sind über das Hauptgerät mit dem Netz verbunden. Seine Leistung begrenzt die AC-Ausgangsleistung.
 
-  | Haupt-Modell | Maximale AC-Ausgangsleistung des Clusters |
-  | ------------- | ----------------------------------------- |
-  | BK1600 Ultra  | 2300 W                                    |
-  | 2000-Serie    | 3600 W                                    |
-  | 1200-Serie    | 2300 W                                    |
-  | 3000-Serie    | 3600 W                                    |
+| Hauptgerät | Nur Hauptgerät | Mit Nebengeräten |
+| --- | ---: | ---: |
+| BK1600 Ultra | 1200 W | 2300 W |
+| SF1200-Serie | 1200 W | 2300 W |
+| SF/PF2000-Serie | 2400 W | 3600 W |
+| SF/PF3000-Serie | 3000 W | 3600 W |
+
+#### Koordinierter Cluster
+
+Die maximale AC-Ausgangsleistung entspricht der Summe der Höchstleistungen aller verbundenen Geräte.
+
+| Modell | Pro Gerät | Cluster mit diesem Hauptgerät |
+| --- | ---: | ---: |
+| BK1600-Serie | 1200 W | 1200–7200 W |
+| SF1200-Serie | 1200 W | 1200–7200 W |
+| SF/PF2000-Serie | 2400 W | 2400–8400 W |
+| SF/PF3000-Serie | 3000 W | 3000–9000 W |
+
+**Beispiel · Koordinierter Cluster**
+
+2400 W (SF/PF2000, Hauptgerät) + 1200 W (BK1600, Nebengerät) + 3000 W (SF/PF3000, Nebengerät) = **6600 W**.
+
+**AC-Ausgangsleistung in der INDEVOLT App begrenzen**
+
+1. Öffnen Sie Ich → Cluster-Einstellungen → Cluster erstellen.
+2. Wählen Sie Modus, Kommunikationsart und [unterstützte Geräte](#supported-devices) für jede Rolle.
+3. Legen Sie die AC-Ausgangsgrenze fest. Die Tabellen zeigen die Höchstwerte je Konfiguration. Innerhalb des App-Bereichs sind niedrigere Werte möglich.
 
 :::note
-Im Cluster-Betrieb kann der Anschluss von Mikro-Wechselrichtern und Lasten über den Bypass-Anschluss zu einer ungenauen Leistungsanzeige führen. Diese Funktion wird derzeit weiter optimiert.
+Bei Mikrowechselrichtern und Lasten am Backup-Anschluss im Cluster kann die Leistungsanzeige ungenau sein. Sie wird weiter optimiert.
 :::
 
 ---
 
-## 7. Leistungsverteilung im Cluster
+## 7. Leistungsverteilung im Cluster {#power-allocation}
 
 Während des Cluster-Betriebs verteilt das System die Leistung automatisch entsprechend dem Ladezustand (SOC) der Geräte und den Lastbedingungen. Daher:
 

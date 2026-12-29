@@ -7,6 +7,8 @@ description: Learn how Indevolt peak shaving reserves battery energy and reduces
 
 # Peak Shaving Guide
 
+> This guide applies to all micro storage models except the BK1600 series.
+
 Learn how the battery reserves energy and reduces grid import power at peak times.
 
 ---

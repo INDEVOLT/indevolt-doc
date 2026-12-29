@@ -1,82 +1,121 @@
 ---
-title: Verklarende woordenlijst
-description: Veelgebruikte termen van het INDEVOLT-energiesysteem
+title: "Woordenlijst"
+description: "Gemeenschappelijke termen in INDEVOLT-energieopslagsystemen"
 ---
 
-# Verklarende woordenlijst
+# Woordenlijst
 
-## Opslagsysteem-hoofdunit
+## Hoofdeenheid
 
-De kernunit van het systeem, waarin een omvormer en een besturingsmodule zijn geïntegreerd. Verantwoordelijk voor energieconversie, energiedistributie en veiligheidsbescherming.
+De centrale eenheid integreert een omvormer en controller voor stroomconversie, energiebeheer en bescherming.
 
 ## Batterijmodule
 
-Modulaire batterijcellen die elektrische energie opslaan en kunnen worden gestapeld om de capaciteit uit te breiden op basis van behoefte.
+Een stapelbare eenheid die energie opslaat. Voeg modules toe om de capaciteit te verhogen.
 
-## Geen Teruglevering
+## Nul-export
 
-Functie die voorkomt dat energie terug het openbare elektriciteitsnet in stroomt door de invoeding te beperken.
+Beperkt de stroomtoevoer om te voorkomen dat elektriciteit terugvloeit naar het openbare net.
 
-## Belastingen
+## Laden
 
-Apparaten of het totale energieverbruik in een huishouden, zoals elektrische apparaten en verlichting.
+Een apparaat of de totale vraag naar huishoudelijke apparaten, inclusief verlichting en andere apparaten.
 
-## Belastingscurve
+## Laadprofiel
 
-Door de gebruiker ingestelde doelvermogenscurve voor verschillende tijdsperioden gedurende de dag.
+Doelvermogen ingesteld door de gebruiker voor verschillende tijden van de dag.
 
-## Belangrijke belasting
+## Kritische belastingen
 
-Belangrijke apparaten die via een bypass-interface zijn aangesloten; het systeem garandeert alleen voeding voor deze belastingen en voert geen energie terug naar het net.
+Essentiële apparaten aangesloten op de bypass poort. In deze modus schakelt het systeem alleen deze belastingen uit en ontlaadt niet op het net.
+
+
+## Backup poort
+
+Een wisselstroompoort op de hoofdunit. [Omleidingspoortengids](./technical-note/bypass.md) Voor de alternatieve term .Bypass poort. Tijdens een storing kan de batterij apparaten rechtstreeks aangesloten in deze poort, zoals een router of lamp. Sommige modellen accepteren ook een micro-inverter hier. Volg de bedrading instructies voor uw model.
 
 ## PV-module
 
-Zonnepanelen die zonlicht omzetten in elektriciteit, doorgaans geplaatst op balkons, daken of terrassen met zonlicht.
+Converteert zonlicht in elektriciteit. Typisch geïnstalleerd op een zonnig balkon, dak of terras.
 
-## Dynamische prijsmodus
+## PV
 
-Het systeem bepaalt automatisch wanneer het moet laden, ontladen of inactief blijven op basis van door de gebruiker ingestelde prijslimieten, om de totale elektriciteitskosten te verlagen.
+Kort voor fotovoltaïsche. Verbind zonnemodules met de DC ingangen gemarkeerd PV.
 
-## Netinjectie
+## Open circuitspanning (Voc)
 
-Het leveren van energie door het apparaat aan het openbare elektriciteitsnet.
+Spanning in volt (V) over de terminals van een verlichte PV-module zonder belasting aangesloten. Controleer vóór het aansluiten van een module of string of de open-circuitspanning bij de laagste verwachte omgevingstemperatuur voldoet aan de eisen van de PV-input.
 
-## Omvormer
+## Kortsluitingsstroom (Isc)
 
-Kerncomponent die gelijkstroom (DC) van de batterij of PV omzet naar wisselstroom (AC) die in huis kan worden gebruikt.
+Stroom in ampères (A) via de kortsluitingseinden van een verlichte PV-module. Controleer het modulegegevensblad om ervoor te zorgen dat de kortsluitstroom van elke module of string voldoet aan de eisen van zijn PV-input.
 
-## Maximale invoervermogen omvormer
+## MPPT
 
-Het maximaal toegestane laadvermogen van het apparaat, wat de snelheid van batterijopladen vanuit PV of het net beïnvloedt.
+Maximale Power Point Tracking. Het apparaat past de bedrijfsspanning en de stroom van de PV-modules aan als zonlicht en temperatuurverandering om het uitgangsvermogen te maximaliseren.
 
-## Real-time controle
+## Dynamische tariefoptimalisatie
 
-Stelt de gebruiker in staat het laden, ontladen of de standby-status van het apparaat handmatig en direct te regelen.
+Het systeem maakt gebruik van de prijsdrempels die u hebt vastgesteld om te beslissen wanneer u de kosten moet in rekening brengt, ontladen of stil blijft staan.
 
-## Noodstroomcapaciteit
 
-De hoeveelheid energie die wordt gereserveerd voor kritieke apparaten bij stroomuitval.
+## Netzexport
 
-## Maximale AC-uitgangsvermogen
+Levering van elektriciteit aan het openbare net.
 
-Het maximaal toegestane ontlaadvermogen van het apparaat.
 
-## Aangepast laad-/ontlaadschema
+## Inverter
 
-De gebruiker kan voor specifieke tijdsperioden instellen wanneer het systeem moet laden, ontladen of inactief moet blijven.
+Converteert gelijkstroom (DC) van batterijen of zonnepanelen naar wisselstroom (AC) voor huishoudelijk gebruik.
 
-## Eigen gebruik prioriteit
+## Realtimecontrole
 
-Het systeem gebruikt eerst zonne-energie om het huishoudelijke verbruik te dekken. Overtollige energie wordt gebruikt om de batterij op te laden, waardoor het gebruik van het net en teruglevering wordt geminimaliseerd.
+Schakel het apparaat handmatig over op het laden, lossen of onmiddellijk stand-by.
 
-## Digest-authenticatie
+## Reserve voor noodsituaties
+ 
+Energie gereserveerd voor kritische belastingen tijdens een stroomuitval.
 
-Een netwerkverificatiemethode die wachtwoorden niet in platte tekst verzendt en zo de veiligheid van lokale API-aanroepen verbetert via encryptie.
+## AC-uitgang
+
+De omvormer zet batterij DC om in AC voor het net of back-up poort. AC uitgangsvermogen is de snelheid van de levering van energie in watt (W).
+
+## AC-koppeling
+
+Een wisselstroomverbinding tussen een PV-omvormer en een opslagsysteem. De omvormer zet DC van de zonnepanelen om in wisselstroom alvorens de hoofdeenheid te leveren. Voor poort- en stroomvereisten zie [AC koppeling in Snel starten](./quick-start.md#ac-coupling-connection).
+
+## Netzgebonden bewerking
+
+De opslageenheid of PV-omvormer werkt op het openbare net via huishoudelijke bedrading. Het net kan een tekort dekken. Exporteren naar het net is afhankelijk van instellingen van het apparaat en feed-in limieten.
+
+## Verrichting buiten het net
+
+De hoofdeenheid werkt onafhankelijk van het net. Tijdens een stroomuitval kunnen compatibele modellen apparaten zoals routers of lampen direct via de back-uppoort aandrijven.
+
+## Maximaal wisselstroomuitgangsvermogen
+
+Maximaal toelaatbare ontladingsvermogen.
+
+## Maximaal wisselstroom-inputvermogen
+
+Maximaal toelaatbare laadvermogen. Het beïnvloedt hoe snel de batterij opgeladen wordt van zonne-energie of het net.
+
+## Aangepast laad- en losschema
+
+Geef aan wanneer u moet laden, lossen of inactief blijven.
+
+## Prioriteit voor zelfconsumptie
+
+Zonne-energie levert eerst huishoudelijke ladingen. Overtollige energie laadt de batterij om de import en export van het net te minimaliseren.
+
+## Aanmeldingscontrole downloaden
+
+Een authenticatiemethode die lokale API-oproepen beschermt door het doorgeven van het wachtwoord in gewone tekst te vermijden.
 
 ## OpenData
 
-Lokale HTTP-interface van het apparaat waarmee gebruikers of derde partijen apparaatgegevens kunnen ophalen en besturingscommando’s kunnen verzenden.
+Een lokale HTTP-interface voor gebruikers en systemen van derden om apparaatgegevens te lezen en commando's te versturen.
 
 ## SoC
 
-State of Charge, batterijniveau, geeft het resterende percentage van de batterij aan, met een bereik van 0%–100%.
+Staat van lading. De resterende batterijlading uitgedrukt in een percentage van 0% tot 100%.

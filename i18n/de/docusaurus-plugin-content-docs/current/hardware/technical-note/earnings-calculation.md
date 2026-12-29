@@ -5,6 +5,8 @@ description: Erfahren Sie, wie das Indevolt-Mikrospeichersystem die Erträge aus
 
 # Hinweise zur Berechnung der Erträge
 
+> Diese Anleitung gilt für alle Mikrospeichermodelle außer der BK1600-Serie.
+
 In der Indevolt App werden Ihnen möglicherweise Daten wie „Heutiger Ertrag“, „PV-Ertrag“ oder „Speicherertrag“ angezeigt. Aber wie werden diese Zahlen eigentlich berechnet?
 
 Vereinfacht ausgedrückt: Das System vergleicht, wie viel Sie ohne Photovoltaik und Speicher ausgeben müssten, mit dem, was Sie jetzt tatsächlich ausgeben. Die Differenz ist Ihr erzielter Ertrag.

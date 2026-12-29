@@ -7,9 +7,10 @@ description: Version history of INDEVOLT energy storage device documentation
 
 | Date       | Version | Updates                                                  |
 | ---------- | ------- | -------------------------------------------------------- |
+| 2026-12-24 | V1.0.29 | 1. Updated – [Quick Start](./quick-start.md)<br />2. Added – [Product models](./overview/product-models.md)<br />3. Updated – [System components and operation](./overview/system-overview.md) and [Indicators and ports](./overview/appearance-interface.md)<br />4. Updated – [Powering on and off](./basic/power-on-off.md)<br />5. Updated – [Standby Power Consumption](./technical-note/standby-power.md)<br />6. Added – [Main unit specifications](./tech-specs/power-tech-specs.md) and [Battery specifications](./tech-specs/battery-tech-specs.md)<br />7. Updated – [Cluster Guide](./technical-note/cluster.md) (maximum AC output)<br />8. Added – Home Assistant (firmware requirements), [Integration release notes](./open-data/home-assistant/ha-release-notes.md)<br />9. Added – [SF3600 series](./firmware/pg3600series.md) (version history – CMS, Pfile, EMS, PCS, BMS MB, DCDC MB)<br />10. Added – [Glossary](./glossary.md) |
 | 2026-11-26 | V1.0.28 | 1. Update content for Cluster Guide |
 | 2026-11-13 | V1.0.27 | 1. Update content for quick Start |
-| 2026-11-10 | V1.0.26 | 1. Added firmware release notes for the 1000 series, 3000 series and SFA&PFA series |
+| 2026-11-10 | V1.0.26 | Added firmware release notes for the SF1200, SF/PF3000, SFA and PFA series. |
 | 2026-11-04 | V1.0.25 | Updated micro-storage firmware release notes |
 | 2026-10-28 | V1.0.24 | Added [Peak Shaving](./technical-note/Peak-Shaving.md) |
 |2026-09-24 | V1.0.23 | Updated the OpenData documentation:<br />Updated the PV status data points |

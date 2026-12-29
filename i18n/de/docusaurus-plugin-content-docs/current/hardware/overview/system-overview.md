@@ -1,122 +1,142 @@
 ---
-title: Systemaufbau und Funktion
-description: Übersicht über die Struktur und das Funktionsprinzip des Indevolt-Energiespeichersystems
+title: "Systemkomponenten und -betrieb"
+description: "Komponenten und Funktionsprinzipien von INDEVOLT-Speichersystemen"
 ---
 
-# Systemaufbau und Funktion
+# Systemkomponenten und -betrieb
 
-Indevolt-Energiespeicher sind intelligente Speicherlösungen für Haushalte und kleine Energieanwendungen und eignen sich für folgende Nutzer:
+INDEVOLT bietet intelligente Energiespeicher für Haushalte und kleine Anlagen.
 
-- Haushalte mit begrenztem Platz, die dennoch ein Speichersystem nutzen möchten  
-- Nutzer mit bestehender oder geplanter Photovoltaikanlage, die Solarstrom für den Abend speichern möchten  
-- Haushalte ohne Photovoltaik, die durch zeitabhängige Stromtarife ihre Stromkosten senken möchten  
-- Nutzer, die ihren Energieverbrauch im Haushalt besser überwachen und steuern möchten  
+- Begrenzter Platz für die Energiespeicherung  
+- Haben oder planen Sie, Solarmodule zu installieren und möchten nachts Tagesenergie verwenden  
+- Möchten Sie von Time-of-Use-Tarifen ohne Solarmodule profitieren  
+- Bessere Kontrolle über den Haushaltsverbrauch  
 
-Kurz gesagt: Das System speichert Energie und stellt sie genau dann zur Verfügung, wenn sie benötigt wird.
+Speichern Sie jetzt Strom und verwenden Sie ihn, wenn er am nützlichsten ist.
 
 ## Wie funktioniert das System?
 
-Das Indevolt-Energiespeichersystem umfasst mehrere Modelle mit unterschiedlichen Schnittstellen und Einsatzszenarien.
+Das Diagramm verwendet eine **SolidFlex 2000 mit einer SFA1800 Erweiterungsbatterie** zur Veranschaulichung von Komponenten, Verbindungen und Energieflüssen. Ports und Merkmale variieren je nach Modell. [Modellkompatibilitätstabelle](#model-module-compatibility) Vergleichen Sie Ihr Modell mit dem Diagramm, um unterstützte Verbindungen und Funktionen zu identifizieren.
 
-### SolidFlex 2000 / PowerFlex 2000
+<div style={{overflowX:"auto"}}>
+<svg viewBox="0 0 3840 1578" role="img" aria-label="Energiefluss mit direktem Solareingang oder einem Mikroinverter an einem kompatiblen AC-gekoppelten Backup-Anschluss." style={{width:"100%",minWidth:"760px",display:"block",background:"white"}}>
+  <image href={require("./img/solidflex-2000-energy-flow-v2.png").default} width="3840" height="1578" />
+  <g fill="#343b42" fontFamily="Arial, sans-serif" textAnchor="middle">
+    <rect x="705" y="205" width="810" height="90" fill="white" />
+    <text x="1110" y="267" fontSize="58">Optionaler Zusatzakku</text>
+    <rect x="1960" y="362" width="660" height="90" fill="white" />
+    <text x="2290" y="424" fontSize="58">Laden / Entladen</text>
+    <rect x="985" y="535" width="500" height="90" fill="white" />
+    <text x="1235" y="597" fontSize="58">DC-Eingang</text>
+    <rect x="2360" y="535" width="500" height="90" fill="white" />
+    <text x="2610" y="597" fontSize="58">Netzanschluss</text>
+    <rect x="110" y="935" width="780" height="90" fill="white" />
+    <text x="500" y="997" fontSize="58">PV-Module (optional)</text>
+    <rect x="2820" y="935" width="550" height="90" fill="white" />
+    <text x="3095" y="997" fontSize="58">Hausstromkreis</text>
+    <rect x="3380" y="935" width="360" height="90" fill="white" />
+    <text x="3560" y="997" fontSize="58">Stromnetz</text>
+    <rect x="1820" y="1110" width="590" height="90" fill="white" />
+    <text x="2115" y="1172" fontSize="58">AC-Kopplung</text>
+    <rect x="2600" y="1110" width="320" height="90" fill="white" />
+    <text x="2760" y="1172" fontSize="58">Notstrom</text>
+    <rect x="1140" y="1418" width="810" height="90" fill="white" />
+    <text x="1545" y="1480" fontSize="58">Mikrowechselrichter</text>
+    <rect x="2690" y="1418" width="740" height="90" fill="white" />
+    <text x="3060" y="1480" fontSize="58">Notstromsteckdose</text>
+    <rect x="3430" y="1418" width="410" height="90" fill="white" />
+    <text x="3635" y="1480" fontSize="58">Notstromlast</text>
+  </g>
+</svg>
+</div>
 
-Dieses System eignet sich für Nutzer mit neu installierter Photovoltaikanlage und ermöglicht:
+### Modellkompatibilitätstabelle {#model-module-compatibility}
 
-- Direktes Laden der Batterie über PV
-- Vorrangige Nutzung des Solarstroms im Haushalt
-- Nutzung gespeicherter Energie am Abend oder zu Verbrauchsspitzen zur Senkung der Stromkosten
+| Modell | Direkteinspeisung | AC-Kopplung | Expansionsbatterie | Notstrom (EPS) |
+| --- | :---: | :---: | :---: | :---: |
+| BK1600 | ✅ | ❌ | ❌ | ❌ |
+| BK1600 Ultra | ✅ | ✅ | ❌ | ✅ |
+| SolidFlex 1200 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid Pro | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC Pro | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3600 AC | ❌ | ✅ | ✅ | ✅ |
 
-Typischer Ablauf:
+:::info[Anmerkung:]
 
-1. Tagsüber bei Sonneneinstrahlung: Die PV-Module erzeugen Strom, der zuerst die Haushaltsgeräte versorgt.  
-2. Überschüssige Energie: Wird automatisch in den Batteriespeicher geladen.  
-3. Abends oder bei hoher Last: Das System entnimmt Energie aus der Batterie und versorgt den Haushalt.
+✅ Unterstützt, ❌ Nicht unterstützt. [Schnellstart](../quick-start.md). Für EPS-Ausgaben siehe [Spezifikationen für die Haupteinheiten](../tech-specs/power-tech-specs.md).
 
-Das System arbeitet automatisch basierend auf Ihren Einstellungen und dem aktuellen Energiebedarf. Alle Daten können in der App eingesehen werden.
-
-### SolidFlex 2000 ECO / PowerFlex 2000 ECO
-
-Die ECO-Serie verfügt nicht über einen DC-PV-Eingang und kann daher nicht direkt an Photovoltaikmodule angeschlossen werden. Hauptmerkmale:
-
-- Anschluss über die Haushaltssteckdose an das Stromnetz  
-- Laden der Batterie bei niedrigen Strompreisen  
-- Entladen bei hohen Strompreisen oder bei Bedarf  
-
-**Geeignet für folgende Szenarien:**
-
-- Bestandsanlagen zur AC-Kopplung mit vorhandener PV-Anlage  
-- Regionen mit zeitabhängigen Stromtarifen zur Kostenoptimierung  
-- Nutzung als tragbare oder Notstromlösung  
-
-Typischer Ablauf:
-
-- Bei niedrigen Strompreisen: Das System lädt die Batterie aus dem Netz  
-- Bei hohen Strompreisen: Der Haushalt wird bevorzugt aus der Batterie versorgt  
-- Bei niedrigem Batteriestand oder Erreichen definierter Schwellen: Das System stoppt die Entladung und wechselt zurück ins Netz. Die Ladung erfolgt erneut im nächsten günstigen Tarifzeitraum  
-
-Auch hier erfolgt der Betrieb vollständig automatisch und kann jederzeit über die App überwacht werden.
+:::
 
 ## Systemkomponenten
 
-Zur Umsetzung der Funktionen besteht das System aus folgenden Hauptkomponenten:
+Das System umfasst die folgenden Hauptkomponenten.
 
 :::tip
-Je nach Modell können die Schnittstellen leicht variieren. Maßgeblich ist das jeweilige gekaufte Produkt.
+Port-Konfigurationen variieren. Überprüfen Sie Ihr spezifisches Modell.
 :::
 
-### 1. Energiespeicher-Hauptgerät
+### 1. Haupteinheit
 
-Das Hauptgerät ist die zentrale Steuereinheit des Systems und entscheidet über den Energiefluss.
+Die Haupteinheit steuert, wie Energie verwendet wird.
 
-Aufgaben:
+Hauptfunktionen
 
-- Umwandlung von Gleichstrom (PV/Batterie) in haushaltsüblichen Wechselstrom  
-- Steuerung, ob Energie direkt genutzt, gespeichert oder aus der Batterie entnommen wird  
-- Echtzeitüberwachung für sicheren und stabilen Betrieb  
-- Umsetzung von Leistungsbegrenzungen und Netzanschlussstrategien  
-- Kommunikation mit der App über WLAN zur Datenübertragung und Konfiguration  
+- Umwandeln von Gleichstrom aus Solarpaneelen oder Batterien in Wechselstrom für Haushaltsgeräte
+- Entscheiden Sie, ob Sie sofort Strom verbrauchen, speichern oder die Batterie entladen möchten
+- Überwachung des Betriebs in Echtzeit für eine sichere und stabile Leistung
+- Anwendung von Leistungsgrenzwerten und Netzsteuerungseinstellungen
+- Kommunizieren Sie mit der App über Wi-Fi, um Einstellungen zu erhalten und Daten hochzuladen
 
 ### 2. Batteriemodul
 
-Das Batteriemodul dient ausschließlich der Energiespeicherung und -abgabe:
+Batteriemodule speichern und geben Energie frei.
 
-- Speicherung überschüssiger Solarenergie  
-- Bereitstellung von Energie bei Nacht, Bewölkung oder Lastspitzen  
-- Modulares Design zur einfachen Erweiterung der Kapazität  
-- Stapelbare Bauweise für kompakte und einfache Installation  
+- Überschüssige Solarenergie
+- Versorgungsenergie in der Nacht, an bewölkten Tagen oder während der Spitzennachfrage
+- Ausbau der Kapazitäten schrittweise mit zusätzlichen Modulen
+- Stackmodule mit Haupteinheit zur Kompaktinstallation
 
-Bei steigendem Energiebedarf kann die Kapazität durch zusätzliche Module erweitert werden.
+Kompatible Hauptgeräte akzeptieren Erweiterungsbatterien. BK1600 und BK1600 Ultra haben eingebaute Batterien und können keine Erweiterungsbatterie akzeptieren.
 
-### 3. Photovoltaikmodule (optional)
+### 3. Solarpaneele (fakultativ)
 
-PV-Module wandeln Sonnenenergie in elektrische Energie um und sind eine der Hauptenergiequellen des Systems:
+Sonnenkollektoren wandeln Sonnenlicht in Elektrizität um und sind eine wichtige Energiequelle.
 
-- Installation typischerweise auf Balkon, Terrasse oder anderen gut belichteten Bereichen  
-- Vorrangige Versorgung des Haushalts bei Tageslicht  
-- Überschüssige Energie wird in der Batterie gespeichert  
-- Reduzierung der Netzabhängigkeit und der Stromkosten  
+- Installieren Sie auf einem sonnigen Balkon, einer Terrasse oder einem anderen geeigneten Ort
+- Versorgen Sie die Haushaltslasten zuerst während des Tages und speichern Sie überschüssige Energie
+- Reduzieren Sie die Abhängigkeit vom Netz und senken Sie die Stromrechnungen
+
+Solaranschlussoptionen nach Modell siehe [Modellkompatibilitätstabelle](#model-module-compatibility).
 
 :::info
-- Die ECO-Modelle (SolidFlex 2000 / PowerFlex 2000 ECO) besitzen keinen PV-Eingang und unterstützen keinen direkten Anschluss von Solarmodulen.  
-- Alle Modelle können auch ohne Photovoltaik als reine Energiespeichersysteme betrieben werden.
+Alle Modelle können für die Lagerung ohne Sonnenkollektoren verwendet werden.
 :::
+
 
 ### 4. INDEVOLT App
 
-Die INDEVOLT App ist die zentrale Benutzeroberfläche des Systems.
+Die INDEVOLT App ist die Hauptschnittstelle für Ihr Speichersystem.
 
-Funktionen:
+Verwenden Sie die App zum
 
-- Echtzeitüberwachung von Erzeugung, Verbrauch und Batteriestatus  
-- Konfiguration von Energiestrategien (z. B. Eigenverbrauchsoptimierung, Zeitpläne)  
-- Geräteverwaltung und Firmware-Updates  
-- Anzeige des aktuellen Systemstatus jederzeit  
+- Spurerzeugung, Stromverbrauch und Batterieladung in Echtzeit
+- Festlegung von Energiestrategien wie Eigenverbrauchspriorität und Ladeplänen
+- Geräte verwalten und Firmware aktualisieren
+- Systembetrieb jederzeit überwachen
 
-### 5. Zubehör und Zusatzkomponenten
+### 5. Zubehör und Hilfsteile
 
-Zur sicheren und stabilen Nutzung gehören außerdem:
+Zubehör für einen sicheren, stabilen Betrieb umfasst
 
-- Netzkabel zum Anschluss an die Haushaltssteckdose (Leistung abhängig von Systemdesign und lokalen Vorschriften)  
-- Montagehalterungen und Befestigungselemente für eine sichere Installation  
+- Stromkabel für Haushaltssteckdosen: Die Stromversorgung ist durch die Systemgestaltung und die lokalen Netzvorschriften begrenzt.
+- Befestigungskonsolen und Befestigungselemente für den sicheren Einbau
 
-Alle Zubehörteile sind systemseitig abgestimmt, um Kompatibilität und Sicherheit zu gewährleisten.
+Alle Zubehörteile entsprechen dem Systemdesign für Kompatibilität und sicheren Betrieb.

@@ -1,83 +1,106 @@
 ---
-title: Appareils liés
-description: Associer le système de stockage INDEVOLT aux équipements domestiques pour une gestion énergétique plus intelligente et plus sûre
+title: "Dispositifs de surveillance de la charge"
+description: "Configurez la surveillance de la charge afin qu'INDEVOLT puisse ajuster la sortie à la demande en temps réel."
 ---
 
-# Appareils liés
+# Dispositifs de surveillance de la charge
 
-En reliant le système de stockage INDEVOLT à d’autres équipements domestiques (prise intelligente, compteur intelligent ou lecteur de compteur), le système peut partager en toute sécurité les données de consommation sur le réseau local. Cela permet une estimation plus précise des besoins énergétiques et un ajustement automatique de la charge et de la décharge.
+Les prises intelligentes, les compteurs intelligents ou les lecteurs de compteurs fournissent des données de consommation en temps réel afin que le système de stockage puisse ajuster la charge et la décharge au fur et à mesure que la demande change.
 
-## Pourquoi lier d’autres appareils
+## Pourquoi surveiller les charges ?
 
-Sans appareils associés, le système de stockage ne peut pas détecter les variations de charge et fonctionne uniquement selon des règles fixes :
+Sans surveillance, le système n'a pas de données de charge en temps réel et fonctionne à une puissance définie ou selon un calendrier.
 
-- il ne connaît pas la consommation réelle du foyer et ne peut pas ajuster la puissance en temps réel  
-- il fonctionne uniquement selon une puissance fixe ou un planning prédéfini  
+- Il ne peut pas ajuster automatiquement l'énergie au fur et à mesure que la demande des ménages change.  
+- Le chargement et la décharge suivent des réglages d'alimentation fixes ou un calendrier.   
 
-Dans la pratique, cela peut entraîner :
+Effets possibles
 
-- **Sur-décharge** → injection d’énergie vers le réseau  
-- **Sous-décharge** → recours au réseau électrique alors que la batterie pourrait suffire  
+- **Décharge excessive** → L'énergie retourne au réseau. 
+- **Décharge insuffisante** → Le ménage puise toujours l'énergie du réseau alors que la capacité de la batterie ne fonctionne pas.
 
 :::tip
-Le rôle essentiel de la liaison d’appareils est de **fournir un retour de consommation au système**, afin de permettre une adaptation dynamique de la charge et de la décharge.
+La rétroaction de charge en temps réel permet au système d'ajuster la charge et la puissance de décharge.
 :::
 
-## Appareils pouvant être liés
+## Quels appareils peuvent surveiller les charges? {#supported-http-devices}
 
-Selon votre usage, les types d’appareils suivants peuvent être associés au système :
+Choisissez un appareil en fonction des charges que vous souhaitez surveiller.
 
-### Prise intelligente
+### Prises intelligentes
 
-Adaptée au contrôle précis d’un ou de plusieurs appareils spécifiques.
+| Marque | Type | Modèle |
+| --- | --- | --- |
+| Shelly | Socket | Shelly Plug<br />Shelly Plug S Gen3 |
+| SOLARMAN | Socket | SP-2W-EU |
+| INDEVOLT | Socket | SP16 |
 
-**Fonctionnalités :**
+Pour un contrôle précis **un seul circuit ou certains appareils** Seulement.
 
-- mesure en temps réel de la puissance des appareils connectés  
-- décharge adaptée à cette charge pour un ajustement précis  
-- alimentation uniquement des appareils de cette prise, sans impact sur les autres circuits  
+**Fonctions**
 
-### Compteur intelligent
+- Mesurer la consommation à la prise en temps réel  
+- Puissance de décharge correspondant à la charge connectée  
+- Ne fournir que les appareils sur cette prise sans affecter les autres circuits  
 
-Adapté à une gestion énergétique globale du foyer.
+### Compteurs intelligents {#smart-meter}
 
-**Fonctionnalités :**
+| Marque | Type | Modèle |
+| --- | --- | --- |
+| Shelly | Compteur monophasé | Shelly Pro EM |
+| SOLARMAN | Compteur monophasé | MR1-D5-WR<br />MR1-D5-W |
+| Shelly | Compteur triphasé | Shelly 3EM<br />Shelly Pro 3 EM (400)<br />Shelly Pro 3EM 3CT 63 |
+| SOLARMAN | Compteur triphasé | MR3-D5-WR<br />MR3-D5-W<br />MR3-D4-WRE<br />MR3-D4-WE |
+| INDEVOLT | Compteur monophasé | SMD1 |
+| INDEVOLT | Compteur triphasé | SMD3 |
 
-- mesure de la consommation totale du foyer en temps réel  
-- détection des flux entre réseau et habitation (import / export)  
-- ajustement automatique pour atteindre un objectif de **zéro injection** ou maximiser l’autoconsommation  
+Pour les utilisateurs qui veulent gérer **consommation d'énergie dans toute la maison**. - Oui.
 
-### Lecteur de compteur
+**Fonctions**
 
-Solution alternative lorsque le compteur ne peut pas être connecté directement.
+- Mesurer la demande totale des ménages en temps réel  
+- Identifier les importations et les exportations du réseau  
+- Régler automatiquement la puissance à partir des lectures du compteur pour atteindre **exportation zéro** ou maximisez l'autoconsommation
 
-**Fonctionnement :**
 
-- le système n’est pas connecté directement au compteur  
-- les données sont lues via un lecteur externe  
-- la puissance est ajustée en fonction des informations relevées  
+### Lecteurs de compteurs
 
-## Comment lier un appareil
+| Marque | Type | Modèle |
+| --- | --- | --- |
+| Ecotracker | Lecteur de compteurs infrarouges | EcoTracker IR |
+| Stromleser | Lecteur de compteurs infrarouges | stormleser.one |
+| SOLARMAN | Lecteur de compteurs infrarouges | NIR-12-EU<br />NIR-32-EU |
+| Homewizard | Lecteur de compteurs P1 | HWE-P1 |
+| SOLARMAN | Lecteur de compteurs P1 | P1-2W<br />P1-2W-C |
+
+Une option pour les compteurs sans connexion directe au réseau.
+
+**Comment ça marche**
+
+- Le système de stockage n'a pas de connexion directe au compteur.  
+- Un lecteur récupère les données du compteur.  
+- Le système ajuste la puissance en fonction de ces lectures.  
+
+## Mise en place d'une surveillance de la charge {#link-devices}
 
 :::info Préparation
-Avant de commencer, assurez-vous que :
+Avant de relier les appareils, vérifiez les conditions suivantes.
 
-- le système INDEVOLT et les appareils à lier sont ajoutés au même foyer  
-- tous les appareils sont allumés et correctement connectés au réseau  
+- L'unité de stockage et l'appareil à relier (branche intelligente, compteur ou lecteur) **appartiennent à la même maison**
+- Tous les périphériques liés **sont allumés et en ligne**
 
-👉 Si ce n’est pas encore fait, consultez : [Ajouter un appareil](../../app/add-device.md)
+Pour ajouter un périphérique, voir [Ajouter un périphérique](../../app/add-device.md)
 :::
 
-1. Dans l’application INDEVOLT, ouvrez la page **Appareil** et sélectionnez le système de stockage  
-2. Accédez à la page détails de l’appareil
-3. Cliquez sur **+ Ajouter un Sous-Appareil**  
-4. Sélectionnez l’appareil à lier dans la liste  
-5. Cliquez sur **lier** et attendez la configuration automatique  
+1. Dans l'application INDEVOLT, ouvrir **Dispositifs** et appuyez sur l'unité de stockage pour ouvrir **Détails du périphérique**
+2. En bas, tapotez **+ Ajouter un sous-appareil**
+3. Sélectionnez l'appareil dans la liste des appareils disponibles.
+4. Appuyez sur **Lien** et attendre que l'installation se termine.
 
 <img src={require("../energy-mode/img/select_device.png").default} width="240"/>
 <img src={require("../energy-mode/img/device_info.png").default} width="240"/>
 <img src={require("./img/link_device.png").default} width="240"/>
 
-Une fois la liaison réussie, les appareils associés apparaissent en bas de la page. En sélectionnant un sous-appareil, vous pouvez consulter la puissance en temps réel, l’état de fonctionnement et les données historiques.
 
+Le périphérique lié apparaît au bas de la page de détails. Appuyez sur sa carte pour voir la puissance en temps réel, le statut d'exploitation et les données historiques.
 <img src={require("./img/device_linked.png").default} width="240"/>

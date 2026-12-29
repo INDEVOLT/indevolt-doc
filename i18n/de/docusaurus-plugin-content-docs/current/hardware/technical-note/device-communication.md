@@ -52,7 +52,7 @@ Daten werden über eine lokale HTTP-Schnittstelle im LAN abgerufen. Diese Method
     </tr></thead>
   <tbody>
     <tr>
-      <td rowspan="3">Shelly</td>
+      <td rowSpan="3">Shelly</td>
       <td>Einphasen-Stromzähler</td>
       <td>Shelly Pro EM</td>
     </tr>
@@ -94,7 +94,7 @@ Die folgenden Geräte sind derzeit noch nicht in das Mikrospeicher-System integr
   </tr></thead>
 <tbody>
   <tr>
-    <td rowspan="3">Shelly</td>
+    <td rowSpan="3">Shelly</td>
     <td>Einphasen-Stromzähler</td>
     <td>Shelly EM<br />Shelly EM Gen3</td>
   </tr>

@@ -1,9 +1,9 @@
 ---
-title: PG3000Series
-description: PG3000Series Firmwareversiegeschiedenis
+title: SF/PF3000-serie
+description: SF/PF3000-serie Firmwareversiegeschiedenis
 ---
 
-# PG3000Series
+# SF/PF3000-serie
 
 :::info[Toepassingsbereik]
 Deze firmware wordt per productserie uitgebracht en is niet benoemd naar een enkel model. De volgende modellen binnen dezelfde serie delen dezelfde firmware:

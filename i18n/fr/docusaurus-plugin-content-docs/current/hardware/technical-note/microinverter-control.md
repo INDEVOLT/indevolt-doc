@@ -5,6 +5,8 @@ description: Découvrez les différentes stratégies de contrôle appliquées pa
 
 # Guide de contrôle du micro-onduleur sur la prise de dérivation
 
+> Ce guide s’applique actuellement uniquement à la série SF/PF2000.
+
 Lorsqu'un micro-onduleur est connecté à la prise de dérivation (Backup), le système applique différentes stratégies de contrôle selon l'état du réseau :
 
 - **Hors réseau** : Réduction active de la puissance du micro-onduleur par ajustement de la fréquence de sortie.
@@ -69,6 +71,6 @@ R : Le rétablissement automatique se fait après 15 minutes. Si l'anomalie pers
 
 ## 5. Remarques
 
-1. Ce document s'applique aux séries PowerFlex 2000 / SolidFlex 2000.
+1. Ce document s'applique actuellement uniquement à la série SF/PF2000.
 2. La régulation de fréquence en mode hors réseau nécessite que le micro-onduleur prenne en charge la réponse fréquence-puissance. Veuillez vérifier la compatibilité avant utilisation.
 3. Tous les paramètres sont des valeurs typiques ; les valeurs réelles dépendent de la version du firmware et des réglages sur site.

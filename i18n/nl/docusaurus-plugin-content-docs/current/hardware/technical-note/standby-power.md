@@ -5,7 +5,9 @@ description: Begrijp het eigen energieverbruik van het systeem in verschillende 
 
 # Uitleg over standbyverbruik
 
-Tijdens dagelijks gebruik kan het voorkomen dat de batterijcapaciteit langzaam afneemt, ook wanneer het systeem niet aan het laden of ontladen is. In de meeste gevallen is dit normaal gedrag van het systeem.
+<p>Wilt u de uitleg overslaan en het verbruik van uw apparaat schatten? <a href="#standby-calculator">Ga direct naar de vermogenscalculator ↓</a>.</p>
+
+Tijdens dagelijks gebruik kan het voorkomen dat het laadniveau van de batterij langzaam afneemt, ook wanneer het systeem niet aan het laden of ontladen is. In de meeste gevallen is dit normaal gedrag van het systeem.
 
 **Waarom verbruikt het systeem energie terwijl het “niets doet”?**
 
@@ -41,7 +43,7 @@ Wanneer de bypass is uitgeschakeld en het systeem off-grid werkt, schakelt het s
 Eenvoudig samengevat:
 
 - Bypass ingeschakeld: het net voedt de belasting direct terwijl het systeem “stand-by” blijft
-- Bypass uitgeschakeld: het systeem moet de inverter actief of gereed houden
+- Als de bypass is uitgeschakeld, moet het systeem het omvormercircuit vaker stand-by of actief houden.
 
 ### 3. Of diepe standby is ingeschakeld
 
@@ -54,113 +56,172 @@ Eenvoudig samengevat:
 
 ### 4. Of er een AC-hulpvoeding aanwezig is
 
-De AC-hulpvoeding levert stroom aan de interne besturingssystemen van het apparaat. Nieuwere versies van de PowerFlex / SolidFlex 2000 zijn uitgerust met een **AC-hulpvoeding**.
+De AC-hulpvoeding is een interne voedingsmodule. De volgende modellen zijn verkrijgbaar in hardwareversies met deze module.
 
-Wanneer het systeem op het net is aangesloten en een AC-hulpvoeding heeft, kunnen sommige interne modules direct door het net worden gevoed, waardoor het batterijverbruik afneemt.
+| Serie | Modellen met AC-hulpvoeding |
+| --- | --- |
+| SF1200 | SolidFlex 1200 |
+| SF/PF2000 | PowerFlex 2000, SolidFlex 2000, PowerFlex 2000Eco, SolidFlex 2000Eco |
+| SF/PF3000 | PowerFlex 3000 AC, PowerFlex 3000 Hybrid, SolidFlex 3000 AC, SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC Pro, SolidFlex 3000 Hybrid Pro |
+| SF3600 | SolidFlex 3600 AC |
 
-Eenvoudig samengevat:
+:::note[Opmerking]
+De eerste versies van de PowerFlex 2000 en SolidFlex 2000 hebben geen AC-hulpvoeding.
 
-- Met AC-hulpvoeding: een deel van het standbyverbruik komt van het net
-- Zonder AC-hulpvoeding: dit verbruik komt uit de batterij
+In een toekomstige versie van de INDEVOLT-app wordt automatisch gedetecteerd en weergegeven of de hoofdeenheid een AC-hulpvoedingsmodule heeft.
+:::
+
+:::info[Welke onderdelen voedt de AC-hulpvoeding?]
+
+- In diepe standby met netaansluiting kan de AC-hulpvoeding in totaal maximaal **8 W** leveren aan de **hoofdunit en de ledstrip**.
+- **Diepe stand-by** — **De AC-hulpvoeding voedt de uitbreidingsbatterijen niet.** Tel hun verbruik apart mee, ook als de hoofdunit en de ledstrip samen minder dan 8 W verbruiken.
+- De AC-hulpvoeding levert geen stroom als de hoofdunit niet op het net is aangesloten, actief is of in normale stand-by staat.
+
+:::
+
+Zie [Netgekoppeld gebruik](#grid-connected) voor de voorwaarden voor diepe standby.
 
 ---
 
-## Energieverbruik in verschillende bedrijfsmodi
+## Verbruik per bedrijfsmodus {#energieverbruik-in-verschillende-bedrijfsmodi}
 
-Afhankelijk van de netstatus en de bedrijfsmodus heeft het systeem verschillende verbruikswaarden.
-
-:::note
-- De onderstaande informatie geldt alleen voor de PowerFlex / SolidFlex 2000-serie en niet voor de 1200- of 3000-serie.
-- De vermelde waarden zijn typische waarden. Werkelijke waarden kunnen variëren afhankelijk van omgevingstemperatuur, communicatiestatus, aantal batterijpakketten enzovoort.
-- Totaal verbruik = verbruik hoofdeenheid (inclusief interne batterij en besturingssysteem) + aantal batterijpakketten × verbruik per batterijpakket.
-:::
-
-### Netgekoppelde modus
-
-**🔌 Bypass ingeschakeld**
-
-In deze situatie worden belastingen meestal gevoed door het net en de hoofdbatterij. **Het energieverbruik is hetzelfde ongeacht of diepe standby is ingeschakeld of niet.**
-
-| Model | Verbruik hoofdeenheid (W) | Verbruik batterijpakket (W) |
-| --- | --- | --- |
-| PowerFlex 2000 | 20 | 0 |
-| SolidFlex 2000 | 20 | 0 |
-| PowerFlex 2000 (met AC-hulpvoeding) | 20 | 0 |
-| SolidFlex 2000 (met AC-hulpvoeding) | 20 | 0 |
-
-**🔌 Bypass uitgeschakeld**
-
-<table><thead>
-  <tr>
-    <th></th>
-    <th colspan="2">Diepe standby ingeschakeld</th>
-    <th colspan="2">Diepe standby uitgeschakeld</th>
-  </tr></thead>
-<tbody>
-  <tr>
-    <td>Model</td>
-    <td>Verbruik hoofdeenheid (W)</td>
-    <td>Verbruik batterijpakket (W)</td>
-    <td>Verbruik hoofdeenheid (W)</td>
-    <td>Verbruik batterijpakket (W)</td>
-  </tr>
-  <tr>
-    <td>PowerFlex 2000</td>
-    <td>7</td>
-    <td>2</td>
-    <td>20</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>SolidFlex 2000</td>
-    <td>7</td>
-    <td>2</td>
-    <td>20</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>PowerFlex 2000 (met AC-hulpvoeding)</td>
-    <td>7 (gevoed via AC-hulpvoeding)</td>
-    <td>2</td>
-    <td>20</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>SolidFlex 2000 (met AC-hulpvoeding)</td>
-    <td>7 (gevoed via AC-hulpvoeding)</td>
-    <td>2</td>
-    <td>20</td>
-    <td>0</td>
-  </tr>
-</tbody>
-</table>
-
-### Off-grid modus
-
-In off-grid modus kan het systeem niet op het net vertrouwen en moet het zelfstandig de stroomvoorziening in stand houden. Daardoor is het standbyverbruik doorgaans hoger.
-
-**🔌 Bypass ingeschakeld**
-
-Het systeem moet de inverter actief houden zodat het op elk moment vermogen aan de belasting kan leveren. **Het energieverbruik is hetzelfde ongeacht of diepe standby is ingeschakeld of niet.**
+De tabellen tonen het opgenomen vermogen van de hoofdunit voor de series SF1200, SF/PF2000, SF/PF3000 en SF3600.
 
 :::note
-Wanneer de bypass is ingeschakeld en de ingestelde afteltijd van de off-grid slaapinstelling is verstreken, wordt het energieverbruik gelijk aan dat van bypass uitgeschakeld.
+
+Dit zijn richtwaarden. Het werkelijke verbruik hangt af van de omgevingstemperatuur, de communicatiestatus, de toestand van de modules in de hoofdunit, de helderheid van de lampjes en het type en aantal uitbreidingsbatterijen.
+
 :::
 
-| Model | Verbruik hoofdeenheid (W) | Verbruik batterijpakket (W) |
-| --- | --- | --- |
-| PowerFlex 2000 | 29 | 5 |
-| SolidFlex 2000 | 29 | 5 |
-| PowerFlex 2000 (met AC-hulpvoeding) | 29 | 5 |
-| SolidFlex 2000 (met AC-hulpvoeding) | 29 | 5 |
+### Netgekoppeld gebruik {#grid-connected}
 
-**🔌 Bypass uitgeschakeld**
+:::info[Toelichting bij de tabellen]
 
-Wanneer het systeem off-grid werkt en de bypass is uitgeschakeld, schakelt het automatisch over naar diepe standby.
+- Het **totale opgenomen vermogen van de hoofdunit** is exclusief ledstrip, uitbreidingsbatterijen en externe apparaten.
+- **Diepe stand-by** — Bij een schatting op basis van de maximale capaciteit dekt de AC-hulpvoeding het gezamenlijke verbruik van de hoofdunit en de ledstrip tot **8 W**. De batterijen leveren het resterende vermogen.
+- Een streepje (—) betekent dat de AC-hulpvoeding in deze toestand geen vermogen levert.
 
-| Model | Verbruik hoofdeenheid (W) | Verbruik batterijpakket (W) |
-| --- | --- | --- |
-| PowerFlex 2000 | 7 | 2 |
-| SolidFlex 2000 | 7 | 2 |
-| PowerFlex 2000 (met AC-hulpvoeding) | 7 | 2 |
-| SolidFlex 2000 (met AC-hulpvoeding) | 7 | 2 |
+:::
+
+#### Bypass ingeschakeld
+
+Als de hoofdunit op het elektriciteitsnet is aangesloten en de bypass is ingeschakeld, kan het net de aangesloten apparaten van stroom voorzien. De hoofdunit kan actief zijn of in normale of diepe stand-by staan. In normale stand-by blijven sommige interne modules actief. Daardoor kan de hoofdunit evenveel vermogen opnemen als in de actieve stand.
+
+| Serie | Bedrijfsstatus van de hoofdunit | Totaal opgenomen vermogen van de hoofdunit (W) | AC-hulpvoeding |
+| --- | --- | ---: | ---: |
+| SF1200, SF/PF2000 | Actief | **18,1** | — |
+| SF1200, SF/PF2000 | Normale stand-by | **18,1** | — |
+| SF1200, SF/PF2000 | Diepe stand-by | **18,1** | Maximaal 8 W |
+| SF/PF3000 | Actief | **18,1** | — |
+| SF/PF3000 | Normale stand-by | **18,1** | — |
+| SF/PF3000 | Diepe stand-by | **6,1** | Maximaal 8 W |
+| SF3600 | Actief | **34** | — |
+| SF3600 | Normale stand-by | **34** | — |
+| SF3600 | Diepe stand-by | **6** | Maximaal 8 W |
+
+#### Bypass uitgeschakeld
+
+Deze waarden gelden zodra het apparaat **in diepe standby staat**. Bij de SF/PF3000-serie stuurt het elektriciteitsnet het bypassrelais rechtstreeks aan zolang het apparaat op het net is aangesloten. Daarom kan de bypass niet worden uitgeschakeld.
+
+| Serie | Bedrijfsstatus van de hoofdunit | Totaal opgenomen vermogen van de hoofdunit (W) | AC-hulpvoeding |
+| --- | --- | ---: | ---: |
+| SF1200, SF/PF2000 | Diepe stand-by | **5,1** | Maximaal 8 W |
+| SF3600 | Diepe stand-by | **5** | Maximaal 8 W |
+
+### Off-grid gebruik
+
+Bij off-grid gebruik levert de AC-hulpvoeding geen vermogen. Met ingeschakelde bypass en een gebruiksklare omvormer verbruikt de hoofdunit doorgaans meer dan in diepe standby met uitgeschakelde bypass.
+
+#### Bypass ingeschakeld
+
+Deze waarden gelden als de batterijmodule van de hoofdunit actief is.
+
+| Serie | Bedrijfsstatus van de hoofdunit | Totaal opgenomen vermogen van de hoofdunit (W) |
+| --- | --- | ---: |
+| SF1200, SF/PF2000, SF/PF3000 | Actief | **25,1** |
+| SF3600 | Actief | **41** |
+
+:::note
+
+Bij off-grid gebruik van de PowerFlex 2000 en SolidFlex 2000 met ingeschakelde bypass kan het verbruik dalen tot het niveau van een uitgeschakelde bypass zodra de timer ‘Aftellen tot uitschakeling in standby’ onder ‘Slaapinstellingen’ afloopt.
+
+:::
+
+#### Bypass uitgeschakeld
+
+Zonder netaansluiting kan het apparaat bij uitgeschakelde bypass overschakelen naar diepe standby. Deze waarden gelden zodra het apparaat **in diepe standby staat**.
+
+| Serie | Bedrijfsstatus van de hoofdunit | Totaal opgenomen vermogen van de hoofdunit (W) |
+| --- | --- | ---: |
+| SF1200, SF/PF2000, SF/PF3000 | Diepe stand-by | **5,1** |
+| SF3600 | Diepe stand-by | **5** |
+
+### Indicatielampjes en uitbreidingsbatterijen
+
+De waarden voor de indicatielampjes gelden voor de **series SF/PF2000, SF/PF3000 en SF3600**. De SF1200-serie (SolidFlex 1200) heeft geen ledstrip. Reken hiervoor 0 W.
+
+| Helderheid | Vermogen (W) |
+| --- | ---: |
+| Volle helderheid | 3 |
+| Halve helderheid | 1,5 |
+| Uit | 0 |
+
+| Serie uitbreidingsbatterijen (per batterij) | Actief (W) | Standby (W) |
+| --- | ---: | ---: |
+| SFA/PFA, SFA/PFA_G2 | 12 | 2 |
+| SFA/PFA_G3, SFA/PFA_G3_PV | 22 | 2,3 |
+
+[Uitbreidingsaccu’s per generatie](../overview/product-models.md#battery-pack-generations)
+
+### Het opgenomen vermogen van het systeem schatten
+
+import StandbyCalculator from "@site/src/components/StandbyCalculator";
+
+<p className="calc-jump"><a href="#standby-calculator">Direct naar de vermogenscalculator ↓</a></p>
+
+#### 1. Bereken het totale systeemvermogen
+
+**Totaal systeemvermogen = vermogen van de hoofdunit + vermogen van de ledstrip + vermogen van de uitbreidingsbatterijen**
+
+- **Hoofdunit** – Zoek het vermogen op voor het model en de bedrijfsstatus.
+- **Ledstrip** – Gebruik de waarde voor de ingestelde helderheid.
+- **Uitbreidingsbatterijen** – Houd rekening met het model, het aantal en de bedrijfsstatus van de batterijen.
+
+:::note[Let op]
+
+In normale stand-by met netaansluiting en ingeschakelde bypass voeden de batterijen het opslagsysteem om de beurt. Het verbruik van de gelijkstroommodule telt daarom maar één keer mee, ongeacht het aantal uitbreidingsbatterijen.
+
+:::
+
+#### 2. Bereken het vermogen dat de batterijen leveren
+
+**Vermogen uit de batterijen = totaal systeemvermogen − werkelijk geleverd vermogen van de AC-hulpvoeding**
+
+In diepe stand-by met netaansluiting kan de AC-hulpvoeding, indien aanwezig, vanuit het net in totaal maximaal 8 W leveren aan de hoofdunit en de ledstrip. Reken in alle andere gevallen met 0 W voor de AC-hulpvoeding.
+
+#### 3. Rekenvoorbeeld
+
+Een netgekoppelde SF/PF3000-hoofdunit met AC-hulpvoeding staat in diepe standby met ingeschakelde bypass. Eén aangesloten G2-uitbreidingsbatterij staat in standby.
+
+In dit voorbeeld levert de AC-hulpvoeding de maximaal mogelijke bijdrage. De hoofdunit en de ledstrip verbruiken samen 6,1 W als de ledstrip uit is en 6,1 W + 1,5 W = 7,6 W bij halve helderheid. Beide waarden liggen onder 8 W. De batterijen leveren dus alleen de **2 W** die de G2-uitbreidingsbatterij in standby verbruikt.
+
+| Onderdeel | Ledstrip uit | Ledstrip op halve helderheid |
+| --- | ---: | ---: |
+| Totaal opgenomen vermogen van de hoofdunit | 6,1 W | 6,1 W |
+| Verbruik van de ledstrip | 0 W | 1,5 W |
+| G2-uitbreidingsbatterij (1 in standby) | 2 W | 2 W |
+| **Totaal stand-byvermogen** | **8,1 W** | **9,6 W** |
+| AC-hulpvoeding (geschatte maximale bijdrage) | 6,1 W | 7,6 W |
+| **Stand-byvermogen uit de batterijen** | 8,1 − 6,1 = **2 W** | 9,6 − 7,6 = **2 W** |
+
+**De AC-hulpvoeding levert maximaal 8 W.** Trek voor het batterijvermogen alleen de werkelijke bijdrage af. Bij off-grid gebruik of zonder AC-hulpvoeding is die bijdrage 0 W.
+
+#### 4. Vermogenscalculator
+
+Kies hieronder uw apparatuur en de bedrijfsstatus om het totale opgenomen vermogen en het vermogen uit de batterijen te schatten.
+
+<StandbyCalculator />
+
+### Uitgeschakeld apparaat
+
+In uitgeschakelde toestand bedraagt de stroom doorgaans **100 μA** voor de hoofdeenheid en **100 μA** per uitbreidingsbatterij.

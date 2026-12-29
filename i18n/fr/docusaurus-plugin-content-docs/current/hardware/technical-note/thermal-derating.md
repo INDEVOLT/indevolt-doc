@@ -155,6 +155,9 @@ La puissance maximale du système = puissance par unité × nombre d’unités, 
   </tr>
 </tbody></table>
 
+<img src={require("./img/bat_charging_power.png").default} width="960"/>
+<img src={require("./img/bat_discharging_power.png").default} width="960"/>
+
 **Comment consulter la température de la batterie**
 
 Étapes dans l’application :  Page appareil → sélectionner l’appareil → cliquer sur <img src={require("./img/settings_icon.png").default} width="30" style={{verticalAlign: "middle"}}/> → **Température** → consulter la température de la batterie principale et des packs batterie

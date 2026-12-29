@@ -1,9 +1,9 @@
 ---
-title: PG1000Series
-description: PG1000Series Firmwareversiegeschiedenis
+title: SF1200-serie
+description: SF1200-serie Firmwareversiegeschiedenis
 ---
 
-# PG1000Series
+# SF1200-serie
 
 :::info[Toepassingsbereik]
 Deze firmware wordt per productserie uitgebracht en is niet benoemd naar een enkel model. De volgende modellen binnen dezelfde serie delen dezelfde firmware:

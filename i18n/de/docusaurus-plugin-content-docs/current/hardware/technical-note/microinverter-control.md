@@ -5,6 +5,8 @@ description: Erfahren Sie, welche unterschiedlichen Steuerungsstrategien das Ind
 
 # Bypass-Steckdose-Mikrowechselrichter-Steuerungshandbuch
 
+> Diese Anleitung gilt derzeit nur für die SF/PF2000-Serie.
+
 Wenn ein Mikro-Wechselrichter an die Bypass-Steckdose (Backup) angeschlossen wird, wendet das System je nach Netzstatus unterschiedliche Steuerungsstrategien an:
 
 - **Netzunabhängig (Inselbetrieb)**: Aktive Reduzierung der Mikro-Wechselrichter-Leistung durch Anpassung der Ausgangsfrequenz.
@@ -69,6 +71,6 @@ A: Die automatische Wiederherstellung erfolgt nach 15 Minuten. Besteht die Stör
 
 ## 5. Hinweise
 
-1. Dieses Dokument gilt für die Serien PowerFlex 2000 / SolidFlex 2000.
+1. Dieses Dokument gilt derzeit nur für die Serie SF/PF2000.
 2. Die Frequenzregelung im netzunabhängigen Betrieb setzt voraus, dass der Mikro-Wechselrichter die Frequenz-Leistungs-Antwort unterstützt. Bitte prüfen Sie vor der Verwendung die Kompatibilität.
 3. Bei allen Parametern handelt es sich um typische Werte; maßgeblich sind die jeweilige Firmware-Version und die Einstellungen vor Ort.

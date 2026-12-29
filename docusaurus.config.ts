@@ -35,7 +35,19 @@ const config: Config = {
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
   plugins: [["./plugins/tailwind-plugin.cjs", {}]],
-  themes: ["@docusaurus/theme-mermaid"],
+  themes: [
+    "@docusaurus/theme-mermaid",
+    [
+      "@easyops-cn/docusaurus-search-local",
+      {
+        hashed: "filename",
+        language: ["en", "zh", "de", "fr", "nl"],
+        indexPages: true,
+        searchBarShortcutHint: false,
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -68,6 +80,28 @@ const config: Config = {
       {
         docs: {
           sidebarPath: "./sidebars.ts",
+          async sidebarItemsGenerator({item, docs, defaultSidebarItemsGenerator, ...args}) {
+            if (item.dirName !== "hardware/quick-start") {
+              return defaultSidebarItemsGenerator({item, docs, ...args});
+            }
+
+            const id = "hardware/quick-start";
+
+            const quickStartPath = "/docs/hardware/quick-start";
+            return [{
+              type: "category",
+              label: "Quick Start",
+              collapsible: true,
+              collapsed: false,
+              link: {type: "doc", id},
+              items: [
+                {type: "link", label: "BK1600 series", href: `${quickStartPath}#quick-start-bk1600`},
+                {type: "link", label: "SF1200 series", href: `${quickStartPath}#quick-start-1200`},
+                {type: "link", label: "SF/PF2000 and SF/PF3000 series", href: `${quickStartPath}#quick-start-2000-3000`},
+                {type: "link", label: "SF3600 series", href: `${quickStartPath}#quick-start-3600`},
+              ],
+            }];
+          },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl: "https://github.com/INDEVOLT/indevolt-doc/tree/main",
@@ -120,6 +154,7 @@ const config: Config = {
             },
           ]
         },
+        {type: "search", position: "right"},
         {
           type: "localeDropdown",
           position: "right",

@@ -7,9 +7,10 @@ description: INDEVOLT储能设备文档版本记录
 
 | 更新日期   | 版本号  | 更新内容                                                     |
 | ---------- | ------- | ------------------------------------------------------------ |
+| 2026-12-24 | V1.0.29 | 1. 更新[快速上手](./quick-start.md)章节<br />2. 补充[产品型号区分](./overview/product-models.md)章节<br />3. 更新[系统组成及原理说明](./overview/system-overview.md)、[指示灯和接口说明](./overview/appearance-interface.md)章节<br />4. 更新[开机与关机](./basic/power-on-off.md)章节<br />5. 更新[待机功耗说明](./technical-note/standby-power.md)章节<br />6. 补充[主机](./tech-specs/power-tech-specs.md)和[电池包](./tech-specs/battery-tech-specs.md)型号技术参数<br />7. 更新[并机说明](./technical-note/cluster.md)，补充最大交流输出功率<br />8. 补充 Home Assistant 固件版本要求，新增 [Home Assistant 集成版本更新记录](./open-data/home-assistant/ha-release-notes.md)<br />9. 新增 [SF3600 系列](./firmware/pg3600series.md)固件版本记录，补充 CMS、Pfile、EMS、PCS、BMS MB 和 DCDC MB 的历史版本<br />10. 补充[术语表](./glossary.md) |
 | 2026-11-26  | V1.0.28 | 1. 更新并机说明的内容 |
 | 2026-11-13  | V1.0.27 | 1. 更新快速安装的内容 |
-| 2026-11-10  | V1.0.26 | 1. 新增1000系列、3000系列、SFA&PFA等系列的固件版本记录|
+| 2026-11-10  | V1.0.26 | 1. 新增 SF1200 系列、SF/PF3000 系列、SFA&PFA等系列的固件版本记录|
 | 2026-11-4  | V1.0.25 | 1. 更新微储固件版本记录                                      |
 | 2026-10-28 | V1.0.24 | 新增[需量控制使用指南](./technical-note/Peak-Shaving.md)     |
 | 2026-09-24 | V1.0.23 | 更新 OpenData 文档：<br />1.更新 PV 状态点位                 |

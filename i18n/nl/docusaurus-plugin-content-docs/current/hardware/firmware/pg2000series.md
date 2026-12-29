@@ -1,9 +1,9 @@
 ---
-title: PG2000Series
-description: PG2000Series Firmwareversiegeschiedenis
+title: SF/PF2000-serie
+description: SF/PF2000-serie Firmwareversiegeschiedenis
 ---
 
-# PG2000Series
+# SF/PF2000-serie
 
 :::info[Toepassingsbereik]
 Deze firmware wordt per productserie uitgebracht en is niet benoemd naar een enkel model. De volgende modellen binnen dezelfde serie delen dezelfde firmware:

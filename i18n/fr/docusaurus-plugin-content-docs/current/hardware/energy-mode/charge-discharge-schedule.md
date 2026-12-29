@@ -72,10 +72,14 @@ Pour éviter toute surcharge ou anomalie, le système applique automatiquement l
 <img src={require("./img/select_energy_mode.png").default} width="240"/>
 <img src={require("./img/charge_discharge_schedule.png").default} width="240"/>
 <img src={require("./img/select_add_plan.png").default} width="240"/>
+<img src={require("./img/add_plan.png").default} width="240"/>
 
 ## Paramètres recommandés de l’appareil
 
 Dans la page de l’appareil, cliquez sur l’icône **⚙** en haut à droite.
+
+<img src={require("./img/device_info.png").default} width="240"/>
+<img src={require("./img/device_setting.png").default} width="240"/>
 
 Pour un fonctionnement stable, il est recommandé de configurer :
 

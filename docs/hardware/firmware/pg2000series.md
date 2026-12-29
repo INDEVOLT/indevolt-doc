@@ -1,9 +1,9 @@
 ---
-title: PG2000Series
-description: PG2000Series Firmware Release Notes
+title: SF/PF2000 series
+description: SF/PF2000 series Firmware Release Notes
 ---
 
-# PG2000Series
+# SF/PF2000 series
 
 :::info[Scope]
 This firmware is released by product series, not named after a single model. The following models in the same series share the same firmware set:
@@ -62,7 +62,7 @@ The firmware package contains the firmware of the CMS, Pfile, EMS, BMS MB, INV, 
 | 2025/12/10 | V1.00.57 | 1. Optimized PV power allocation in parallel mode<br />2. Improved PV priority in real-time control mode<br />3. Optimized upgrade logic<br />4. Added exit from deep standby via short press |
 | 2025/11/28 | V1.00.55 | 1. Optimized upgrade logic |
 | 2025/11/04 | V1.00.50 | 1. Optimized deep standby logic (standby power: 20W with bypass ON, 8W with bypass OFF)<br />2. Optimized LED animation during shutdown<br />3. Optimized backup SOC logic<br />4. Optimized upgrade logic<br />5. Optimized PV logic<br />6. Optimized standby parameters in real-time control mode<br />7. Improved overall power consumption<br />8. Added support for fifth expansion battery pack (hardware supported, App not yet supported) |
-| 2025/10/14 | V1.00.48 | 1. Default EPS mode for off-grid port after power-on<br />2. Added critical load mode (not yet in App)<br />3. Added periodic full-charge calibration every 15 days<br />4. Grid power defined as AC line power<br />5. Added real-time control mode (not yet in App)<br />6. Optimized deep standby<br />7. Optimized parallel operation logic<br />8. Optimized standby power |
+| 2025/10/14 | V1.00.48 | 1. Default EPS mode for off-grid port after power-on<br />2. Added critical load mode (not yet in App)<br />3. Automatic full-charge calibration if SOC has not reached 100% within the configured period (default 15 days, not yet available in the app)<br />4. Grid power defined as AC line power<br />5. Added real-time control mode (not yet in App)<br />6. Optimized deep standby<br />7. Optimized parallel operation logic<br />8. Optimized standby power |
 | 2025/08/04 | V1.00.43 | 1. Added parallel operation, grid settings, and increased grid power limit to 3600W.<br />2. Added LED strip & bypass relay control; optimized LED animation.<br />3. Increased discharge to 0.6P; optimized SOC distribution; default AC charge 2400W; fixed micro-inverter control.<br />4. Lowered standby threshold to 2.8%; optimized recharge logic, MOS thermal control, and inter-pack power strategy.<br />5. Improved overload protection (longer delay to 30s, better margin, no cascade faults).<br />6. EMS upgrade allowed at SOC ≥ 5%; added shutdown logging & optimized storage performance.<br />7. Added shutdown reporting (reason/time/count); improved real-time & time control modes |
 | 2025/06/17 | V1.00.35 | / |
 | 2025/06/04 | V1.00.32 | / |

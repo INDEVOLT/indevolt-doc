@@ -68,6 +68,7 @@ Om overbelasting of afwijkingen te voorkomen, gebruikt het systeem automatisch d
 <img src={require("./img/select_energy_mode.png").default} width="240"/>
 <img src={require("./img/charge_discharge_schedule.png").default} width="240"/>
 <img src={require("./img/select_add_plan.png").default} width="240"/>
+<img src={require("./img/add_plan.png").default} width="240"/>
 
 ## Aanbevolen apparaatinstellingen
 

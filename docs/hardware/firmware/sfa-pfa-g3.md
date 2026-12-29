@@ -8,7 +8,7 @@ description: SFA/PFA_G3 Firmware Release Notes
 :::info[Scope]
 This firmware is released by product series, not named after a single model. The following models in the same series share the same firmware set:
 
-**SFA3600, PFA4000, PFA4000S, SFA4000, SFA4000S**
+**SFA3600, PFA4000, SFA4000**
 
 The firmware package contains the firmware of the BMS SLAVE, DCDC Slave modules. Each module is updated independently, so refer to the relevant section as needed.
 :::

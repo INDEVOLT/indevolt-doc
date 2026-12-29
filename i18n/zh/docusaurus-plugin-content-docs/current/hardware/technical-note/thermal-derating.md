@@ -87,8 +87,8 @@ ECO 系列不包含光伏直流输入接口，无法直接接入光伏组件，�
 <table><thead>
   <tr>
     <th></th>
-    <th colspan="2">SolidFlex 2000 / SolidFlex 2000 Eco / SFA1800</th>
-    <th colspan="2">PowerFlex 2000 / PowerFlex 2000 Eco / PFA2000</th>
+    <th colSpan="2">SolidFlex 2000 / SolidFlex 2000 Eco / SFA1800</th>
+    <th colSpan="2">PowerFlex 2000 / PowerFlex 2000 Eco / PFA2000</th>
   </tr></thead>
 <tbody>
   <tr>

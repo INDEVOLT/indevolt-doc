@@ -1,9 +1,9 @@
 ---
-title: PG1000Series
-description: PG1000Series Firmware Release Notes
+title: SF1200 series
+description: SF1200 series Firmware Release Notes
 ---
 
-# PG1000Series
+# SF1200 series
 
 :::info[Scope]
 This firmware is released by product series, not named after a single model. The following models in the same series share the same firmware set:

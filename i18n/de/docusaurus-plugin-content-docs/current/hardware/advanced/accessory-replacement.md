@@ -1,170 +1,229 @@
 ---
-title: Zubehör Austauschen
-description: Austausch des WiFi+LAN-Moduls sowie Migration von Geräteeinstellungen und historischen Daten.
+title: Zubehör austauschen
+description: Prüfen Sie die UbiHub-Kompatibilität, tauschen Sie das Kommunikationsmodul aus und übertragen Sie Einstellungen und Verlaufsdaten in der INDEVOLT App.
 ---
 
-# Zubehör Austauschen
+# Zubehör austauschen
 
-Diese Anleitung gilt für folgende Modelle:
+## Kompatibilität mit dem Hauptgerät prüfen
 
-- PowerFlex 2000  
-- PowerFlex 2000 Eco  
-- PowerFlex 3000 AC  
-- PowerFlex 3000 Hybrid  
-- SolidFlex 2000  
-- SolidFlex 2000 Eco  
-- SolidFlex 3000 AC  
+Prüfen Sie vor dem Kauf oder Ausbau, ob Ihr Hauptgerät in der Kompatibilitätsliste des vorgesehenen UbiHub aufgeführt ist.
 
----
-
-## Vorbereitung
-
-Bitte stellen Sie sicher, dass die Verpackung unbeschädigt ist. Öffnen Sie die Verpackung und entnehmen Sie alle Komponenten. Prüfen Sie anhand der Packliste, ob Menge und Modell korrekt sind.
-
-<img src={require("./img/packing_list.png").default} width="960"/>
-
----
-
-## Schritt 1: Altes Modul entfernen
+| Nr. | Zubehör | Kompatible Hauptgeräte |
+| --- | --- | --- |
+| 1 | UbiHub | SolidFlex 2000, SolidFlex 2000 Eco, PowerFlex 2000, PowerFlex 2000 Eco |
 
 :::warning
-Stellen Sie vor dem Austausch sicher, dass das Gerät spannungsfrei ist.
+
+- **Beim Austausch des UbiHub ändert sich die Seriennummer (SN) des Hauptgeräts.** Notieren Sie vorher die ursprüngliche SN. Ersetzen Sie anschließend beide SN-Etiketten wie in [Schritt 4](#sn-labels) beschrieben. Die App erkennt das Gerät dann anhand der **neuen SN**.
+- Bei frühen Versionen von PowerFlex 2000 und SolidFlex 2000 lässt sich der UbiHub nicht austauschen. Wenden Sie sich im Zweifel mit Modell und ursprünglicher SN an den [INDEVOLT-Support](https://www.indevolt.com/pages/contact-us). Warten Sie vor dem Austausch auf die Bestätigung der Kompatibilität.
 :::
 
-**1. Befestigungsschrauben entfernen**
+## UbiHub im Überblick
 
-Entfernen Sie die 6 Befestigungsschrauben des Moduls mit dem im Lieferumfang enthaltenen Schraubendreher.
+Hier erfahren Sie, wie Sie das UbiHub-Kommunikationsmodul des Hauptgeräts austauschen, die Zubehördaten in der INDEVOLT App aktualisieren und Geräteeinstellungen und Verlaufsdaten übertragen.
 
-> Hinweis: Bewahren Sie die Schrauben sorgfältig auf, da sie für die Montage des neuen Moduls wiederverwendet werden.
+### Lieferumfang
 
-<img src={require("./img/remove_screws.png").default} width="360"/>
+Prüfen Sie die Verpackung auf Schäden. Vergleichen Sie Modell, Stückzahlen, Schraubendreher und neue Seriennummernetiketten mit der Abbildung.
 
-**2. Altes Modul entfernen**
+<img src={require("./img/packing_list.png").default} alt="Lieferumfang" width="960"/>
 
-Ziehen Sie das Modul vorsichtig entlang der Steckrichtung aus dem Steckplatz.
+### Anschlüsse und Kommunikation
 
-<img src={require("./img/remove_module.png").default} width="360"/>
+Von vorne gesehen befindet sich unten links der **LAN**-Anschluss und rechts der **RS485**-Anschluss. Beide sind RJ45-Buchsen. Beachten Sie die Beschriftung, um Verwechslungen zu vermeiden.
 
-**3. Kommunikationskabel trennen**
+<div style={{display:'flex',flexWrap:'wrap',alignItems:'center',gap:'1rem 2rem',marginBottom:'1.5rem'}}>
+  <div style={{flex:'1 1 14rem',display:'flex',justifyContent:'center',overflow:'hidden',background:'white',borderRadius:'0.5rem'}}>
+    <img src={require("./img/ubihub_front.jpg").default} alt="Anschlüsse und Kommunikation" style={{width:'14rem',height:'22rem',objectFit:'cover',transform:'scale(1.48)'}} />
+  </div>
+  <div style={{flex:'3 1 24rem',minWidth:0}}>
+    {[
+      ['LAN','Per Netzwerkkabel mit einem Router oder Switch verbinden','LAN-Verbindung','#lan'],
+      ['RS485','Andere RS485-fähige INDEVOLT-Geräte per Kabel anschließen','Verdrahtung','#rs485'],
+      ['Wi-Fi','Mit dem heimischen WLAN verbinden','Netzwerk einrichten','https://docs.indevolt.com/de/docs/app/add-device/#schritt-3-netzwerk-konfigurieren'],
+      ['LoRa','LoRa-Geräte wie Stromzähler drahtlos verbinden','Geräte koppeln','https://docs.indevolt.com/de/docs/hardware/technical-note/lora/#verfahren'],
+      ['Bluetooth LE','Telefon direkt über Bluetooth LE verbinden, ohne Heimnetzwerk','Direktverbindung','https://docs.indevolt.com/de/docs/app/profile/#8-direktverbindung-zum-ger%C3%A4t']
+    ].map(([name,usage,label,url],i) => (
+      <div key={name} style={{padding:'0.75rem 0',borderTop:i?'1px solid var(--ifm-color-emphasis-200)':'none'}}>
+        <div style={{display:'flex',alignItems:'baseline',justifyContent:'space-between',flexWrap:'wrap',gap:'0.5rem'}}>
+          <strong>{name}</strong>
+          <a href={url} style={{fontSize:"0.9rem",whiteSpace:"nowrap"}}>{label} <span aria-hidden="true">→</span></a>
+        </div>
+        <div style={{marginTop:'0.15rem',color:'var(--ifm-color-emphasis-800)'}}>{usage}</div>
+      </div>
+    ))}
+  </div>
+</div>
 
-Drücken Sie die Verriegelung am Stecker und ziehen Sie das Kommunikationskabel vorsichtig heraus.
+## Austausch
 
-<img src={require("./img/unplug_cable.png").default} width="360"/>
+### Schritt 1. Vorbereitung
+
+:::warning[Vor dem Ausbau spannungsfrei schalten]
+Trennen Sie die externen Eingänge und schalten Sie das Gerät gemäß der Anleitung für Ihr Modell unter [Ein- und Ausschalten](../basic/power-on-off.md) aus. Prüfen Sie vor dem Ausbau die Spannungsfreiheit.
+:::
+
+### Schritt 2. Altes Modul ausbauen
+
+**1. Sechs Schrauben entfernen**
+
+Entfernen Sie die sechs Befestigungsschrauben mit dem mitgelieferten Schraubendreher.
+
+> Bewahren Sie die Schrauben für das neue Modul auf.
+
+<img src={require("./img/remove_screws.png").default} alt="Sechs Schrauben entfernen" width="360"/>
+
+**2. Altes Modul herausziehen**
+
+Ziehen Sie das Modul vorsichtig gerade aus dem Schacht.
+
+<img src={require("./img/remove_module.png").default} alt="Altes Modul herausziehen" width="360"/>
+
+**3. Kommunikationskabel abziehen**
+
+Drücken Sie die Rastnase am Stecker und ziehen Sie das Kabel vorsichtig ab.
+
+<img src={require("./img/unplug_cable.png").default} alt="Kommunikationskabel abziehen" width="360"/>
 
 :::tip
-Nach dem Entfernen des Moduls prüfen Sie bitte, ob die Schraubpositionen des Geräts mit dem neuen Modul übereinstimmen.
-<img src={require("./img/model_confirmation.png").default} width="360"/>
+Prüfen Sie, ob die Schraubenlöcher am neuen Modul zum Schacht passen. Falls nicht, brechen Sie den Einbau ab und kontaktieren Sie den Support. Wenden Sie keine Gewalt an.
+
+<img src={require("./img/model_confirmation.png").default} alt="Prüfen Sie, ob die Schraubenlöcher am neuen Modul zum Schacht passen" width="360"/>
 :::
 
----
-
-## Schritt 2: Neues Modul installieren
+### Schritt 3. Neues Modul einbauen
 
 **1. Kommunikationskabel anschließen**
 
-Stecken Sie das Kommunikationskabel in den entsprechenden Anschluss der neuen PCB-Platine und stellen Sie sicher, dass es fest sitzt.
+Stecken Sie das Kabel in den passenden Anschluss am neuen Modul und prüfen Sie den festen Sitz.
 
-<img src={require("./img/connect_cable.png").default} width="360"/>
+<img src={require("./img/connect_cable.png").default} alt="Kommunikationskabel anschließen" width="360"/>
 
 **2. Neues Modul einsetzen**
 
-Richten Sie das neue Modul am Steckplatz aus und schieben Sie es vorsichtig hinein, bis es vollständig sitzt.
+Richten Sie das Modul am Schacht aus und schieben Sie es vorsichtig vollständig hinein.
 
-<img src={require("./img/install_module.png").default} width="360"/>
+<img src={require("./img/install_module.png").default} alt="Neues Modul einsetzen" width="360"/>
 
 **3. Modul befestigen**
 
-Verwenden Sie die zuvor entfernten 6 Schrauben, um das Modul wieder zu befestigen, und ziehen Sie diese mit dem Schraubendreher fest.
+Setzen Sie die sechs Schrauben wieder ein und ziehen Sie sie mit dem Schraubendreher fest.
 
-<img src={require("./img/fasten_screws.png").default} width="360"/>
+<img src={require("./img/fasten_screws.png").default} alt="Modul befestigen" width="360"/>
 
-**4. Installation überprüfen**
+**4. Einbau prüfen**
 
-Stellen Sie sicher, dass:
+Prüfen Sie die folgenden Punkte.
 
-- das Modul vollständig eingesetzt ist  
-- alle Schrauben fest angezogen sind  
-- die Abdeckung sicher sitzt und keine Lockerheit aufweist  
+* Das Modul ist vollständig eingesetzt.
+* Alle Schrauben sind fest angezogen.
+* Die Abdeckung sitzt fest und wackelt nicht.
 
-<img src={require("./img/check_installation.png").default} width="360"/>
+<img src={require("./img/check_installation.png").default} alt="Einbau prüfen" width="360"/>
 
-**5. Neues Seriennummern-Etikett anbringen**
+### Schritt 4. Neue Seriennummernetiketten anbringen {#sn-labels}
 
-Kleben Sie das neue SN-Etikett aus der Verpackung über das alte Seriennummernlabel. Das Gerät wird anschließend über die neue Seriennummer in der App erkannt.
+Überkleben Sie die alte Seriennummer (SN) an beiden Stellen mit den mitgelieferten Etiketten. Lassen Sie alle anderen Angaben auf dem Typenschild sichtbar. Die App erkennt das Gerät anhand der neuen SN.
 
-Bitte stellen Sie sicher, dass beide folgenden Etiketten korrekt überklebt werden:
+* Originaletikett oben rechts am Gerät
 
-- Original-SN-Etikett oben rechts am Gerät  
+  <img src={require("./img/cover_sn1.png").default} alt="Originaletikett oben rechts am Gerät" width="720"/>
 
-  <img src={require("./img/cover_sn1.png").default} width="720"/>
+* Ursprüngliche SN auf dem seitlichen Typenschild
 
-- Typenschild an der Geräte-Seite  
+  <img src={require("./img/cover_sn2.png").default} alt="Ursprüngliche SN auf dem seitlichen Typenschild" width="600"/>
 
-  <img src={require("./img/cover_sn2.png").default} width="600"/>
 
----
+## Austausch in der App abschließen
 
-## Schritt 3: Geräteinformationen in der App aktualisieren
+Prüfen Sie den festen Sitz und schalten Sie das Gerät gemäß der Modellanleitung wieder ein. Aktivieren Sie Bluetooth und lassen Sie Ihr Telefon während des gesamten Vorgangs in Gerätenähe.
 
-:::tip
-Bitte stellen Sie vor dem Start sicher:
-- Bluetooth am Smartphone ist aktiviert  
-- Das Gerät ist eingeschaltet  
-- Das Smartphone befindet sich während des gesamten Vorgangs möglichst nah am Gerät  
+### 1. Zubehördaten aktualisieren
+
+1. Öffnen Sie in der INDEVOLT App die Einstellungen des betroffenen Geräts und tippen Sie auf **Accessory Replacement** (Zubehör austauschen).
+2. Scannen Sie den **QR-Code auf dem neuen Modul**.
+3. Tippen Sie auf **Next** (Weiter), prüfen Sie die Angaben unter **Replacement Confirmation** (Austausch bestätigen) und tippen Sie bei korrekten Angaben auf **OK**.
+4. Warten Sie, bis das System die Zubehördaten aktualisiert und die Geräteeinstellungen einschließlich Cluster, Lastquelle und verknüpfter Geräte automatisch übertragen hat.
+5. Tippen Sie nach erfolgreicher Aktualisierung auf **Next** (Weiter).
+
+<img src={require("./img/accessory_replacement.png").default} alt="Zubehör austauschen" width="240"/>
+<img src={require("./img/scan_qr_code.png").default} alt="Scannen Sie den QR-Code auf dem neuen Modul" width="240"/>
+<img src={require("./img/accessory_info.png").default} alt="Zubehördaten aktualisieren" width="240"/>
+<img src={require("./img/confirm_replacement.png").default} alt="Tippen Sie auf Next (Weiter), prüfen Sie die Angaben unter Replacement Confirmation (Austausch bestätigen) und tippen Sie bei korrekten Angaben auf OK" width="240"/>
+<img src={require("./img/connect_accessory.png").default} alt="Warten Sie, bis das System die Zubehördaten aktualisiert und die Geräteeinstellungen einschließlich Cluster, Lastquelle und verknüpfter Geräte automatisch übertragen hat" width="240"/>
+<img src={require("./img/connect_accessory_success.png").default} alt="Tippen Sie nach erfolgreicher Aktualisierung auf Next (Weiter)" width="240"/>
+
+### 2. Verlaufsdaten übertragen
+
+Verlaufsdaten werden getrennt von den Einstellungen übertragen. Wählen Sie eine Option.
+
+- **Sofort übertragen.** Tippen Sie auf **Start Migration** (Migration starten). Die Übertragung läuft automatisch in der Cloud. Sie können die Seite verlassen.
+- **Später übertragen.** Tippen Sie auf **Skip** (Überspringen). Starten Sie die Übertragung später im [Austauschverlauf](#history).
+
+<img src={require("./img/data_sync.png").default} alt="Verlaufsdaten übertragen" width="240"/>
+<img src={require("./img/skip_data_sync.png").default} alt="Später übertragen" width="240"/>
+
+### 3. Netzwerkverbindung wiederherstellen
+
+Geben Sie für WLAN den Netzwerknamen (SSID) und das Passwort ein, tippen Sie auf **Set Up** (Einrichten) und warten Sie auf die Verbindungsbestätigung.
+
+Für eine Kabelverbindung siehe [LAN anschließen](#lan).
+
+<img src={require("./img/wifi_settings.png").default} alt="Netzwerkverbindung wiederherstellen" width="240"/>
+<img src={require("./img/wifi_connected.png").default} alt="Netzwerkverbindung wiederherstellen" width="240"/>
+
+### 4. Austausch prüfen und Verlauf anzeigen {#history}
+
+Öffnen Sie unter **Settings** > **Accessory Replacement** den Bereich **Replacement History** (Austauschverlauf).
+
+- Suchen Sie den Eintrag anhand des Zeitpunkts und prüfen Sie, ob die Geräteeinstellungen erfolgreich übertragen wurden.
+- Prüfen Sie hier Fortschritt und Ergebnis der Verlaufsdatenübertragung. Falls Sie diese übersprungen haben, tippen Sie im entsprechenden Eintrag auf **Start Migration**.
+- Öffnen Sie wieder die Geräteseite. Prüfen Sie den Online-Status, die Clustereinstellungen, die Lastquelle und die verknüpften Geräte.
+
+<img src={require("./img/replacement_history.png").default} alt="Austausch prüfen und Verlauf anzeigen" width="240"/>
+
+## Externe Geräte anschließen
+
+Nur LAN und RS485 benötigen Kabel. Bei vorkonfektionierten Kabeln mit passenden Steckern an beiden Enden entfällt das Crimpen.
+
+:::warning[Vor dem Anschließen spannungsfrei schalten]
+Prüfen Sie vor dem Anschließen die Spannungsfreiheit. Schalten Sie das Gerät erst nach Abschluss der Verkabelung wieder ein. Beachten Sie die Beschriftung und verwechseln Sie LAN und RS485 nicht.
 :::
 
-### 1. Geräteinformationen aktualisieren
+### 1. LAN anschließen {#lan}
 
-1. Öffnen Sie die Geräteeinstellungen und tippen Sie auf **Zubehör Austauschen**.  
-2. Scannen Sie den QR-Code auf dem neuen Zubehör.  
-3. Tippen Sie auf **Weiter**, prüfen Sie die Informationen unter **Bestätigung des Austauschs** und bestätigen Sie mit **OK**.  
-4. Warten Sie, bis der Austausch abgeschlossen ist.  
+Verbinden Sie den **LAN**-Anschluss des UbiHub per Netzwerkkabel mit einem Router oder Switch. Prüfen Sie nach dem Einschalten die Netzwerkverbindung.
 
-   > Während dieses Vorgangs werden Zubehörinformationen automatisch aktualisiert und Geräteeinstellungen migriert, einschließlich Cluster-Konfiguration, Lastquelle und verknüpfter Geräte.
+Zum Auslesen von Daten oder Steuern des Geräts im lokalen Netzwerk siehe [Modbus verwenden](https://docs.indevolt.com/de/docs/hardware/open-data/modbus/#4-verwendung).
 
-5. Nach erfolgreicher Aktualisierung tippen Sie auf **Weiter**, um fortzufahren.
+### 2. RS485 anschließen {#rs485}
 
-<img src={require("./img/accessory_replacement.png").default} width="240"/>
-<img src={require("./img/scan_qr_code.png").default} width="240"/>
-<img src={require("./img/accessory_info.png").default} width="240"/>
-<img src={require("./img/confirm_replacement.png").default} width="240"/>
-<img src={require("./img/connect_accessory.png").default} width="240"/>
-<img src={require("./img/connect_accessory_success.png").default} width="240"/>
+Verbinden Sie den **RS485**-Anschluss des UbiHub mit dem **RS485**-Anschluss eines anderen RS485-fähigen INDEVOLT-Geräts.
 
-### 2. Historische Daten migrieren
+#### RS485-Pinbelegung (RJ45) {#rs485-pins}
 
-Tippen Sie auf **Migration Starten**, um die historischen Daten zu übertragen.
+Dieser Abschnitt gilt nur für die Anfertigung oder Verlängerung eines RS485-Kabels. **Die Tabelle gilt nur für den RS485-Anschluss des UbiHub, nicht für LAN.**
 
-Wenn Sie die Migration derzeit nicht durchführen möchten, können Sie auf **Überspringen** tippen. Die Migration kann später auch unter [Austauschverlauf](#4-austauschverlauf-anzeigen) gestartet werden.
+RJ45-Pins und T568B-Aderfarben
 
-<img src={require("./img/data_sync.png").default} width="240"/>
-<img src={require("./img/skip_data_sync.png").default} width="240"/>
+> Von links nach rechts sind die Aderfarben je Pin, die Anordnung der Pins 1–8 und die acht einzelnen Adern dargestellt.
 
+Pinbelegung
 
-### 3. Gerät erneut mit dem Netzwerk verbinden
+| Pin | Bezeichnung | Funktion |
+| --- | --- | --- |
+| 1 | GND | Schirmerdung |
+| 2 | GND | Schirmerdung |
+| 3 | N.C. | Nicht belegt |
+| 4 | RS485 A | RS485-Differenzsignal A |
+| 5 | RS485 B | RS485-Differenzsignal B |
+| 6 | N.C. | Nicht belegt |
+| 7 | DC 5 V | Versorgung externer Geräte, maximaler Betriebsstrom 200 mA |
+| 8 | DC 5 V | Versorgung externer Geräte, maximaler Betriebsstrom 200 mA |
 
-1. Geben Sie WLAN-Name (SSID) und Passwort ein und tippen Sie auf **Einrichten**.  
-2. Warten Sie, bis die Netzwerkverbindung erfolgreich hergestellt wurde.  
+:::note
+Die Abbildung zeigt beispielhaft die Aderfarben nach T568B. Prüfen Sie die Pinnummern und verbinden Sie Pin 4 (A) mit Klemme A und Pin 5 (B) mit Klemme B des externen Geräts.
 
-<img src={require("./img/wifi_settings.png").default} width="240"/>
-<img src={require("./img/wifi_connected.png").default} width="240"/>
-
-
-### 4. Austauschverlauf anzeigen
-
-Um frühere Austauschvorgänge anzuzeigen, gehen Sie zu: **Einstellungen > Zubehör Austauschen**.
-
-Im Bereich **Austauschverlauf** können Sie:
-
-- Austauschhistorie anzeigen, einschließlich Zeitpunkt, Migrationsstatus der Einstellungen und Datenmigration  
-- In einem Eintrag auf **Migration Starten** tippen, um den Migrationsprozess zu starten, falls die Datenmigration noch nicht begonnen wurde  
-
-<img src={require("./img/accessory_replacement.png").default} width="240"/>
-<img src={require("./img/replacement_history.png").default} width="240"/>
-<img src={require("./img/device_migration.png").default} width="240"/>
-
-:::info
-Die Migration historischer Daten erfolgt nach dem Start automatisch über die Cloud. Währenddessen ist kein Verbleib auf der Migrationsseite erforderlich.
-
-Sie können den Fortschritt und Status jederzeit im Bereich **Austauschverlauf** einsehen.
+Verwenden Sie vorzugsweise ein geschirmtes Twisted-Pair-Kabel. Pins 1 und 2 dienen der Schirmerdung.
 :::

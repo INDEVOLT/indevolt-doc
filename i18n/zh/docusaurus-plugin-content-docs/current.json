@@ -16,7 +16,7 @@
     "description": "The label for category Daily Use in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Energy Management": {
-    "message": "能量管理",
+    "message": "能量管理（通用）",
     "description": "The label for category Energy Management in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Technical Information & Capabilities": {
@@ -52,7 +52,7 @@
     "description": "The generated-index page description for category Using INDEVOLT in sidebar appSidebar"
   },
   "sidebar.tutorialSidebar.category.Advanced Settings": {
-    "message": "高级设置",
+    "message": "设备连接",
     "description": "The label for category Advanced Settings in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Technical Note": {
@@ -70,5 +70,26 @@
   "sidebar.appSidebar.category.Brand Connection.link.generated-index.description": {
     "message": "\n            将您的家庭能源设备连接到支持的品牌。在“我的”页面中，点击“连接能源品牌”，选择要连接的品牌，并按照下方对应指南获取所需的 API 凭证或其他授权信息。\n            ",
     "description": "The generated-index page description for category Brand Connection in sidebar appSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indicators and ports": {
+    "message": "指示灯和接口说明"
+  },
+  "sidebar.tutorialSidebar.category.Home Assistant integration": {
+    "message": "Home Assistant 集成"
+  },
+  "sidebar.tutorialSidebar.category.Quick Start": {
+    "message": "快速上手"
+  },
+  "sidebar.tutorialSidebar.link.BK1600 series": {
+    "message": "BK1600 系列"
+  },
+  "sidebar.tutorialSidebar.link.SF1200 series": {
+    "message": "SF1200 系列"
+  },
+  "sidebar.tutorialSidebar.link.SF/PF2000 and SF/PF3000 series": {
+    "message": "SF/PF2000 系列、SF/PF3000 系列"
+  },
+  "sidebar.tutorialSidebar.link.SF3600 series": {
+    "message": "SF3600 系列"
   }
 }

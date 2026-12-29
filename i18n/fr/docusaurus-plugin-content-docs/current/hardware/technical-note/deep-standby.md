@@ -5,6 +5,8 @@ description: Présentation de la fonction de veille profonde, des conditions de 
 
 # Veille normale et Veille profonde
 
+> Ce guide s’applique à tous les modèles de microstockage, à l’exception de la série BK1600.
+
 ## 1. Présentation des modes veille
 
 Lorsqu'un système de stockage d'énergie n'a temporairement aucun besoin de charge ou d'alimentation, le système passe en mode veille afin de réduire la consommation d'énergie du dispositif. En mode veille, l'appareil continue de surveiller l'état de la batterie et reprend automatiquement son fonctionnement lorsqu'un besoin de charge ou d'alimentation est détecté.

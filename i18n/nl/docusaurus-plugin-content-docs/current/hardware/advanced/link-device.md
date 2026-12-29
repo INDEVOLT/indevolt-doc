@@ -1,83 +1,106 @@
 ---
-title: Apparaten koppelen
-description: Koppel INDEVOLT micro-opslag aan huishoudelijke apparaten voor slimmer en veiliger energiebeheer
+title: "Controleapparatuur voor de belasting"
+description: "Configureer belastingsbewaking zodat INDEVOLT de output kan aanpassen aan de real-time vraag."
 ---
 
-# Apparaten koppelen
+# Controleapparatuur voor de belasting
 
-Door het micro-opslagsysteem te koppelen aan andere apparaten in huis, zoals slimme stekkers, slimme meters of meterlezers, kan het systeem veilig energiegegevens delen binnen het lokale netwerk. Hierdoor kan het nauwkeuriger het energieverbruik bepalen en automatisch het laad- en ontlaadvermogen aanpassen.
+Slimme stekkers, slimme meters of meterlezers bieden real-time verbruiksgegevens zodat het opslagsysteem het laden en lossen kan aanpassen als de vraag verandert.
 
-## Waarom andere apparaten koppelen?
+## Waarom het verbruik bewaken?
 
-Wanneer de micro-opslag niet aan andere apparaten is gekoppeld, kan het systeem veranderingen in de belasting niet detecteren en werkt het alleen volgens vaste regels:
+Zonder monitoring heeft het systeem geen realtime laadgegevens en draait het op een ingesteld vermogen of op een schema.
 
-- Het systeem weet niet hoeveel stroom het huishouden op dat moment verbruikt en kan het vermogen niet automatisch aanpassen aan realtime verbruik  
-- Laden en ontladen gebeurt alleen volgens vaste vermogens- of tijdschema’s  
+- Het kan de stroom niet automatisch aanpassen naarmate de vraag van het huishouden verandert.  
+- Opladen en lossen volgens vaste stroominstellingen of een schema.   
 
-In de praktijk kan dit leiden tot:
+Mogelijke effecten
 
-- **Te veel ontladen** → energie wordt teruggeleverd aan het elektriciteitsnet  
-- **Te weinig ontladen** → het huishouden blijft stroom van het net afnemen terwijl de batterij niet optimaal wordt benut  
+- **Overmatige lozing** → Energie stroomt terug naar het net. 
+- **Onvoldoende lozing** → Het huishouden trekt nog steeds netstroom terwijl de batterijcapaciteit ongebruikt blijft.
 
 :::tip
-Het belangrijkste doel van apparaatkoppeling is om de micro-opslag van **realtime verbruiksfeedback** te voorzien, zodat het systeem veranderingen in de belasting kan detecteren en het laad- en ontlaadgedrag dynamisch kan aanpassen.
+Met real-time belastingsfeedback kan het systeem het laad- en ontladingsvermogen aanpassen.
 :::
 
-## Welke apparaten kunnen worden gekoppeld?
+## Welke apparaten kunnen het verbruik bewaken? {#supported-http-devices}
 
-Afhankelijk van jouw gebruiksscenario ondersteunt het micro-opslagsysteem de volgende apparaattypen:
+Kies een apparaat volgens de belastingen die u wilt monitoren.
 
-### Slimme stekker
+### Slimme stekkers
 
-Geschikt voor situaties waarin je het energieverbruik van **één specifieke groep of enkele apparaten** nauwkeurig wilt regelen.
+| Merk | Type | Model |
+| --- | --- | --- |
+| Shelly | Socket | Shelly Plug<br />Shelly Plug S Gen3 |
+| SOLARMAN | Socket | SP-2W-EU |
+| INDEVOLT | Socket | SP16 |
 
-**Wat kan het doen?**
+Voor een nauwkeurige controle van **een enkel circuit of een geselecteerde inrichting** Alleen.
 
-- Realtime energieverbruik van aangesloten apparaten uitlezen  
-- De micro-opslag ontlaadt op basis van deze belasting en past het vermogen nauwkeurig aan  
-- Alleen de apparaten op deze stekker worden gevoed, zonder invloed op andere groepen in huis  
+**Functies**
 
-### Slimme meter
+- Meet het verbruik aan het stopcontact in real time  
+- Match ontlading vermogen naar de aangesloten belasting  
+- Alleen de toestellen op dat stopcontact leveren zonder andere circuits te beïnvloeden  
 
-Geschikt voor gebruikers die **het volledige huishoudelijke energieverbruik** willen beheren.
+### Slimme meter {#smart-meter}
 
-**Wat kan het doen?**
+| Merk | Type | Model |
+| --- | --- | --- |
+| Shelly | Eenfasemeter | Shelly Pro EM |
+| SOLARMAN | Eenfasemeter | MR1-D5-WR<br />MR1-D5-W |
+| Shelly | Driefasenmeter | Shelly 3EM<br />Shelly Pro 3 EM (400)<br />Shelly Pro 3EM 3CT 63 |
+| SOLARMAN | Driefasenmeter | MR3-D5-WR<br />MR3-D5-W<br />MR3-D4-WRE<br />MR3-D4-WE |
+| INDEVOLT | Eenfasemeter | SMD1 |
+| INDEVOLT | Driefasenmeter | SMD3 |
 
-- Het totale huishoudelijke stroomverbruik realtime uitlezen  
-- Detecteren of het huishouden stroom van het net afneemt of teruglevert  
-- Het systeem past automatisch het vermogen aan op basis van metergegevens om **nul-teruglevering** of maximaal eigen verbruik te realiseren  
+Voor gebruikers die willen beheren **energieverbruik in het hele huis**.
 
-### Meterlezer
+**Functies**
 
-Een alternatief wanneer de elektriciteitsmeter zelf geen netwerkverbinding ondersteunt.
+- Meten van de totale vraag van huishoudens in real time  
+- In- en uitvoer van het net identificeren  
+- Automatisch aanpassen van het vermogen van metermetingen te bereiken **nul-export** of het zelfgebruik te maximaliseren
 
-**Werking:**
 
-- De micro-opslag maakt geen directe verbinding met de meter  
-- De meterlezer leest de metergegevens uit  
-- Het systeem past het vermogen indirect aan op basis van deze verbruiksgegevens  
+### Meterlezers
 
-## Hoe koppel je apparaten?
+| Merk | Type | Model |
+| --- | --- | --- |
+| Ecotracker | Infraroodmeterlezer | EcoTracker IR |
+| Stromleser | Infraroodmeterlezer | stormleser.one |
+| SOLARMAN | Infraroodmeterlezer | NIR-12-EU<br />NIR-32-EU |
+| Homewizard | P1 meter-lezer | HWE-P1 |
+| SOLARMAN | P1 meter-lezer | P1-2W<br />P1-2W-C |
+
+Een optie voor meters zonder directe netwerkverbinding.
+
+**Hoe het werkt**
+
+- Het opslagsysteem heeft geen directe verbinding met de meter.  
+- Een lezer haalt metergegevens op.  
+- Het systeem past het vermogen aan op basis van deze metingen.  
+
+## Instellen van belastingscontrole {#link-devices}
 
 :::info Voorbereiding
-Controleer vóór het koppelen of aan de volgende voorwaarden is voldaan:
+Controleer voordat u de apparaten koppelt de volgende voorwaarden.
 
-- Zowel de micro-opslag als de apparaten die je wilt koppelen (zoals slimme stekkers, meters of meterlezers) zijn toegevoegd aan hetzelfde huishouden  
-- Alle apparaten zijn ingeschakeld en correct verbonden met het netwerk  
+- De opslageenheid en het apparaat om te verbinden (slimme stekker, meter of lezer) **behoren tot hetzelfde huis**
+- Alle gekoppelde apparaten **zijn ingeschakeld en online**
 
-👉 Heb je nog geen apparaten toegevoegd? Raadpleeg dan eerst: [Apparaat toevoegen](../../app/add-device.md)
+Om eerst een apparaat toe te voegen, zie [Een apparaat toevoegen](../../app/add-device.md)
 :::
 
-1. Open in de INDEVOLT App het tabblad **Apparaat** en tik op de micro-opslag om naar de **apparaatdetails** te gaan  
-2. Tik onderaan de pagina op **+ Subapparaat Toevoegen**  
-3. Kies in de lijst **Beschikbare Apparaten** het apparaat dat je wilt koppelen  
-4. Tik op **Koppelen** en wacht tot de configuratie is voltooid  
+1. In de INDEVOLT-app, open **Apparaten** en tik op de opslageenheid om te openen **Details apparaat**
+2. Onderaan, tik **+ Subapparaat toevoegen**
+3. Selecteer het apparaat uit de lijst met beschikbare apparaten.
+4. Tik op **Verband** en wachten tot de setup klaar is.
 
 <img src={require("../energy-mode/img/select_device.png").default} width="240"/>
 <img src={require("../energy-mode/img/device_info.png").default} width="240"/>
 <img src={require("./img/link_device.png").default} width="240"/>
 
-Na een succesvolle koppeling verschijnen de gekoppelde apparaten onderaan de apparaatdetailpagina.  
-Tik op een subapparaat om realtime vermogen, bedrijfsstatus en historische gegevens te bekijken.
 
+Het gekoppelde apparaat verschijnt onderaan de pagina met details. Tik op de kaart om real-time stroom, bedrijfsstatus en historische gegevens te zien.
 <img src={require("./img/device_linked.png").default} width="240"/>

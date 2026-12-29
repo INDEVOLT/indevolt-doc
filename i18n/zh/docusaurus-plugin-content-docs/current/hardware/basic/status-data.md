@@ -13,3 +13,10 @@ description: 在INDEVOLT App查看设备运行信息、发电与用电统计数�
 
 - **查看发电与用电数据**  
     在 App 底部导航栏中点击[统计](../../app/report.md)进入家庭能源数据总览页面，查看家庭日 / 周 / 月 / 年用电趋势、光伏发电量、节省的电费估算等。
+
+## 下载 INDEVOLT App
+
+- **iPhone**：[在 App Store 下载](https://apps.apple.com/cn/app/indevolt/id6740477657)
+- **Android**：[在 Google Play 下载](https://play.google.com/store/apps/details?id=com.indevolt.smarthome&pli=1)
+
+应用是否可下载取决于你的应用商店所在地区。

@@ -1,9 +1,9 @@
 ---
-title: PG1000Series
-description: PG1000Series 固件版本记录
+title: SF1200 系列
+description: SF1200 系列固件版本记录
 ---
 
-# PG1000Series
+# SF1200 系列
 
 :::info[适用范围]
 本固件按产品系列发布，不以单个型号命名。同一系列内的以下型号共用同一套固件：

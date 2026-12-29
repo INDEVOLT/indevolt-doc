@@ -1,48 +1,108 @@
 ---
-title: Powering On / Off
-description: How to start up or shut down the Indevolt SolidFlex / PowerFlex 2000 energy storage system
+title: "Powering on and off"
+description: "How to start and shut down each INDEVOLT model"
 ---
 
-# Power On / Off
+# Powering on and off
 
-This document explains how to start up or shut down the **Indevolt SolidFlex / PowerFlex 2000** energy storage device using the physical button.
+Check your model and locate the switch or button in the illustrations.
 
-## Power On
+## Starting the unit
 
-You may need to power on the device in the following situations:
+### BK1600 series
 
-- After installation or rewiring is completed  
-- When the system has been manually shut down and needs to be restarted  
-- After a long power outage has been restored  
+BK1600 and BK1600 Ultra use **rocker switch 1** and **rotary switch 2**. Set switch 1 to ON, then turn switch 2 to select grid or portable operation.
 
-**Steps:**
+<img src={require("../overview/img/switch-only-bk1600.png").default} alt="BK1600 panel. 1 rocker switch, 2 rotary switch" className="power-switch-single" />
 
-1. Confirm that the device is currently powered off.  
-2. Press and hold the power button for about 2 seconds.  
-3. Release the button, and the device will start up with the green indicator light on.  
-4. The blue LED strip will display an animation spreading outward from the center.  
-5. After startup is complete, the LED strip will display the corresponding system status indicator. See [LED Indicators](../overview/appearance-interface.md#led-indicators).
+### SF1200, SF/PF2000, SF/PF3000 and SF3600 series {#sf1000-sfpf2000-sfpf3000-and-sf3600-series}
 
-## Power Off
+Use the appropriate method below.
 
-It is recommended to shut down the device first in the following situations:
+| Startup method | Conditions | Note |
+| --- | --- | --- |
+| Solar wake-up | Compatible models with panels directly connected to the DC PV input <a href="#pv-wakeup-note" title="See note">ⓘ</a> | The unit starts automatically when PV voltage exceeds the preset threshold. |
+| Grid wake-up | Grid input connected | The unit starts automatically when connected to the grid. |
+| Manual startup | ON/OFF button | With the unit off, hold the button for 2 seconds and release to start on battery power. |
 
-- Device maintenance, cleaning, or wiring operations are required  
-- The system will not be used for an extended period  
-- External power sources need to be safely disconnected  
+<span id="pv-wakeup-note" style={{scrollMarginTop: "1rem"}} />
 
-**Steps:**
+:::note
 
-1. Confirm that the device is currently in powered-on state.  
-2. **Disconnect the PV  and AC input connections and wait for more than 20 seconds** to ensure the system  stops power input.  
-3. Press and hold the power button for about 2 seconds.  
-4. The blue LED strip will display an animation converging from both sides toward the center.  
-5. Release the button and the system will begin the shutdown process.  
-6. When the indicator light is completely off, the device has successfully shut down.
+- **Eco and AC models have no direct DC solar input and do not support solar wake-up.**
+- Use manual startup if neither solar nor grid power is connected.
+
+:::
+
+With the unit off, hold the indicated ON/OFF button for 2 seconds, then release.
+
+<div className="power-switch-diagrams">
+  <figure id="power-button-1200">
+    <img src={require("../overview/img/switch-only-1200.png").default} alt="SF1200 ON/OFF button 1" />
+    <figcaption>SF1200 · 1</figcaption>
+  </figure>
+  <figure id="power-button-2000">
+    <img src={require("../overview/img/switch-only-2000.png").default} alt="SF/PF2000 ON/OFF button 2" />
+    <figcaption>SF/PF2000 (including Eco) · 2</figcaption>
+  </figure>
+  <figure id="power-button-3000">
+    <img src={require("../overview/img/switch-only-3000.png").default} alt="SF/PF3000 ON/OFF button 2" />
+    <figcaption>SF/PF3000 · 2</figcaption>
+  </figure>
+  <figure id="power-button-3600-ac">
+    <img src={require("../overview/img/switch-only-3600-ac.png").default} alt="SolidFlex 3600 AC power button 2" />
+    <figcaption>SF3600 · 2</figcaption>
+  </figure>
+</div>
+
+## Shutting down
+
+### When to shut down
+
+Shutdown is recommended in the following situations.
+
+- Maintenance, cleaning or wiring
+- Extended periods of inactivity
+- Safe disconnection of external power sources
+
+### Shutdown by model
+
+#### BK1600 series
+
+1. Turn **rotary switch 2** from **ON-GRID** (grid) or **PORTABLE** (portable) to the center **OFF** (off) position.
+2. Check that the power light is off. To force shutdown or prevent restart via the rotary switch, set **rocker switch 1** to **OFF**.
+
+#### SF1200, SF/PF2000, SF/PF3000 and SF3600 series {#sf1000-sfpf2000-sfpf3000-and-sf3600-series-1}
+
+1. Disconnect the applicable inputs listed below.
+
+   | Main unit model | Inputs to disconnect before shutdown (if connected) |
+   | --- | --- |
+   | SolidFlex 1200 | Grid, direct PV, AC-coupled inverter |
+   | SolidFlex 2000 | Grid, direct PV, AC-coupled inverter |
+   | PowerFlex 2000 | Grid, direct PV, AC-coupled inverter |
+   | SolidFlex 2000 Eco | Grid, AC-coupled inverter |
+   | PowerFlex 2000 Eco | Grid, AC-coupled inverter |
+   | SolidFlex 3000 Hybrid | Grid, direct PV, AC-coupled inverter |
+   | PowerFlex 3000 Hybrid | Grid, direct PV, AC-coupled inverter |
+   | SolidFlex 3000 Hybrid Pro | Grid, direct PV, AC-coupled inverter |
+   | SolidFlex 3000 AC | Grid, AC-coupled inverter |
+   | PowerFlex 3000 AC | Grid, AC-coupled inverter |
+   | SolidFlex 3000 AC Pro | Grid, AC-coupled inverter |
+   | SolidFlex 3600 AC | Grid, AC-coupled inverter |
+
+2. After disconnecting all inputs, wait **at least 20 seconds** for the device to detect the loss of external power.
+3. Press and hold the corresponding **ON/OFF** button for **3 seconds**, then release it. Wait **3–5 seconds** for the shutdown light sequence to finish and all status LEDs to go out.
+
+## Checking device status
+
+Check the status using the [indicator guide](../overview/appearance-interface.md) for your model.
 
 :::info
 
-- Do not press the power button repeatedly during startup or shutdown.  
-- If maintenance or wiring work is required after shutdown, wait until the device has completely stopped operating.  
-- If the device will not be used for a long time, it is recommended to shut it down and disconnect the PV and AC inputs.
+- Do not press the power button repeatedly during startup or shutdown.
+- Before maintenance, cleaning or wiring, confirm the unit has stopped and isolate all grid, solar and AC-coupled sources. A qualified electrician must isolate fixed wiring and verify the absence of voltage. Never connect or disconnect PV connectors under load.
+- After shutting down BK1600 or BK1600 Ultra and isolating external power, wait at least **10 minutes** before touching the inverter.
+- For extended storage, shut down and isolate all external inputs to prevent grid or solar power from restarting the unit.
+
 :::

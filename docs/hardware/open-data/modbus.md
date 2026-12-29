@@ -16,7 +16,7 @@ Through Modbus, Home Energy Management Systems (HEMS), host computers, or third-
 micro energy storages support the following two Modbus communication methods:
 
 - **Modbus TCP**: Transmits Modbus data over Ethernet. After the device is connected to the local network, HEMS or a host computer can access the micro energy storage through its IP address for data reading and control.
-- **Modbus RTU**: Transmits Modbus data over an RS485 bus. Devices communicate through RS485 cables, and the master device polls devices to read data. (Not supported yet, coming soon.)
+- **Modbus RTU**: Transmits Modbus data over an RS485 bus. Devices communicate through RS485 cables, and the master device polls devices to read data.
 
 Both methods use the same Modbus protocol and access the same set of device data. The only differences are the communication medium and connection method.
 

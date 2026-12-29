@@ -55,7 +55,7 @@ Deze apparaten gebruiken een lokaal HTTP-protocol via het LAN en bieden een stab
   </thead>
   <tbody>
     <tr>
-      <td rowspan="3">Shelly</td>
+      <td rowSpan="3">Shelly</td>
       <td>Enkelfase meter</td>
       <td>Shelly Pro EM</td>
     </tr>
@@ -99,7 +99,7 @@ De volgende apparaten zijn nog niet geïntegreerd in het micro-energiesysteem en
 </thead>
 <tbody>
   <tr>
-    <td rowspan="3">Shelly</td>
+    <td rowSpan="3">Shelly</td>
     <td>Enkelfase meter</td>
     <td>Shelly EM<br />Shelly EM Gen3</td>
   </tr>

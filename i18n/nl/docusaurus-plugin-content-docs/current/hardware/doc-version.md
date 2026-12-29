@@ -7,9 +7,10 @@ description: Versiegeschiedenis van de INDEVOLT documentatie
 
 | Datum bijgewerkt | Versie | Wijzigingen |
 | ---------------- | ------- | ------------ |
+| 2026-12-24 | V1.0.29 | 1. Bijgewerkt – [Snelstart](./quick-start.md)<br />2. Toegevoegd – [Productmodellen](./overview/product-models.md)<br />3. Bijgewerkt – [Systeemcomponenten en werking](./overview/system-overview.md) en [Indicatoren en aansluitingen](./overview/appearance-interface.md)<br />4. Bijgewerkt – [Aan- en uitschakelen](./basic/power-on-off.md)<br />5. Bijgewerkt – [Standbyverbruik](./technical-note/standby-power.md)<br />6. Toegevoegd – [Specificaties van de hoofdeenheid](./tech-specs/power-tech-specs.md) en [Specificaties van de batterij](./tech-specs/battery-tech-specs.md)<br />7. Bijgewerkt – [Cluster](./technical-note/cluster.md) (maximaal AC-uitgangsvermogen)<br />8. Toegevoegd – Home Assistant (firmwarevereisten), [Versiegeschiedenis van de integratie](./open-data/home-assistant/ha-release-notes.md)<br />9. Toegevoegd – [SF3600-serie](./firmware/pg3600series.md) (versiegeschiedenis – CMS, Pfile, EMS, PCS, BMS MB, DCDC MB)<br />10. Toegevoegd – [Woordenlijst](./glossary.md) |
 | 2026-11-26 | V1.0.28 | 1. Inhoud van Cluster bijwerken |
 | 2026-11-13 | V1.0.27 | 1. Inhoud van Snel aan de slag bijwerken |
-| 2026-11-10 | V1.0.26 | 1. Firmwareversiegeschiedenis van de series 1000, 3000 en SFA&PFA toegevoegd |
+| 2026-11-10 | V1.0.26 | Versiegeschiedenis van de firmware voor de series SF1200, SF/PF3000, SFA en PFA toegevoegd. |
 | 2026-11-04 | V1.0.25 | Firmwareversiegeschiedenis van het micro-opslagsysteem bijgewerkt |
 | 2026-10-28 | V1.0.24 | Beschrijving van [Handleiding Pieklastbegrenzing](./technical-note/Peak-Shaving.md) |
 | 2026-09-24 | V1.0.23 | OpenData-documentatie bijgewerkt:<br />1. PV-statusgegevenspunten bijgewerkt |

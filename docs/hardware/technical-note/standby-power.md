@@ -5,7 +5,9 @@ description: Understand the device’s internal power consumption under differen
 
 # Standby Power Consumption
 
-During normal use, you may notice that the battery level slowly decreases even when the device is not charging or discharging. In most cases, this is a normal behavior of the system.
+<p>To skip the introduction and estimate your device’s power consumption, <a href="#standby-calculator">go straight to the power calculator ↓</a>.</p>
+
+During normal use, you may notice that the battery level slowly decreases even when the device is not charging or discharging. In most cases, this is normal.
 
 **Why does the device consume power even when it seems “inactive”?**
 
@@ -31,7 +33,7 @@ When operating off-grid, the system must maintain its own power supply capabilit
 
 In simple terms:
 
-- Grid-tied: the system can rely on the grid, resulting in lower consumption.  
+- Grid-tied: the system can rely on the grid, resulting in lower consumption.
 - Off-grid: the system must maintain its own supply capability, resulting in higher consumption.
 
 
@@ -44,8 +46,8 @@ When bypass is disabled and the system is off-grid, the device automatically ent
 
 In simple terms:
 
-- Bypass enabled: the grid directly powers the load while the system remains on standby.  
-- Bypass disabled: the system may need to keep the inverter ready or running.
+- Bypass enabled: the grid directly powers the load while the system remains on standby.
+- With bypass disabled, the system is more likely to need the inverter circuit on standby or in operation.
 
 
 
@@ -55,128 +57,226 @@ When the deep standby function is enabled, the system enters a low-power mode. I
 
 In simple terms:
 
-- Deep standby enabled: the device enters a power-saving mode  
+- Deep standby enabled: the device enters a power-saving mode
 - Deep standby disabled: the device remains ready to respond at any time, resulting in higher power consumption
 
 
 
 ### 4. Whether an AC Auxiliary Power Supply Is Available
 
-The AC auxiliary power supply is used to power the device’s internal control system. The newer PowerFlex / SolidFlex 2000 models are equipped with an **AC auxiliary power supply**.
+The AC auxiliary supply is an internal power module. The following models are available in hardware versions equipped with this module.
 
-If the device is connected to the grid and has an AC auxiliary supply, some internal modules can be powered by the grid instead of the battery, thereby reducing battery consumption.
+| Series | Main unit models with an AC auxiliary supply |
+| --- | --- |
+| SF1200 | SolidFlex 1200 |
+| SF/PF2000 | PowerFlex 2000, SolidFlex 2000, PowerFlex 2000Eco, SolidFlex 2000Eco |
+| SF/PF3000 | PowerFlex 3000 AC, PowerFlex 3000 Hybrid, SolidFlex 3000 AC, SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC Pro, SolidFlex 3000 Hybrid Pro |
+| SF3600 | SolidFlex 3600 AC |
 
-In simple terms:
+:::note[Note]
+Early versions of the PowerFlex 2000 and SolidFlex 2000 do not have an AC auxiliary supply.
 
-- With AC auxiliary power: part of the standby consumption comes from the grid  
-- Without AC auxiliary power: this consumption may come from the battery
+A future version of the INDEVOLT App will automatically detect and show whether the main unit has an AC auxiliary supply module.
+:::
+
+:::info[What the AC auxiliary supply powers]
+
+- In grid-connected deep standby, the AC auxiliary supply can provide up to **8 W** in total to the **main unit and LED strip**.
+- **Deep standby** — **The AC auxiliary supply does not power expansion battery packs.** Count their consumption separately even when the main unit and LED strip together use less than 8 W.
+- The AC auxiliary supply provides no power when the main unit is off-grid, active or in normal standby.
+
+:::
+
+See [grid-connected operation](#grid-connected) for the applicable deep standby conditions.
 
 ---
 
-## Different Operating States
+## Power consumption by operating mode {#different-operating-states}
 
-Depending on whether the device is connected to the grid and how the system operates, the device may run in different states.
+The tables show the power used by the main unit in the SF1200, SF/PF2000, SF/PF3000 and SF3600 series.
 
 :::note
-- The following information applies only to the **PowerFlex / SolidFlex 2000 series**, and does not apply to the **PowerFlex / SolidFlex 1200 or 3000 series**.
-- The following power values are **typical values**. Actual values may vary slightly due to factors such as ambient temperature, communication status, and the number of battery packs.
-- Total power consumption = Main unit consumption (including the internal battery and control system) + Battery pack quantity × Battery pack consumption.
+
+These are typical values. Actual consumption varies with ambient temperature, communication status, the operating state of the main unit’s modules, indicator brightness and the type and number of expansion battery packs.
+
 :::
 
+### Grid-connected operation {#grid-connected}
 
-### Grid-Tied Mode
+:::info[How to read the tables]
 
-**🔌Bypass Enabled**
+- **Total main unit power** excludes the LED strip, expansion battery packs and external loads.
+- **Deep standby** — When estimating at maximum capacity, the AC auxiliary supply can cover the combined demand of the main unit and LED strip up to **8 W**. The batteries cover any excess.
+- A dash (—) means the AC auxiliary supply provides no power in this state.
 
-In this state, loads are typically powered by the grid and the main unit battery. **Power consumption remains the same regardless of whether deep standby is enabled or disabled.**
+:::
 
-| Model                                    | Main Unit Power (W) | Battery Pack Power (W) |
-| ---------------------------------------- | ------------------- | ---------------------- |
-| PowerFlex 2000                           | 20                  | 0                      |
-| SolidFlex 2000                           | 20                  | 0                      |
-| PowerFlex 2000 (with AC auxiliary power) | 20                  | 0                      |
-| SolidFlex 2000 (with AC auxiliary power) | 20                  | 0                      |
+#### Bypass enabled
 
+When the main unit is connected to the grid and bypass is enabled, the grid can power the loads. The main unit can be active, in normal standby or in deep standby. In normal standby, some internal modules remain active, so the main unit may draw as much power as it does when active.
 
-**🔌Bypass Disabled**
-
-<table>
-<thead>
-<tr>
-<th></th>
-<th colspan="2">Deep Standby Enabled</th>
-<th colspan="2">Deep Standby Disabled</th>
-</tr>
+<table><thead>
+  <tr>
+    <th>Series</th>
+    <th>Main unit operating state</th>
+    <th>Total main unit power (W)</th>
+    <th>AC auxiliary supply</th>
+  </tr>
 </thead>
 <tbody>
-<tr>
-<td>Model</td>
-<td>Main Unit Power (W)</td>
-<td>Battery Pack Power (W)</td>
-<td>Main Unit Power (W)</td>
-<td>Battery Pack Power (W)</td>
-</tr>
-<tr>
-<td>PowerFlex 2000</td>
-<td>7</td>
-<td>2</td>
-<td>20</td>
-<td>0</td>
-</tr>
-<tr>
-<td>SolidFlex 2000</td>
-<td>7</td>
-<td>2</td>
-<td>20</td>
-<td>0</td>
-</tr>
-<tr>
-<td>PowerFlex 2000 (with AC auxiliary power)</td>
-<td>7 (supplied by AC auxiliary power)</td>
-<td>2</td>
-<td>20</td>
-<td>0</td>
-</tr>
-<tr>
-<td>SolidFlex 2000 (with AC auxiliary power)</td>
-<td>7 (supplied by AC auxiliary power)</td>
-<td>2</td>
-<td>20</td>
-<td>0</td>
-</tr>
-</tbody>
-</table>
+  <tr>
+    <td rowSpan="3">SF1200, SF/PF2000</td>
+    <td>Active</td>
+    <td>**18.1**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Normal standby</td>
+    <td>**18.1**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Deep standby</td>
+    <td>**18.1**</td>
+    <td>Up to 8 W</td>
+  </tr>
+  <tr>
+    <td rowSpan="3">SF/PF3000</td>
+    <td>Active</td>
+    <td>**18.1**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Normal standby</td>
+    <td>**18.1**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Deep standby</td>
+    <td>**6.1**</td>
+    <td>Up to 8 W</td>
+  </tr>
+  <tr>
+    <td rowSpan="3">SF3600</td>
+    <td>Active</td>
+    <td>**34**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Normal standby</td>
+    <td>**34**</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Deep standby</td>
+    <td>**6**</td>
+    <td>Up to 8 W</td>
+  </tr>
+</tbody></table>
 
+#### Bypass disabled
 
+These values apply once the unit **has entered deep standby**. On SF/PF3000 units, the grid directly drives the bypass relay when connected, so bypass cannot be disabled.
 
-### Off-Grid Mode
+| Series | Main unit operating state | Total main unit power (W) | AC auxiliary supply |
+| --- | --- | ---: | ---: |
+| SF1200, SF/PF2000 | Deep standby | **5.1** | Up to 8 W |
+| SF3600 | Deep standby | **5** | Up to 8 W |
 
-When operating off-grid, the system cannot rely on the grid and must maintain its own power supply capability. Therefore, standby power consumption is usually higher than in grid-tied mode.
+### Off-grid operation
 
-**🔌Bypass Enabled**
+Off-grid, the AC auxiliary supply is inactive. With bypass enabled and the inverter ready, the main unit typically uses more power than in deep standby with bypass disabled.
 
-The system needs to keep the inverter ready to supply power to loads at any time. **Power consumption remains the same regardless of whether deep standby is enabled or disabled.**
+#### Bypass enabled
+
+These values apply when the main unit’s battery module is active.
+
+| Series | Main unit operating state | Total main unit power (W) |
+| --- | --- | ---: |
+| SF1200, SF/PF2000, SF/PF3000 | Active | **25.1** |
+| SF3600 | Active | **41** |
 
 :::note
-If bypass is enabled and the off-grid **Sleep Mode → Standby Shutdown Countdown** reaches its configured time, the power consumption will become the same as when bypass is disabled.
+
+On PowerFlex 2000 and SolidFlex 2000 units operating off-grid with bypass enabled, consumption can drop to the bypass-disabled level when the “Standby shutdown countdown” under “Sleep settings” expires.
+
 :::
 
-| Model                                    | Main Unit Power (W) | Battery Pack Power (W) |
-| ---------------------------------------- | ------------------- | ---------------------- |
-| PowerFlex 2000                           | 29                  | 5                      |
-| SolidFlex 2000                           | 29                  | 5                      |
-| PowerFlex 2000 (with AC auxiliary power) | 29                  | 5                      |
-| SolidFlex 2000 (with AC auxiliary power) | 29                  | 5                      |
+#### Bypass disabled
 
+Off-grid, the unit can enter deep standby when bypass is disabled. These values apply once the unit **has entered deep standby**.
 
+| Series | Main unit operating state | Total main unit power (W) |
+| --- | --- | ---: |
+| SF1200, SF/PF2000, SF/PF3000 | Deep standby | **5.1** |
+| SF3600 | Deep standby | **5** |
 
-**🔌Bypass Disabled**
+### Indicators and expansion battery packs
 
-When operating off-grid with bypass disabled, the device automatically enters deep standby mode.
+The indicator values apply to the **SF/PF2000, SF/PF3000 and SF3600 series**. The SF1200 series (SolidFlex 1200) has no LED strip. Count 0 W for the strip.
 
-| Model                                    | Main Unit Power (W) | Battery Pack Power (W) |
-| ---------------------------------------- | ------------------- | ---------------------- |
-| PowerFlex 2000                           | 7                   | 2                      |
-| SolidFlex 2000                           | 7                   | 2                      |
-| PowerFlex 2000 (with AC auxiliary power) | 7                   | 2                      |
-| SolidFlex 2000 (with AC auxiliary power) | 7                   | 2                      |
+| LED strip brightness | Power (W) |
+| --- | ---: |
+| Full brightness | 3 |
+| Half brightness | 1.5 |
+| Off | 0 |
+
+| Expansion battery series (per pack) | Active (W) | Standby (W) |
+| --- | ---: | ---: |
+| SFA/PFA, SFA/PFA_G2 | 12 | 2 |
+| SFA/PFA_G3, SFA/PFA_G3_PV | 22 | 2.3 |
+
+[Expansion battery models by generation](../overview/product-models.md#battery-pack-generations)
+
+### How to estimate system power consumption
+
+import StandbyCalculator from "@site/src/components/StandbyCalculator";
+
+<p className="calc-jump"><a href="#standby-calculator">Go directly to the power calculator ↓</a></p>
+
+#### 1. Calculate total system power
+
+**Total system power = main unit power + LED strip power + expansion battery pack power**
+
+- **Main unit** — Look up the power for your model and operating state.
+- **LED strip** — Use the power for the current brightness.
+- **Expansion battery packs** — Account for the model, quantity and operating state of the packs.
+
+:::note[Note]
+
+In grid-connected normal standby with bypass enabled, the battery packs take turns powering the storage system. Count the power used by the DC module only once, regardless of the number of expansion battery packs.
+
+:::
+
+#### 2. Calculate power drawn from the batteries
+
+**Power drawn from the batteries = total system power − actual AC auxiliary output**
+
+In grid-connected deep standby, the AC auxiliary supply, if fitted, can draw power from the grid to supply up to 8 W in total to the main unit and LED strip. Use 0 W for the AC auxiliary output in all other cases.
+
+#### 3. Example
+
+A grid-connected SF/PF3000 unit with an AC auxiliary supply is in deep standby with bypass enabled. One G2 expansion battery pack is in standby.
+
+This example assumes the AC auxiliary supply covers as much of the demand as possible. The main unit and LED strip together use 6.1 W with the strip off and 6.1 W + 1.5 W = 7.6 W at half brightness. Both values are below 8 W, so only the **2 W** used by the G2 expansion pack in standby comes from the batteries.
+
+| Component | LED strip off | LED strip at half brightness |
+| --- | ---: | ---: |
+| Total main unit power | 6.1 W | 6.1 W |
+| LED strip power consumption | 0 W | 1.5 W |
+| G2 expansion battery (1 pack in standby) | 2 W | 2 W |
+| **Total system standby power** | **8.1 W** | **9.6 W** |
+| AC auxiliary power (maximum contribution assumed) | 6.1 W | 7.6 W |
+| **Standby power drawn from the batteries** | 8.1 − 6.1 = **2 W** | 9.6 − 7.6 = **2 W** |
+
+**8 W is the maximum output of the AC auxiliary supply.** Subtract only its actual contribution when estimating battery demand. Use 0 W off-grid or if no auxiliary supply is fitted.
+
+#### 4. Power calculator
+
+Select your equipment configuration and operating state below to estimate total system power and battery draw.
+
+<StandbyCalculator />
+
+### Power off
+
+The typical current when switched off is **100 μA** for the main unit and **100 μA** for each expansion pack.

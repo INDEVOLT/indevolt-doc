@@ -1,135 +1,142 @@
 ---
-title: Structure et fonctionnement du système
-description: Présentation de la structure et du fonctionnement du système de stockage d’énergie Indevolt
+title: "Composants du système et fonctionnement"
+description: "Composants et principes de fonctionnement des systèmes de stockage INDEVOLT"
 ---
 
-# Structure et fonctionnement du système
+# Composants du système et fonctionnement
 
-Le système de stockage d’énergie Indevolt est une solution intelligente destinée aux foyers et aux petits scénarios de consommation. Il convient aux utilisateurs suivants :
+INDEVOLT fournit un stockage d'énergie intelligent pour les maisons et les petites installations.
 
-- Foyers disposant d’un espace limité mais souhaitant utiliser un système de stockage d’énergie  
-- Utilisateurs disposant déjà ou prévoyant d’installer des panneaux photovoltaïques et souhaitant consommer l’énergie solaire la nuit  
-- Utilisateurs sans installation photovoltaïque souhaitant réduire leur facture d’électricité grâce aux tarifs horaires  
-- Utilisateurs souhaitant mieux comprendre et contrôler leur consommation électrique  
+- Avoir un espace limité pour le stockage de l'énergie  
+- Avoir ou prévoir d'installer des panneaux solaires et vouloir utiliser l'énergie de jour la nuit  
+- Vous souhaitez bénéficier des tarifs du temps d'utilisation sans panneaux solaires  
+- Voulant un meilleur contrôle sur la consommation des ménages  
 
-En résumé, le système permet de **stocker l’électricité et de l’utiliser au moment le plus approprié**.
+Entreposez l'électricité maintenant et utilisez-la quand elle est la plus utile.
 
----
+## Comment fonctionne le système?
 
-## Comment fonctionne le système ?
+Le diagramme utilise **SolidFlex 2000 avec une batterie d'extension SFA1800** pour illustrer les composants, les connexions et les flux d'énergie. Les ports et les caractéristiques varient par modèle. [tableau de compatibilité du modèle](#model-module-compatibility) et comparez votre modèle avec le diagramme pour identifier les connexions et les fonctionnalités supportées.
 
-Le système de stockage Indevolt comprend plusieurs modèles. Selon la configuration, les interfaces et les scénarios d’utilisation peuvent varier.
+<div style={{overflowX:"auto"}}>
+<svg viewBox="0 0 3840 1578" role="img" aria-label="Flux d'énergie avec entrée solaire directe ou un micro-onduleur sur un port de secours compatible couplé à l'AC." style={{width:"100%",minWidth:"760px",display:"block",background:"white"}}>
+  <image href={require("./img/solidflex-2000-energy-flow-v2.png").default} width="3840" height="1578" />
+  <g fill="#343b42" fontFamily="Arial, sans-serif" textAnchor="middle">
+    <rect x="705" y="205" width="810" height="90" fill="white" />
+    <text x="1110" y="267" fontSize="43">Batterie supplémentaire (option)</text>
+    <rect x="1960" y="362" width="660" height="90" fill="white" />
+    <text x="2290" y="424" fontSize="58">Charge / décharge</text>
+    <rect x="985" y="535" width="500" height="90" fill="white" />
+    <text x="1235" y="597" fontSize="58">Entrée CC</text>
+    <rect x="2360" y="535" width="500" height="90" fill="white" />
+    <text x="2610" y="597" fontSize="58">Port réseau</text>
+    <rect x="110" y="935" width="780" height="90" fill="white" />
+    <text x="500" y="997" fontSize="58">Panneaux PV (option)</text>
+    <rect x="2820" y="935" width="550" height="90" fill="white" />
+    <text x="3095" y="997" fontSize="52">Circuit domestique</text>
+    <rect x="3380" y="935" width="360" height="90" fill="white" />
+    <text x="3560" y="997" fontSize="58">Réseau</text>
+    <rect x="1820" y="1110" width="590" height="90" fill="white" />
+    <text x="2115" y="1172" fontSize="58">Couplage CA</text>
+    <rect x="2600" y="1110" width="320" height="90" fill="white" />
+    <text x="2760" y="1172" fontSize="58">Secours</text>
+    <rect x="1140" y="1418" width="810" height="90" fill="white" />
+    <text x="1545" y="1480" fontSize="58">Micro-onduleur</text>
+    <rect x="2690" y="1418" width="740" height="90" fill="white" />
+    <text x="3060" y="1480" fontSize="58">Prise de secours</text>
+    <rect x="3430" y="1418" width="410" height="90" fill="white" />
+    <text x="3635" y="1480" fontSize="41">Charge de secours</text>
+  </g>
+</svg>
+</div>
 
-### SolidFlex 2000 / PowerFlex 2000
+### tableau de compatibilité du modèle {#model-module-compatibility}
 
-Ce système est destiné aux utilisateurs avec installation photovoltaïque et permet une connexion directe aux panneaux solaires :
+| Modèle | Entrée PV directe | Couplage CA | Batterie d'extension | Puissance de secours (EPS) |
+| --- | :---: | :---: | :---: | :---: |
+| BK1600 | ✅ | ❌ | ❌ | ❌ |
+| BK1600 Ultra | ✅ | ✅ | ❌ | ✅ |
+| SolidFlex 1200 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 2000 Eco | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 Hybrid | ✅ | ✅ | ✅ | ✅ |
+| PowerFlex 3000 AC | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 Hybrid Pro | ✅ | ✅ | ✅ | ✅ |
+| SolidFlex 3000 AC Pro | ❌ | ✅ | ✅ | ✅ |
+| SolidFlex 3600 AC | ❌ | ✅ | ✅ | ✅ |
 
-- Charge directe de la batterie via les panneaux photovoltaïques  
-- Priorité à l’alimentation des charges via l’énergie solaire  
-- Utilisation de l’énergie stockée la nuit ou en période de forte consommation pour réduire les coûts  
+:::info[Remarque]
 
-#### Exemple de fonctionnement typique :
+Pour le câblage, les modes de fonctionnement et les limites de puissance voir [Démarrage rapide](../quick-start.md). Pour les cotes de sortie EPS voir [Caractéristiques de l’unité principale](../tech-specs/power-tech-specs.md).
 
-1. En journée, lorsqu’il y a du soleil : les panneaux photovoltaïques produisent de l’électricité, qui alimente en priorité les appareils domestiques.  
-2. Lorsque la production dépasse la consommation : l’excédent d’énergie est stocké dans la batterie.  
-3. La nuit ou en période de forte demande : lorsque la production solaire est insuffisante, le système utilise l’énergie stockée pour alimenter les charges domestiques.  
+:::
 
-Le système fonctionne automatiquement selon vos paramètres et la consommation en temps réel. Vous pouvez simplement consulter son état via l’application.
+## Composantes du système
 
----
-
-### SolidFlex 2000 ECO / PowerFlex 2000 ECO
-
-La série ECO ne dispose pas d’entrée photovoltaïque DC et ne peut pas être connectée directement à des panneaux solaires. Ses principales caractéristiques sont :
-
-- Connexion au réseau domestique via une prise secteur  
-- Charge de la batterie lorsque l’électricité est peu coûteuse  
-- Utilisation de l’énergie stockée lorsque le prix de l’électricité est élevé ou en cas de besoin  
-
-**Scénarios d’utilisation recommandés :**
-
-- Adapté aux installations existantes avec couplage AC et systèmes photovoltaïques déjà en place  
-- Zones avec tarification horaire de l’électricité afin de réduire les coûts énergétiques  
-- Utilisation comme alimentation de secours ou système portable  
-
-#### Exemple de fonctionnement typique :
-
-- En période de faible tarif : le système se recharge depuis le réseau électrique et stocke l’énergie dans la batterie  
-- En période de tarif élevé : les charges domestiques utilisent en priorité l’énergie de la batterie  
-- Lorsque la batterie est insuffisante ou atteint un seuil défini : le système repasse automatiquement sur le réseau électrique et attend la prochaine période de faible tarif pour se recharger  
-
-Aucune intervention manuelle n’est requise, et le système peut être surveillé via l’application.
-
----
-
-## Composition du système
-
-Pour assurer ces fonctions, le système de stockage est composé des éléments suivants :
+Le système comprend les éléments principaux suivants.
 
 :::tip
-Selon les modèles, certaines interfaces peuvent varier. Veuillez vous référer au modèle acheté pour les détails spécifiques.
+Les configurations des ports varient. Vérifiez votre modèle spécifique.
 :::
 
-### 1. Unité principale de stockage
+### 1. Unité principale
 
-L’unité principale est le cœur du système et agit comme unité de contrôle.
+L'unité principale contrôle l'utilisation de l'énergie.
 
-Ses fonctions principales incluent :
+Principales fonctions
 
-- Conversion du courant continu (DC) en courant alternatif (AC) utilisable par les appareils domestiques  
-- Gestion des flux d’énergie : utilisation directe, stockage ou décharge de la batterie  
-- Surveillance en temps réel pour garantir un fonctionnement sûr et stable  
-- Application des limites de puissance et des stratégies de connexion au réseau  
-- Communication avec l’application via Wi-Fi pour recevoir les paramètres et envoyer les données de fonctionnement  
+- Convertir DC des panneaux solaires ou batteries en AC pour les appareils ménagers
+- Décider s'il faut utiliser l'énergie immédiatement, le stocker ou décharger la batterie
+- Contrôle en temps réel pour des performances sûres et stables
+- Appliquer les limites de puissance et les paramètres de contrôle du réseau
+- Communiquer avec l'application via Wi-Fi pour recevoir les paramètres et télécharger les données
 
----
+### 2. Module de batterie
 
-### 2. Module batterie
+Les modules de batterie stockent et libèrent de l'énergie.
 
-Le module batterie sert simplement à stocker et restituer l’énergie.
+- Stocker les surplus de production solaire
+- Approvisionnement en énergie la nuit, les jours nuageux ou pendant la demande de pointe
+- Développer progressivement la capacité avec des modules supplémentaires
+- Modules empilables avec l'unité principale pour une installation compacte
 
-- Stockage de l’énergie solaire excédentaire  
-- Fourniture d’énergie la nuit, par temps nuageux ou en période de forte consommation  
-- Conception modulaire permettant une extension flexible de la capacité  
-- Installation empilable avec l’unité principale pour une structure compacte et simple  
+Les unités principales compatibles acceptent les batteries d'expansion. BK1600 et BK1600 Ultra ont des batteries intégrées et ne peuvent pas accepter les batteries distantes.
 
-La capacité du système peut être augmentée en ajoutant des modules batterie supplémentaires.
+### 3. Panneaux solaires (facultatif)
 
----
+Les panneaux solaires convertissent la lumière du soleil en électricité et constituent une source d'énergie essentielle.
 
-### 3. Modules photovoltaïques (optionnel)
+- Installez-vous sur un balcon ensoleillé, une terrasse ou un autre site approprié
+- Approvisionnement des charges domestiques d'abord pendant la journée et stockage de l'énergie excédentaire
+- Réduire la dépendance au réseau et réduire les factures d'électricité
 
-Les panneaux photovoltaïques convertissent l’énergie solaire en électricité et constituent l’une des principales sources d’énergie du système.
-
-- Installation généralement sur balcon, terrasse ou zones bien exposées au soleil  
-- Priorité à l’alimentation des charges domestiques pendant la journée, avec stockage de l’excédent dans la batterie  
-- Réduction de la dépendance au réseau électrique et des coûts d’énergie  
+Pour les options de connexion solaire par modèle voir [tableau de compatibilité du modèle](#model-module-compatibility).
 
 :::info
-- Les modèles **SolidFlex 2000 / PowerFlex 2000 ECO** ne disposent pas d’interface photovoltaïque et ne prennent pas en charge la connexion directe aux panneaux solaires  
-- Tous les modèles peuvent être utilisés comme systèmes de stockage autonomes, même sans installation photovoltaïque  
+Tous les modèles peuvent être utilisés pour le stockage sans panneaux solaires.
 :::
 
----
 
-### 4. Application INDEVOLT
+### 4. INDEVOLT App
 
-L’application [INDEVOLT](../../app/introduction.md) est l’interface principale d’interaction avec le système.
+L'application INDEVOLT est l'interface principale de votre système de stockage.
 
-Elle permet de :
+Utilisez l'application pour
 
-- Visualiser en temps réel la production, la consommation et le niveau de batterie  
-- Configurer les stratégies énergétiques (autoconsommation, planification de charge/décharge)  
-- Gérer les appareils et effectuer les mises à jour firmware  
-- Suivre en permanence l’état de fonctionnement du système  
-
----
+- Production de piste, consommation d'énergie et charge de batterie en temps réel
+- Définir des stratégies énergétiques telles que les priorités d'autoconsommation et les calendriers de tarification
+- Gérer les appareils et mettre à jour le firmware
+- Fonctionnement du système de surveillance à tout moment
 
 ### 5. Accessoires et composants auxiliaires
 
-Pour garantir un fonctionnement sûr et stable, le système inclut également des accessoires essentiels :
+Accessoires pour un fonctionnement sûr et stable
 
-- Câbles d’alimentation pour connexion à une prise domestique (puissance limitée par la conception du système et les réglementations locales)  
-- Supports de montage et éléments de fixation pour assurer une installation stable  
+- Câbles d'alimentation pour prises de courant. L'alimentation est limitée par la conception du système et les règlements de réseau local.
+- Supports de montage et fixations pour une installation sécurisée
 
-Tous les accessoires sont fournis conformément aux exigences de conception afin de garantir compatibilité et sécurité.
+Tous les accessoires correspondent à la conception du système pour une compatibilité et un fonctionnement sûr.

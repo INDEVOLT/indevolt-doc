@@ -8,7 +8,7 @@ description: SFA/PFA_G3 Firmware-Versionsverlauf
 :::info[Geltungsbereich]
 Diese Firmware wird je Produktserie veröffentlicht und nicht nach einem einzelnen Modell benannt. Die folgenden Modelle derselben Serie teilen denselben Firmware-Satz:
 
-**SFA3600, PFA4000, PFA4000S, SFA4000, SFA4000S**
+**SFA3600, PFA4000, SFA4000**
 
 Das Firmware-Paket enthält die Firmware der Module BMS SLAVE, DCDC Slave. Jedes Modul wird unabhängig aktualisiert; bitte den jeweiligen Abschnitt beachten.
 :::
