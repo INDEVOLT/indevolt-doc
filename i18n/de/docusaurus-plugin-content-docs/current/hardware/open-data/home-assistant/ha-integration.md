@@ -4,21 +4,6 @@ description: "Verbinden Sie INDEVOLT mit dem Home Assistant für die lokale Übe
 toc_max_heading_level: 2
 ---
 
-:::info[Anmerkung:]
-
-Home Assistant erläutert Fachbegriffe mit gestrichelten Unterstrichen. Beispiele für Speichersysteme folgen.
-
-| Laufzeit | Anmerkung: |
-| --- | --- |
-| SOC | Verbleibende Batterieladung als Prozentsatz der nutzbaren Kapazität. |
-| MPPT | Maximum Power Point Tracking optimiert die Solarleistung. |
-| Voc | Leerlaufspannung eines Solarpanels ohne Last. |
-| CT | Stromwandler zur Messung des Leitungsstroms. |
-| AC-Kopplung | Verbindung zwischen Solaranlage und Speicher über die AC-Seite. |
-| Umleitung | Das Netz ist direkt geladen, wenn die Betriebsbedingungen es zulassen. |
-
-:::
-
 ## Voraussetzungen {#prerequisite}
 
 ### 1😱 Home Assistant Umgebung

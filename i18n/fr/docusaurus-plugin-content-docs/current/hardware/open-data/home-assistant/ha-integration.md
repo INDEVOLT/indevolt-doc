@@ -4,21 +4,6 @@ description: "Connectez INDEVOLT à Home Assistant pour la surveillance et l'aut
 toc_max_heading_level: 2
 ---
 
-:::info[Remarque]
-
-Home Assistant explique les termes techniques avec des accents pointillés. Des exemples pour les systèmes de stockage suivent.
-
-| Durée | Remarque |
-| --- | --- |
-| SOC | Charge de batterie restante en pourcentage de la capacité utilisable. |
-| MPPT | Le suivi maximal du point de puissance optimise la sortie solaire. |
-| Voc | Tension en circuit ouvert d'un panneau solaire sans charge connectée. |
-| CT | Transformateur de courant pour mesurer le courant de ligne. |
-| Couplage CA | Connexion entre une installation solaire et un stockage via le côté AC. |
-| Dépassement | Les puissances du réseau se chargent directement lorsque les conditions d'exploitation le permettent. |
-
-:::
-
 ## Préalables {#prerequisite}
 
 ### 1️⃣ Environnement Home Assistant

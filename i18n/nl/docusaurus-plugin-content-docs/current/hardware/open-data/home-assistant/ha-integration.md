@@ -4,21 +4,6 @@ description: "Verbind INDEVOLT met Home Assistant voor lokale monitoring en auto
 toc_max_heading_level: 2
 ---
 
-:::info[Opmerking]
-
-Home Assistant legt technische termen uit met stippelde onderstrepingen. Voorbeelden voor opslagsystemen volgen.
-
-| Termijn | Opmerking |
-| --- | --- |
-| SOC | Resterende batterijlading als percentage van de bruikbare capaciteit. |
-| MPPT | Maximale tracking van het stroompunt optimaliseert de zonne-energie. |
-| Voc | Open-circuit spanning van een zonnepaneel zonder belasting aangesloten. |
-| CT | Huidige transformator voor het meten van lijnstroom. |
-| AC-koppeling | Verbinding tussen een zonneinstallatie en opslag via de AC-zijde. |
-| Bypass | Het net laadt direct wanneer de bedrijfsomstandigheden het toelaten. |
-
-:::
-
 ## Vereisten {#prerequisite}
 
 ### 1. Home Assistant omgeving

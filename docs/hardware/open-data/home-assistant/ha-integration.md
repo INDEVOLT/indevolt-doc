@@ -4,21 +4,6 @@ description: "Connect INDEVOLT to Home Assistant for local monitoring and automa
 toc_max_heading_level: 2
 ---
 
-:::info[Note]
-
-Home Assistant explains technical terms with dotted underlines. Examples for storage systems follow.
-
-| Term | Note |
-| --- | --- |
-| SOC | Remaining battery charge as a percentage of usable capacity. |
-| MPPT | Maximum power point tracking optimizes solar output. |
-| Voc | Open-circuit voltage of a solar panel with no load connected. |
-| CT | Current transformer for measuring line current. |
-| AC coupling | Connection between a solar installation and storage via the AC side. |
-| Bypass | The grid powers loads directly when operating conditions permit. |
-
-:::
-
 ## Prerequisites {#prerequisite}
 
 ### 1️⃣ Home Assistant environment
