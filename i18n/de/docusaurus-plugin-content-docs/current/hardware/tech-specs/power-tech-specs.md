@@ -1884,7 +1884,7 @@ Zu Kontrollen und Anzeigern siehe [SF/PF3000-Serie](../overview/appearance/appea
   </tr>
   <tr>
     <td>Bemessung der Eingangsleistung</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td rowSpan="4">Netzgekoppelter Wechselstromkopplungseingang über PV-IN AC</td>
@@ -1918,7 +1918,7 @@ Zu Kontrollen und Anzeigern siehe [SF/PF3000-Serie](../overview/appearance/appea
   </tr>
   <tr>
     <td>Bemessung der Eingangsleistung</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td colSpan="3" style={{ textAlign: 'center' }}><strong>Systemeffizienz</strong></td>

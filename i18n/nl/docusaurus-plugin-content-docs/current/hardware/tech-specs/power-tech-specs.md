@@ -1884,7 +1884,7 @@ Voor controles en indicatoren zie [SF/PF3000-serie](../overview/appearance/appea
   </tr>
   <tr>
     <td>Nominaal ingangsvermogen</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td rowSpan="4">Netgekoppelde AC-koppelingsinput via PV-IN AC</td>
@@ -1918,7 +1918,7 @@ Voor controles en indicatoren zie [SF/PF3000-serie](../overview/appearance/appea
   </tr>
   <tr>
     <td>Nominaal ingangsvermogen</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td colSpan="3" style={{ textAlign: 'center' }}><strong>Systeemefficiëntie</strong></td>

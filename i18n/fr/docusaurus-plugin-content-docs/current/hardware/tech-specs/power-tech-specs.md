@@ -1884,7 +1884,7 @@ Pour les contrôles et les indicateurs, voir [Série SF/PF3000](../overview/appe
   </tr>
   <tr>
     <td>Puissance d'entrée nominale</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td rowSpan="4">Entrée d'accouplement secteur connectée au réseau via PV-IN AC</td>
@@ -1918,7 +1918,7 @@ Pour les contrôles et les indicateurs, voir [Série SF/PF3000](../overview/appe
   </tr>
   <tr>
     <td>Puissance d'entrée nominale</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td colSpan="3" style={{ textAlign: 'center' }}><strong>Efficacité du système</strong></td>
