@@ -1884,7 +1884,7 @@ description: 深入了解 Indevolt 微型储能主机的详细技术参数与核
   </tr>
   <tr>
     <td>额定输入功率</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td rowSpan="4">并网AC耦合输入（通过PV-IN AC耦合口）</td>
@@ -1918,7 +1918,7 @@ description: 深入了解 Indevolt 微型储能主机的详细技术参数与核
   </tr>
   <tr>
     <td>额定输入功率</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td colSpan="3" style={{ textAlign: 'center' }}><strong>系统效率</strong></td>

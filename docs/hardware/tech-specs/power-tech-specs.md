@@ -1884,7 +1884,7 @@ For controls and indicators see [SF/PF3000 series](../overview/appearance/appear
   </tr>
   <tr>
     <td>Rated input power</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td rowSpan="4">Grid-connected AC coupling input via PV-IN AC</td>
@@ -1918,7 +1918,7 @@ For controls and indicators see [SF/PF3000 series](../overview/appearance/appear
   </tr>
   <tr>
     <td>Rated input power</td>
-    <td>1200W±10%</td>
+    <td>1800W±10%</td>
   </tr>
   <tr>
     <td colSpan="3" style={{ textAlign: 'center' }}><strong>System efficiency</strong></td>
